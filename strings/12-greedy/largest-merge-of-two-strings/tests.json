@@ -1,0 +1,7 @@
+{
+  "fn": "largest_merge",
+  "cases": [
+    [["cabaa", "bcaaa"], "cbcabaaaaa"],
+    [["abcabc", "abdcaba"], "abdcabcabcaba"]
+  ]
+}

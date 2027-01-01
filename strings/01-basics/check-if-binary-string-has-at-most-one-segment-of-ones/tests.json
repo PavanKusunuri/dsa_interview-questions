@@ -1,0 +1,7 @@
+{
+  "fn": "check_ones_segment",
+  "cases": [
+    [["1001"], false],
+    [["110"], true]
+  ]
+}

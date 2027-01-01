@@ -1,0 +1,8 @@
+{
+  "fn": "modify_string",
+  "cases": [
+    [["?zs"], "azs"],
+    [["ubv?w"], "ubvaw"],
+    [["??"], "ab"]
+  ]
+}

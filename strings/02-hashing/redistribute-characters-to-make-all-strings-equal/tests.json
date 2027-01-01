@@ -1,0 +1,7 @@
+{
+  "fn": "make_equal",
+  "cases": [
+    [[["abc", "aabc", "bc"]], true],
+    [[["ab", "a"]], false]
+  ]
+}

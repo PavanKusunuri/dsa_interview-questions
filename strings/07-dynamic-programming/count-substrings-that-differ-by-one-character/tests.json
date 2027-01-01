@@ -1,0 +1,7 @@
+{
+  "fn": "count_substrings_one_diff",
+  "cases": [
+    [["aba", "baba"], 6],
+    [["ab", "bb"], 3]
+  ]
+}

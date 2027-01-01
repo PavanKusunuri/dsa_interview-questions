@@ -1,0 +1,7 @@
+{
+  "fn": "num_of_strings",
+  "cases": [
+    [[["a", "abc", "bc", "d"], "abc"], 3],
+    [[["a", "a", "a"], "ab"], 3]
+  ]
+}

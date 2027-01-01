@@ -1,0 +1,7 @@
+{
+  "fn": "second_highest",
+  "cases": [
+    [["dfa12321afd"], 2],
+    [["abc1111"], -1]
+  ]
+}

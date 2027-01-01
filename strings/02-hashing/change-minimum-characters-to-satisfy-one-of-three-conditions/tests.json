@@ -1,0 +1,7 @@
+{
+  "fn": "min_characters",
+  "cases": [
+    [["aba", "caa"], 2],
+    [["dabadd", "cda"], 3]
+  ]
+}

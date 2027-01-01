@@ -3,33 +3,13 @@
 Checklist source: the problem metadata (number, slug, difficulty, topic tags) shipped in the npm package `algo-coach-mcp` 0.3.1. It is a third-party snapshot, not LeetCode's own list, so it may miss some problems.
 
 - Tagged `string` in the snapshot: **755**
-- Solved in this repo: **377**
-- Not solved yet: **378** (listed below). 321 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
+- Solved in this repo: **434**
+- Not solved yet: **321** (listed below). 321 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
 
 ## Not solved yet
 
-### Easy (121)
+### Easy (101)
 
-- [ ] 1576. [replace all s to avoid consecutive repeating characters](https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/)
-- [ ] 1592. [rearrange spaces between words](https://leetcode.com/problems/rearrange-spaces-between-words/)
-- [ ] 1629. [slowest key](https://leetcode.com/problems/slowest-key/)
-- [ ] 1694. [reformat phone number](https://leetcode.com/problems/reformat-phone-number/)
-- [ ] 1736. [latest time by replacing hidden digits](https://leetcode.com/problems/latest-time-by-replacing-hidden-digits/)
-- [ ] 1773. [count items matching a rule](https://leetcode.com/problems/count-items-matching-a-rule/)
-- [ ] 1784. [check if binary string has at most one segment of ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/)
-- [ ] 1796. [second largest digit in a string](https://leetcode.com/problems/second-largest-digit-in-a-string/)
-- [ ] 1805. [number of different integers in a string](https://leetcode.com/problems/number-of-different-integers-in-a-string/)
-- [ ] 1812. [determine color of a chessboard square](https://leetcode.com/problems/determine-color-of-a-chessboard-square/)
-- [ ] 1816. [truncate sentence](https://leetcode.com/problems/truncate-sentence/)
-- [ ] 1844. [replace all digits with characters](https://leetcode.com/problems/replace-all-digits-with-characters/)
-- [ ] 1869. [longer contiguous segments of ones than zeros](https://leetcode.com/problems/longer-contiguous-segments-of-ones-than-zeros/)
-- [ ] 1880. [check if word equals summation of two words](https://leetcode.com/problems/check-if-word-equals-summation-of-two-words/)
-- [ ] 1897. [redistribute characters to make all strings equal](https://leetcode.com/problems/redistribute-characters-to-make-all-strings-equal/)
-- [ ] 1935. [maximum number of words you can type](https://leetcode.com/problems/maximum-number-of-words-you-can-type/)
-- [ ] 1945. [sum of digits of string after convert](https://leetcode.com/problems/sum-of-digits-of-string-after-convert/)
-- [ ] 1961. [check if string is a prefix of array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
-- [ ] 1967. [number of strings that appear as substrings in word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/)
-- [ ] 1974. [minimum time to type word using special typewriter](https://leetcode.com/problems/minimum-time-to-type-word-using-special-typewriter/)
 - [ ] 2011. [final value of variable after performing operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/)
 - [ ] 2027. [minimum moves to convert string](https://leetcode.com/problems/minimum-moves-to-convert-string/)
 - [ ] 2042. [check if numbers are ascending in a sentence](https://leetcode.com/problems/check-if-numbers-are-ascending-in-a-sentence/)
@@ -132,31 +112,8 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3921. [score validator](https://leetcode.com/problems/score-validator/)
 - [ ] 3931. [check adjacent digit differences](https://leetcode.com/problems/check-adjacent-digit-differences/)
 
-### Medium (163)
+### Medium (140)
 
-- [ ] 1513. [number of substrings with only 1s](https://leetcode.com/problems/number-of-substrings-with-only-1s/)
-- [ ] 1529. [minimum suffix flips](https://leetcode.com/problems/minimum-suffix-flips/)
-- [ ] 1540. [can convert string in k moves](https://leetcode.com/problems/can-convert-string-in-k-moves/)
-- [ ] 1573. [number of ways to split a string](https://leetcode.com/problems/number-of-ways-to-split-a-string/)
-- [ ] 1604. [alert using same key card three or more times in a one hour period](https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period/)
-- [ ] 1616. [split two strings to make palindrome](https://leetcode.com/problems/split-two-strings-to-make-palindrome/)
-- [ ] 1625. [lexicographically smallest string after applying operations](https://leetcode.com/problems/lexicographically-smallest-string-after-applying-operations/)
-- [ ] 1638. [count substrings that differ by one character](https://leetcode.com/problems/count-substrings-that-differ-by-one-character/)
-- [ ] 1689. [partitioning into minimum number of deci binary numbers](https://leetcode.com/problems/partitioning-into-minimum-number-of-deci-binary-numbers/)
-- [ ] 1702. [maximum binary string after change](https://leetcode.com/problems/maximum-binary-string-after-change/)
-- [ ] 1737. [change minimum characters to satisfy one of three conditions](https://leetcode.com/problems/change-minimum-characters-to-satisfy-one-of-three-conditions/)
-- [ ] 1754. [largest merge of two strings](https://leetcode.com/problems/largest-merge-of-two-strings/)
-- [ ] 1759. [count number of homogenous substrings](https://leetcode.com/problems/count-number-of-homogenous-substrings/)
-- [ ] 1769. [minimum number of operations to move all balls to each box](https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box/)
-- [ ] 1850. [minimum adjacent swaps to reach the kth smallest number](https://leetcode.com/problems/minimum-adjacent-swaps-to-reach-the-kth-smallest-number/)
-- [ ] 1864. [minimum number of swaps to make the binary string alternating](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-binary-string-alternating/)
-- [ ] 1871. [jump game vii](https://leetcode.com/problems/jump-game-vii/)
-- [ ] 1881. [maximum value after insertion](https://leetcode.com/problems/maximum-value-after-insertion/)
-- [ ] 1898. [maximum number of removable characters](https://leetcode.com/problems/maximum-number-of-removable-characters/)
-- [ ] 1904. [the number of full rounds you have played](https://leetcode.com/problems/the-number-of-full-rounds-you-have-played/)
-- [ ] 1927. [sum game](https://leetcode.com/problems/sum-game/)
-- [ ] 1946. [largest number after mutating substring](https://leetcode.com/problems/largest-number-after-mutating-substring/)
-- [ ] 1985. [find the kth largest integer in the array](https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/)
 - [ ] 2023. [number of pairs of strings with concatenation equal to target](https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/)
 - [ ] 2038. [remove colored pieces if both neighbors are the same color](https://leetcode.com/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color/)
 - [ ] 2075. [decode the slanted ciphertext](https://leetcode.com/problems/decode-the-slanted-ciphertext/)
@@ -298,22 +255,8 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3952. [maximum total value of covered indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/)
 - [ ] 3955. [valid binary strings with cost limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/)
 
-### Hard (94)
+### Hard (80)
 
-- [ ] 1505. [minimum possible integer after at most k adjacent swaps on digits](https://leetcode.com/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/)
-- [ ] 1520. [maximum number of non overlapping substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/)
-- [ ] 1531. [string compression ii](https://leetcode.com/problems/string-compression-ii/)
-- [ ] 1542. [find longest awesome substring](https://leetcode.com/problems/find-longest-awesome-substring/)
-- [ ] 1585. [check if string is transformable with substring sort operations](https://leetcode.com/problems/check-if-string-is-transformable-with-substring-sort-operations/)
-- [ ] 1745. [palindrome partitioning iv](https://leetcode.com/problems/palindrome-partitioning-iv/)
-- [ ] 1771. [maximize palindrome length from subsequences](https://leetcode.com/problems/maximize-palindrome-length-from-subsequences/)
-- [ ] 1830. [minimum number of operations to make string sorted](https://leetcode.com/problems/minimum-number-of-operations-to-make-string-sorted/)
-- [ ] 1857. [largest color value in a directed graph](https://leetcode.com/problems/largest-color-value-in-a-directed-graph/)
-- [ ] 1896. [minimum cost to change the final value of expression](https://leetcode.com/problems/minimum-cost-to-change-the-final-value-of-expression/)
-- [ ] 1948. [delete duplicate folders in system](https://leetcode.com/problems/delete-duplicate-folders-in-system/)
-- [ ] 1960. [maximum product of the length of two palindromic substrings](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-substrings/)
-- [ ] 1977. [number of ways to separate numbers](https://leetcode.com/problems/number-of-ways-to-separate-numbers/)
-- [ ] 1987. [number of unique good subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/)
 - [ ] 2014. [longest subsequence repeated k times](https://leetcode.com/problems/longest-subsequence-repeated-k-times/)
 - [ ] 2019. [the score of students solving math expression](https://leetcode.com/problems/the-score-of-students-solving-math-expression/)
 - [ ] 2030. [smallest k length subsequence with occurrences of a letter](https://leetcode.com/problems/smallest-k-length-subsequence-with-occurrences-of-a-letter/)

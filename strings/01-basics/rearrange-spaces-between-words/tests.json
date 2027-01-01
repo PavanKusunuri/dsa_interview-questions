@@ -1,0 +1,7 @@
+{
+  "fn": "reorder_spaces",
+  "cases": [
+    [["  this   is  a sentence "], "this   is   a   sentence"],
+    [[" practice   makes   perfect"], "practice   makes   perfect "]
+  ]
+}

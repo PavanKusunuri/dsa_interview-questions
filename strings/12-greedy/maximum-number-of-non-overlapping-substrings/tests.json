@@ -1,0 +1,8 @@
+{
+  "fn": "max_num_of_substrings",
+  "compare": "unordered",
+  "cases": [
+    [["adefaddaccc"], ["e", "f", "ccc"]],
+    [["abbaccd"], ["d", "bb", "cc"]]
+  ]
+}

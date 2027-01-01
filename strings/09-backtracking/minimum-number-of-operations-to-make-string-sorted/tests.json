@@ -1,0 +1,8 @@
+{
+  "fn": "make_string_sorted",
+  "cases": [
+    [["cba"], 5],
+    [["aabaa"], 2],
+    [["abc"], 0]
+  ]
+}

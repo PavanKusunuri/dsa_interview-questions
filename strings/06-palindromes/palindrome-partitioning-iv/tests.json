@@ -1,0 +1,7 @@
+{
+  "fn": "check_partitioning",
+  "cases": [
+    [["abcbdd"], true],
+    [["bcbddxy"], false]
+  ]
+}

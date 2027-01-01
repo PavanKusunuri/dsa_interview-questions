@@ -1,0 +1,8 @@
+{
+  "fn": "min_time_to_type",
+  "cases": [
+    [["abc"], 5],
+    [["bza"], 7],
+    [["zjpc"], 34]
+  ]
+}

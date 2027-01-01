@@ -1,0 +1,8 @@
+{
+  "fn": "number_of_unique_good_subsequences",
+  "cases": [
+    [["001"], 2],
+    [["11"], 2],
+    [["101"], 5]
+  ]
+}

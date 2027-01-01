@@ -1,0 +1,8 @@
+{
+  "fn": "can_convert_string",
+  "cases": [
+    [["input", "ouput", 9], true],
+    [["abc", "bcd", 10], false],
+    [["aab", "bbb", 27], true]
+  ]
+}

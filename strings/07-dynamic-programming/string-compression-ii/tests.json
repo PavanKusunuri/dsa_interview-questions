@@ -1,0 +1,8 @@
+{
+  "fn": "get_length_of_optimal_compression",
+  "cases": [
+    [["aaabcccd", 2], 4],
+    [["aabbaa", 2], 2],
+    [["aaaaaaaaaaa", 0], 3]
+  ]
+}

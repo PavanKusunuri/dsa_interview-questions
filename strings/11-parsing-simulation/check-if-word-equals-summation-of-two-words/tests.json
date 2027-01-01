@@ -1,0 +1,8 @@
+{
+  "fn": "is_sum_equal",
+  "cases": [
+    [["acb", "cba", "cdb"], true],
+    [["aaa", "a", "aab"], false],
+    [["aaa", "a", "aaaa"], true]
+  ]
+}

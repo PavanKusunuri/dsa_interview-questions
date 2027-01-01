@@ -1,0 +1,8 @@
+{
+  "fn": "count_homogenous",
+  "cases": [
+    [["abbcccaa"], 13],
+    [["xy"], 2],
+    [["zzzzz"], 15]
+  ]
+}

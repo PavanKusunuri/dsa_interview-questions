@@ -1,0 +1,8 @@
+{
+  "fn": "max_product_two_palindromes",
+  "cases": [
+    [["ababbb"], 9],
+    [["zaaaxbbby"], 9],
+    [["ab"], 1]
+  ]
+}

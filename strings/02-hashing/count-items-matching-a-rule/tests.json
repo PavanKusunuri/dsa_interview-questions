@@ -1,0 +1,7 @@
+{
+  "fn": "count_matches",
+  "cases": [
+    [[[["phone", "blue", "pixel"], ["computer", "silver", "lenovo"], ["phone", "gold", "iphone"]], "color", "silver"], 1],
+    [[[["phone", "blue", "pixel"], ["computer", "silver", "phone"], ["phone", "gold", "iphone"]], "type", "phone"], 2]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "check_palindrome_formation",
+  "cases": [
+    [["x", "y"], true],
+    [["abdef", "fecab"], true],
+    [["ulacfd", "jizalu"], true],
+    [["xbdef", "xecab"], false]
+  ]
+}
