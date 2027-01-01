@@ -1,0 +1,7 @@
+{
+  "fn": "process_str_small",
+  "cases": [
+    [["a#b%*"], "ba"],
+    [["z*#"], ""]
+  ]
+}

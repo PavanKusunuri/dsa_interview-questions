@@ -1,0 +1,8 @@
+{
+  "fn": "distinct_points",
+  "cases": [
+    [["LUL", 1], 2],
+    [["UDLR", 4], 1],
+    [["UU", 1], 1]
+  ]
+}

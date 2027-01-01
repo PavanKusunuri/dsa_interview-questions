@@ -1,0 +1,7 @@
+{
+  "fn": "generate_tag",
+  "cases": [
+    [["Leetcode daily streak achieved"], "#leetcodeDailyStreakAchieved"],
+    [["can I Go There"], "#canIGoThere"]
+  ]
+}

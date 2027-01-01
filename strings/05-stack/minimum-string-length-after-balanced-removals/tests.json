@@ -1,0 +1,8 @@
+{
+  "fn": "min_length_after_removals",
+  "cases": [
+    [["aabbab"], 0],
+    [["aaaa"], 4],
+    [["aaabb"], 1]
+  ]
+}

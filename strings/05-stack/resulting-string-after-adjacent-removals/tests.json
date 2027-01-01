@@ -1,0 +1,8 @@
+{
+  "fn": "resulting_string",
+  "cases": [
+    [["abc"], "c"],
+    [["adcb"], ""],
+    [["zadb"], "db"]
+  ]
+}

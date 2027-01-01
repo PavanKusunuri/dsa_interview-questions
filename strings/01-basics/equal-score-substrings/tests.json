@@ -1,0 +1,7 @@
+{
+  "fn": "score_balance",
+  "cases": [
+    [["adcb"], true],
+    [["bace"], false]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "min_conversion_operations",
+  "cases": [
+    [["abcdf", "dacbe"], 4],
+    [["abceded", "baecfef"], 4],
+    [["abcdef", "fedabc"], 2]
+  ]
+}

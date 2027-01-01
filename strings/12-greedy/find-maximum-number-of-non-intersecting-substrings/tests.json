@@ -1,0 +1,7 @@
+{
+  "fn": "max_disjoint_substrings",
+  "cases": [
+    [["abcdeafdef"], 2],
+    [["bcdaaaab"], 1]
+  ]
+}

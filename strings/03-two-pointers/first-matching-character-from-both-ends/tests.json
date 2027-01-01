@@ -1,0 +1,8 @@
+{
+  "fn": "first_matching_index",
+  "cases": [
+    [["abcacbd"], 1],
+    [["abc"], 1],
+    [["abcdab"], -1]
+  ]
+}

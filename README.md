@@ -2,7 +2,7 @@
 
 ## Strings
 
-799 string interview problems, each solved in **Python** and **JavaScript**, with a short explanation, complexity and test cases.
+855 string interview problems, each solved in **Python** and **JavaScript**, with a short explanation, complexity and test cases.
 
 | Start here | What it is |
 |---|---|

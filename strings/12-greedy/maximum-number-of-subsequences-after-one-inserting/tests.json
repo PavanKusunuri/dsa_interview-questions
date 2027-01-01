@@ -1,0 +1,8 @@
+{
+  "fn": "number_of_lct_subsequences",
+  "cases": [
+    [["LMCT"], 2],
+    [["LCCT"], 4],
+    [["L"], 0]
+  ]
+}

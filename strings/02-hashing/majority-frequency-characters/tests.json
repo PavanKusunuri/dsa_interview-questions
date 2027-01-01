@@ -1,0 +1,8 @@
+{
+  "fn": "majority_frequency_group",
+  "cases": [
+    [["aaabbbccdddde"], "ab"],
+    [["abcd"], "abcd"],
+    [["pfpfgi"], "fp"]
+  ]
+}

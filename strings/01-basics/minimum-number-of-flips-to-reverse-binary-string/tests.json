@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_flips_to_reverse",
+  "cases": [
+    [[7], 0],
+    [[10], 4]
+  ]
+}

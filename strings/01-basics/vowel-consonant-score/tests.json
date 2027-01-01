@@ -1,0 +1,8 @@
+{
+  "fn": "vowel_consonant_score",
+  "cases": [
+    [["cooear"], 2],
+    [["axeyizou"], 1],
+    [["au 123"], 0]
+  ]
+}

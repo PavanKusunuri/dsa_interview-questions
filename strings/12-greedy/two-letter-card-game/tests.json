@@ -1,0 +1,8 @@
+{
+  "fn": "two_letter_card_score",
+  "cases": [
+    [[["aa", "ab", "ba", "ac"], "a"], 2],
+    [[["aa", "ab", "ba"], "a"], 1],
+    [[["aa", "ab", "ba", "ac"], "b"], 0]
+  ]
+}

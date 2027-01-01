@@ -1,0 +1,8 @@
+{
+  "fn": "longest_balanced_any",
+  "cases": [
+    [["abbac"], 4],
+    [["zzabccy"], 4],
+    [["aba"], 2]
+  ]
+}

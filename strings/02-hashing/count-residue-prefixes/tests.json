@@ -1,0 +1,8 @@
+{
+  "fn": "residue_prefixes",
+  "cases": [
+    [["abc"], 2],
+    [["dd"], 1],
+    [["bob"], 2]
+  ]
+}

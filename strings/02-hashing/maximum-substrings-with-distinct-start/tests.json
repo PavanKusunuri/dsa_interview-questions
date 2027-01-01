@@ -1,0 +1,8 @@
+{
+  "fn": "max_distinct_starts",
+  "cases": [
+    [["abab"], 2],
+    [["abcd"], 4],
+    [["aaaa"], 1]
+  ]
+}

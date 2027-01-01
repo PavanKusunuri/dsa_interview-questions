@@ -1,0 +1,7 @@
+{
+  "fn": "lex_smallest_after_deletion",
+  "cases": [
+    [["aaccb"], "aacb"],
+    [["z"], "z"]
+  ]
+}

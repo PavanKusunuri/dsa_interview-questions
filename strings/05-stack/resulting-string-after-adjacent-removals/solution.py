@@ -1,0 +1,8 @@
+def resulting_string(s: str) -> str:
+    stack: list[str] = []
+    for c in s:
+        if stack and abs(ord(stack[-1]) - ord(c)) in (1, 25):
+            stack.pop()
+        else:
+            stack.append(c)
+    return "".join(stack)

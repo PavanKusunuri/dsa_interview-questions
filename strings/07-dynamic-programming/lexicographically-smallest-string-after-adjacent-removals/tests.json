@@ -1,0 +1,8 @@
+{
+  "fn": "smallest_after_removals",
+  "cases": [
+    [["abc"], "a"],
+    [["bcda"], ""],
+    [["zdce"], "zdce"]
+  ]
+}

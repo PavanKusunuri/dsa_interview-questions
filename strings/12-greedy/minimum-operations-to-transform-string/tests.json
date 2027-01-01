@@ -1,0 +1,7 @@
+{
+  "fn": "min_operations_to_a",
+  "cases": [
+    [["yz"], 2],
+    [["a"], 0]
+  ]
+}

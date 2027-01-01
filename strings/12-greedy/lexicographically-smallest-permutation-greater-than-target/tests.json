@@ -1,0 +1,8 @@
+{
+  "fn": "lex_greater_permutation",
+  "cases": [
+    [["abc", "bba"], "bca"],
+    [["leet", "code"], "eelt"],
+    [["baba", "bbaa"], ""]
+  ]
+}
