@@ -1,0 +1,7 @@
+{
+  "fn": "length_after_transformations",
+  "cases": [
+    [["abcyy", 2], 7],
+    [["azbk", 1], 5]
+  ]
+}

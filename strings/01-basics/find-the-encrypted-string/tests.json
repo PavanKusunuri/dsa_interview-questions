@@ -1,0 +1,7 @@
+{
+  "fn": "get_encrypted_string",
+  "cases": [
+    [["dart", 3], "tdar"],
+    [["aaa", 1], "aaa"]
+  ]
+}

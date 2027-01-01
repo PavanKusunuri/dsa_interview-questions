@@ -1,0 +1,7 @@
+{
+  "fn": "max_operations_move_ones",
+  "cases": [
+    [["1001101"], 4],
+    [["00111"], 0]
+  ]
+}

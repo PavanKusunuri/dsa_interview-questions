@@ -1,0 +1,8 @@
+{
+  "fn": "get_smallest_string",
+  "cases": [
+    [["zbbz", 3], "aaaz"],
+    [["xaxcd", 4], "aawcd"],
+    [["lol", 0], "lol"]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_length_after_operations",
+  "cases": [
+    [["abaacbcbb"], 5],
+    [["aa"], 2]
+  ]
+}

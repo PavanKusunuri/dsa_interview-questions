@@ -1,0 +1,7 @@
+{
+  "fn": "string_hash",
+  "cases": [
+    [["abcd", 2], "bf"],
+    [["mxz", 3], "i"]
+  ]
+}

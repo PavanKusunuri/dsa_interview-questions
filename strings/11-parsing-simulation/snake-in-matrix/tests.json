@@ -1,0 +1,7 @@
+{
+  "fn": "final_position_of_snake",
+  "cases": [
+    [[2, ["RIGHT", "DOWN"]], 3],
+    [[3, ["DOWN", "RIGHT", "UP"]], 1]
+  ]
+}

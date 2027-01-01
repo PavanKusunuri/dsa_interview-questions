@@ -3,27 +3,13 @@
 Checklist source: the problem metadata (number, slug, difficulty, topic tags) shipped in the npm package `algo-coach-mcp` 0.3.1. It is a third-party snapshot, not LeetCode's own list, so it may miss some problems.
 
 - Tagged `string` in the snapshot: **755**
-- Solved in this repo: **603**
-- Not solved yet: **152** (listed below). 152 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
+- Solved in this repo: **650**
+- Not solved yet: **105** (listed below). 105 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
 
 ## Not solved yet
 
-### Easy (39)
+### Easy (25)
 
-- [ ] 3110. [score of a string](https://leetcode.com/problems/score-of-a-string/)
-- [ ] 3114. [latest time you can obtain after replacing characters](https://leetcode.com/problems/latest-time-you-can-obtain-after-replacing-characters/)
-- [ ] 3120. [count the number of special characters i](https://leetcode.com/problems/count-the-number-of-special-characters-i/)
-- [ ] 3136. [valid word](https://leetcode.com/problems/valid-word/)
-- [ ] 3146. [permutation difference between two strings](https://leetcode.com/problems/permutation-difference-between-two-strings/)
-- [ ] 3168. [minimum number of chairs in a waiting room](https://leetcode.com/problems/minimum-number-of-chairs-in-a-waiting-room/)
-- [ ] 3210. [find the encrypted string](https://leetcode.com/problems/find-the-encrypted-string/)
-- [ ] 3216. [lexicographically smallest string after a swap](https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap/)
-- [ ] 3248. [snake in matrix](https://leetcode.com/problems/snake-in-matrix/)
-- [ ] 3258. [count substrings that satisfy k constraint i](https://leetcode.com/problems/count-substrings-that-satisfy-k-constraint-i/)
-- [ ] 3274. [check if two chessboard squares have the same color](https://leetcode.com/problems/check-if-two-chessboard-squares-have-the-same-color/)
-- [ ] 3280. [convert date to binary](https://leetcode.com/problems/convert-date-to-binary/)
-- [ ] 3330. [find the original typed string i](https://leetcode.com/problems/find-the-original-typed-string-i/)
-- [ ] 3340. [check balanced string](https://leetcode.com/problems/check-balanced-string/)
 - [ ] 3407. [substring matching pattern](https://leetcode.com/problems/substring-matching-pattern/)
 - [ ] 3438. [find valid pair of adjacent digits in string](https://leetcode.com/problems/find-valid-pair-of-adjacent-digits-in-string/)
 - [ ] 3442. [maximum difference between even and odd frequency i](https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-i/)
@@ -50,32 +36,9 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3921. [score validator](https://leetcode.com/problems/score-validator/)
 - [ ] 3931. [check adjacent digit differences](https://leetcode.com/problems/check-adjacent-digit-differences/)
 
-### Medium (75)
+### Medium (52)
 
-- [ ] 3106. [lexicographically smallest string after operations with constraint](https://leetcode.com/problems/lexicographically-smallest-string-after-operations-with-constraint/)
-- [ ] 3121. [count the number of special characters ii](https://leetcode.com/problems/count-the-number-of-special-characters-ii/)
-- [ ] 3137. [minimum number of operations to make word k periodic](https://leetcode.com/problems/minimum-number-of-operations-to-make-word-k-periodic/)
-- [ ] 3138. [minimum length of anagram concatenation](https://leetcode.com/problems/minimum-length-of-anagram-concatenation/)
-- [ ] 3143. [maximum points inside the square](https://leetcode.com/problems/maximum-points-inside-the-square/)
-- [ ] 3144. [minimum substring partition of equal character frequency](https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency/)
-- [ ] 3170. [lexicographically minimum string after removing stars](https://leetcode.com/problems/lexicographically-minimum-string-after-removing-stars/)
-- [ ] 3211. [generate binary strings without adjacent zeros](https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/)
-- [ ] 3223. [minimum length of string after operations](https://leetcode.com/problems/minimum-length-of-string-after-operations/)
-- [ ] 3227. [vowels game in a string](https://leetcode.com/problems/vowels-game-in-a-string/)
-- [ ] 3228. [maximum number of operations to move ones to the end](https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end/)
-- [ ] 3234. [count the number of substrings with dominant ones](https://leetcode.com/problems/count-the-number-of-substrings-with-dominant-ones/)
-- [ ] 3271. [hash divided string](https://leetcode.com/problems/hash-divided-string/)
-- [ ] 3291. [minimum number of valid strings to form target i](https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-i/)
-- [ ] 3295. [report spam message](https://leetcode.com/problems/report-spam-message/)
-- [ ] 3297. [count substrings that can be rearranged to contain a string i](https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-i/)
-- [ ] 3302. [find the lexicographically smallest valid sequence](https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/)
-- [ ] 3305. [count of substrings containing every vowel and k consonants i](https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-i/)
-- [ ] 3306. [count of substrings containing every vowel and k consonants ii](https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-ii/)
-- [ ] 3316. [find maximum removals from source string](https://leetcode.com/problems/find-maximum-removals-from-source-string/)
-- [ ] 3324. [find the sequence of strings appeared on the screen](https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen/)
-- [ ] 3325. [count substrings with k frequency characters i](https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/)
 - [ ] 3331. [find subtree sizes after changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/)
-- [ ] 3335. [total characters in string after transformations i](https://leetcode.com/problems/total-characters-in-string-after-transformations-i/)
 - [ ] 3361. [shift distance between two strings](https://leetcode.com/problems/shift-distance-between-two-strings/)
 - [ ] 3365. [rearrange k substrings to form target string](https://leetcode.com/problems/rearrange-k-substrings-to-form-target-string/)
 - [ ] 3387. [maximize amount after two days of conversions](https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions/)
@@ -128,19 +91,9 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3952. [maximum total value of covered indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/)
 - [ ] 3955. [valid binary strings with cost limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/)
 
-### Hard (38)
+### Hard (28)
 
 - [ ] 2484. [count palindromic subsequences](https://leetcode.com/problems/count-palindromic-subsequences/)
-- [ ] 3213. [construct string with minimum cost](https://leetcode.com/problems/construct-string-with-minimum-cost/)
-- [ ] 3260. [find the largest palindrome divisible by k](https://leetcode.com/problems/find-the-largest-palindrome-divisible-by-k/)
-- [ ] 3261. [count substrings that satisfy k constraint ii](https://leetcode.com/problems/count-substrings-that-satisfy-k-constraint-ii/)
-- [ ] 3292. [minimum number of valid strings to form target ii](https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-ii/)
-- [ ] 3298. [count substrings that can be rearranged to contain a string ii](https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-ii/)
-- [ ] 3303. [find the occurrence of first almost equal substring](https://leetcode.com/problems/find-the-occurrence-of-first-almost-equal-substring/)
-- [ ] 3320. [count the number of winning sequences](https://leetcode.com/problems/count-the-number-of-winning-sequences/)
-- [ ] 3327. [check if dfs strings are palindromes](https://leetcode.com/problems/check-if-dfs-strings-are-palindromes/)
-- [ ] 3333. [find the original typed string ii](https://leetcode.com/problems/find-the-original-typed-string-ii/)
-- [ ] 3337. [total characters in string after transformations ii](https://leetcode.com/problems/total-characters-in-string-after-transformations-ii/)
 - [ ] 3343. [count number of balanced permutations](https://leetcode.com/problems/count-number-of-balanced-permutations/)
 - [ ] 3348. [smallest divisible digit product ii](https://leetcode.com/problems/smallest-divisible-digit-product-ii/)
 - [ ] 3352. [count k reducible numbers less than n](https://leetcode.com/problems/count-k-reducible-numbers-less-than-n/)

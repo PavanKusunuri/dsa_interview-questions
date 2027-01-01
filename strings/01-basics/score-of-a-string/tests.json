@@ -1,0 +1,7 @@
+{
+  "fn": "score_of_string",
+  "cases": [
+    [["hello"], 13],
+    [["zaz"], 50]
+  ]
+}

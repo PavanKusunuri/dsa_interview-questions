@@ -1,0 +1,7 @@
+{
+  "fn": "find_permutation_difference",
+  "cases": [
+    [["abc", "bac"], 2],
+    [["abcde", "edbac"], 12]
+  ]
+}

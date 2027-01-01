@@ -1,0 +1,8 @@
+{
+  "fn": "is_valid_word",
+  "cases": [
+    [["234Adas"], true],
+    [["b3"], false],
+    [["a3$e"], false]
+  ]
+}

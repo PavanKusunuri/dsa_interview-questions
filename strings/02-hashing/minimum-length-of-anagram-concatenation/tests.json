@@ -1,0 +1,7 @@
+{
+  "fn": "min_anagram_length",
+  "cases": [
+    [["abba"], 2],
+    [["cdef"], 4]
+  ]
+}

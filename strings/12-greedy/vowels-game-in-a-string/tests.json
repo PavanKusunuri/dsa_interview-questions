@@ -1,0 +1,7 @@
+{
+  "fn": "does_alice_win",
+  "cases": [
+    [["leetcoder"], true],
+    [["bbcd"], false]
+  ]
+}

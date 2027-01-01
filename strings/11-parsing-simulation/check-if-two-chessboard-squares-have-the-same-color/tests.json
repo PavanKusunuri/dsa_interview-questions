@@ -1,0 +1,7 @@
+{
+  "fn": "check_two_chessboards",
+  "cases": [
+    [["a1", "c3"], true],
+    [["a1", "h3"], false]
+  ]
+}

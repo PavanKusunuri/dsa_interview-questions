@@ -1,0 +1,8 @@
+{
+  "fn": "possible_string_count",
+  "cases": [
+    [["abbcccc"], 5],
+    [["abcd"], 1],
+    [["aaaa"], 4]
+  ]
+}

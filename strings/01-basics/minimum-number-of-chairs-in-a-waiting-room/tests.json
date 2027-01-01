@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_chairs",
+  "cases": [
+    [["EEEEEEE"], 7],
+    [["ELELEEL"], 2],
+    [["ELEELEELLL"], 3]
+  ]
+}

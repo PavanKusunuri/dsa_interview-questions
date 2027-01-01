@@ -1,0 +1,7 @@
+{
+  "fn": "clear_stars",
+  "cases": [
+    [["aaba*"], "aab"],
+    [["abc"], "abc"]
+  ]
+}

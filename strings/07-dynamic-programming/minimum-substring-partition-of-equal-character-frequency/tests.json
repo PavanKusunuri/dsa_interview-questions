@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_substrings_in_partition",
+  "cases": [
+    [["fabccddg"], 3],
+    [["abababaccddb"], 2]
+  ]
+}
