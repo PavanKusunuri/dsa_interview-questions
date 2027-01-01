@@ -1,0 +1,7 @@
+{
+  "fn": "reverse_prefix",
+  "cases": [
+    [["abcdefd", "d"], "dcbaefd"],
+    [["abcd", "z"], "abcd"]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "expressive_words",
+  "cases": [
+    [["heeellooo", ["hello", "hi", "helo"]], 1],
+    [["zzzzzyyyyy", ["zzyy", "zy", "zyy"]], 3]
+  ]
+}

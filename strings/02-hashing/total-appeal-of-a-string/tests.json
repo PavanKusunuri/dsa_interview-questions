@@ -1,0 +1,7 @@
+{
+  "fn": "appeal_sum",
+  "cases": [
+    [["abbca"], 28],
+    [["code"], 20]
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["MagicDictionary", "build_dict", "search", "search", "search", "search"], [[], [["hello", "leetcode"]], ["hello"], ["hhllo"], ["hell"], ["leetcoded"]]], [null, null, false, true, false, false]]
+  ]
+}

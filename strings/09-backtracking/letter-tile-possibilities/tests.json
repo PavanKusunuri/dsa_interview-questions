@@ -1,0 +1,8 @@
+{
+  "fn": "num_tile_possibilities",
+  "cases": [
+    [["AAB"], 8],
+    [["AAABBC"], 188],
+    [["V"], 1]
+  ]
+}

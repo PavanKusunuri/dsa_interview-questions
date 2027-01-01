@@ -1,0 +1,9 @@
+{
+  "fn": "is_additive_number",
+  "cases": [
+    [["112358"], true],
+    [["199100199"], true],
+    [["1023"], false],
+    [["101"], true]
+  ]
+}

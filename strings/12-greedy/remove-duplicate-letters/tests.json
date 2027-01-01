@@ -1,0 +1,7 @@
+{
+  "fn": "remove_duplicate_letters",
+  "cases": [
+    [["bcabc"], "abc"],
+    [["cbacdcbc"], "acdb"]
+  ]
+}

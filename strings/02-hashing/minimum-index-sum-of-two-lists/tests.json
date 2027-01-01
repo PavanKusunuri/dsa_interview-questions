@@ -1,0 +1,8 @@
+{
+  "fn": "find_restaurant",
+  "compare": "unordered",
+  "cases": [
+    [[["happy", "sad", "good"], ["sad", "happy", "good"]], ["sad", "happy"]],
+    [[["Shogun", "KFC"], ["KFC", "Shogun"]], ["Shogun", "KFC"]]
+  ]
+}

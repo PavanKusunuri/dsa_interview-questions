@@ -1,0 +1,9 @@
+{
+  "fn": "longest_decomposition",
+  "cases": [
+    [["ghiabcdefhelloadamhelloabcdefghi"], 7],
+    [["merchant"], 1],
+    [["antaprezatepzapreanta"], 11],
+    [["aaaa"], 4]
+  ]
+}

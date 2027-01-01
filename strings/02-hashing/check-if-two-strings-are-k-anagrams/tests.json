@@ -1,0 +1,8 @@
+{
+  "fn": "are_k_anagrams",
+  "cases": [
+    [["anagram", "grammar", 3], true],
+    [["geeks", "eggkf", 1], false],
+    [["fodr", "gork", 2], true]
+  ]
+}

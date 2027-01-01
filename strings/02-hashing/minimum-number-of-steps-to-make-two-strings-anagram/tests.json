@@ -1,0 +1,8 @@
+{
+  "fn": "min_steps",
+  "cases": [
+    [["bab", "aba"], 1],
+    [["leetcode", "practice"], 5],
+    [["anagram", "mangaar"], 0]
+  ]
+}

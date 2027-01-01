@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["Codec", "encode", "decode"], [[], [["lint", "co#de", "", "5#x"]], ["4#lint5#co#de0#3#5#x"]]], [null, "4#lint5#co#de0#3#5#x", ["lint", "co#de", "", "5#x"]]]
+  ]
+}

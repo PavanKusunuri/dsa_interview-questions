@@ -1,0 +1,10 @@
+{
+  "fn": "strong_password_checker",
+  "cases": [
+    [["a"], 5],
+    [["aA1"], 3],
+    [["1337C0d3"], 0],
+    [["aaaaaaaaaaaaaaaaaaaaa"], 7],
+    [["bbaaaaaaaaaaaaaaacccccc"], 8]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "sum_scores",
+  "cases": [
+    [["babab"], 9],
+    [["azbazbzaz"], 14]
+  ]
+}

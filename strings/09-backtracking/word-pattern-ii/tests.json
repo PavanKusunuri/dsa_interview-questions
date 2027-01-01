@@ -1,0 +1,8 @@
+{
+  "fn": "word_pattern_match",
+  "cases": [
+    [["abab", "redblueredblue"], true],
+    [["aaaa", "asdasdasdasd"], true],
+    [["aabb", "xyzabcxzyabc"], false]
+  ]
+}

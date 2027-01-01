@@ -1,0 +1,8 @@
+{
+  "fn": "partition_string",
+  "cases": [
+    [["abacaba"], 4],
+    [["ssssss"], 6],
+    [["abc"], 1]
+  ]
+}

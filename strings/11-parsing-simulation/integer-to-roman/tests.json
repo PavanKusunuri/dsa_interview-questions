@@ -1,0 +1,8 @@
+{
+  "fn": "int_to_roman",
+  "cases": [
+    [[3749], "MMMDCCXLIX"],
+    [[58], "LVIII"],
+    [[1994], "MCMXCIV"]
+  ]
+}

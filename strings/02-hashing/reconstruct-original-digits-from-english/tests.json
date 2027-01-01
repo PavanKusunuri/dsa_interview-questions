@@ -1,0 +1,7 @@
+{
+  "fn": "original_digits",
+  "cases": [
+    [["owoztneoer"], "012"],
+    [["fviefuro"], "45"]
+  ]
+}

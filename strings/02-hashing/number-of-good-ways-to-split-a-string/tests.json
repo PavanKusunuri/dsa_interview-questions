@@ -1,0 +1,7 @@
+{
+  "fn": "num_splits",
+  "cases": [
+    [["aacaba"], 2],
+    [["abcd"], 1]
+  ]
+}

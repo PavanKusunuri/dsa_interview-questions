@@ -1,0 +1,7 @@
+{
+  "fn": "remove_comments",
+  "cases": [
+    [[["a/*comment", "line", "more_comment*/b"]], ["ab"]],
+    [[["int x; // note", "/* block */", "y();"]], ["int x; ", "y();"]]
+  ]
+}

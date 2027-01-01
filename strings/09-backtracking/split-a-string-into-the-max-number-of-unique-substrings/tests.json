@@ -1,0 +1,8 @@
+{
+  "fn": "max_unique_split",
+  "cases": [
+    [["ababccc"], 5],
+    [["aba"], 2],
+    [["aa"], 1]
+  ]
+}

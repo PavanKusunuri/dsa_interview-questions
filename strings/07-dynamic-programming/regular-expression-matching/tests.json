@@ -1,0 +1,10 @@
+{
+  "fn": "is_match",
+  "cases": [
+    [["aa", "a"], false],
+    [["aa", "a*"], true],
+    [["ab", ".*"], true],
+    [["aab", "c*a*b"], true],
+    [["mississippi", "mis*is*p*."], false]
+  ]
+}

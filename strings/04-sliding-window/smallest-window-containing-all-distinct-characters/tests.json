@@ -1,0 +1,9 @@
+{
+  "fn": "smallest_distinct_window",
+  "cases": [
+    [["aabcbcdbca"], 4],
+    [["aaab"], 2],
+    [["a"], 1],
+    [[""], 0]
+  ]
+}

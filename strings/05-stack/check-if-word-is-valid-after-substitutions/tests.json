@@ -1,0 +1,8 @@
+{
+  "fn": "is_valid_abc",
+  "cases": [
+    [["aabcbc"], true],
+    [["abcabcababcc"], true],
+    [["abccba"], false]
+  ]
+}

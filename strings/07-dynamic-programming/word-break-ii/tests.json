@@ -1,0 +1,8 @@
+{
+  "fn": "word_break_sentences",
+  "compare": "unordered",
+  "cases": [
+    [["catsanddog", ["cat", "cats", "and", "sand", "dog"]], ["cats and dog", "cat sand dog"]],
+    [["catsandog", ["cats", "dog", "sand", "and", "cat"]], []]
+  ]
+}

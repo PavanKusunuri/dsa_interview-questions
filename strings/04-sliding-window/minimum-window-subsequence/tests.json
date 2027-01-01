@@ -1,0 +1,8 @@
+{
+  "fn": "min_window_subsequence",
+  "cases": [
+    [["abcdebdde", "bde"], "bcde"],
+    [["jmeqksfrsdcmsiwvaovztaqenprpvnbstl", "u"], ""],
+    [["aaaa", "aa"], "aa"]
+  ]
+}

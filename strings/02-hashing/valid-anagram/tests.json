@@ -1,0 +1,8 @@
+{
+  "fn": "is_anagram",
+  "cases": [
+    [["anagram", "nagaram"], true],
+    [["rat", "car"], false],
+    [["a", "ab"], false]
+  ]
+}

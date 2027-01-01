@@ -1,0 +1,8 @@
+{
+  "fn": "rotate_string",
+  "cases": [
+    [["abcde", "cdeab"], true],
+    [["abcde", "abced"], false],
+    [["aa", "a"], false]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "longest_nice_substring",
+  "cases": [
+    [["YazaAay"], "aAa"],
+    [["Bb"], "Bb"],
+    [["c"], ""]
+  ]
+}

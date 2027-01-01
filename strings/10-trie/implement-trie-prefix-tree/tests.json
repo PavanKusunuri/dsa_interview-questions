@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["Trie", "insert", "search", "search", "starts_with", "insert", "search"], [[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]]], [null, null, true, false, true, null, true]]
+  ]
+}

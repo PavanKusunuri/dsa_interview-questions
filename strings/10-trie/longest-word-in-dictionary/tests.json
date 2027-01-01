@@ -1,0 +1,7 @@
+{
+  "fn": "longest_word_buildable",
+  "cases": [
+    [[["w", "wo", "wor", "worl", "world"]], "world"],
+    [[["a", "banana", "app", "appl", "ap", "apply", "apple"]], "apple"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_length_encoding",
+  "cases": [
+    [[["time", "me", "bell"]], 10],
+    [[["t"]], 2],
+    [[["me", "time", "me"]], 5]
+  ]
+}

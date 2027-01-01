@@ -1,0 +1,7 @@
+{
+  "fn": "balanced_string_split",
+  "cases": [
+    [["RLRRLLRLRL"], 4],
+    [["LLLLRRRR"], 1]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "check_valid_string",
+  "cases": [
+    [["()"], true],
+    [["(*)"], true],
+    [["(*))"], true],
+    [["*("], false]
+  ]
+}

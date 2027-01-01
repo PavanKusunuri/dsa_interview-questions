@@ -1,0 +1,7 @@
+{
+  "fn": "largest_variance",
+  "cases": [
+    [["aababbb"], 3],
+    [["abcde"], 0]
+  ]
+}

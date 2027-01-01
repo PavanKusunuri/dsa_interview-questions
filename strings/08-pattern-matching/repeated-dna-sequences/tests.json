@@ -1,0 +1,9 @@
+{
+  "fn": "find_repeated_dna_sequences",
+  "compare": "unordered",
+  "cases": [
+    [["AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT"], ["AAAAACCCCC", "CCCCCAAAAA"]],
+    [["AAAAAAAAAAAAA"], ["AAAAAAAAAA"]],
+    [["ACGT"], []]
+  ]
+}

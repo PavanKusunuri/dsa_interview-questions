@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["WordFilter", "f", "f", "f"], [[["apple", "ape"]], ["a", "e"], ["ap", "le"], ["b", "e"]]], [null, 1, 0, -1]]
+  ]
+}

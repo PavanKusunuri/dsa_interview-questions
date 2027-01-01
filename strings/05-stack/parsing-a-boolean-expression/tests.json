@@ -1,0 +1,8 @@
+{
+  "fn": "parse_bool_expr",
+  "cases": [
+    [["&(|(f))"], false],
+    [["|(f,f,f,t)"], true],
+    [["!(&(f,t))"], true]
+  ]
+}

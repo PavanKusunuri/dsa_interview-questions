@@ -1,0 +1,8 @@
+{
+  "fn": "is_rotated_by_two",
+  "cases": [
+    [["amazon", "azonam"], true],
+    [["amazon", "onamaz"], true],
+    [["geeks", "geeks"], false]
+  ]
+}

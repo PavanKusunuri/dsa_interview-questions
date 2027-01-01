@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["TinyUrl", "encode", "encode", "encode", "decode"], [[], ["https://a.com/x"], ["https://b.com/y"], ["https://a.com/x"], ["http://tinyurl.com/2"]]], [null, "http://tinyurl.com/1", "http://tinyurl.com/2", "http://tinyurl.com/1", "https://b.com/y"]]
+  ]
+}

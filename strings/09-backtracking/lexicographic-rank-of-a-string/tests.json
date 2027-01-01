@@ -1,0 +1,8 @@
+{
+  "fn": "lexicographic_rank",
+  "cases": [
+    [["acb"], 2],
+    [["string"], 598],
+    [["abc"], 1]
+  ]
+}

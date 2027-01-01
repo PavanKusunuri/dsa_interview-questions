@@ -1,0 +1,7 @@
+{
+  "fn": "beauty_sum",
+  "cases": [
+    [["aabcb"], 5],
+    [["aabcbaa"], 17]
+  ]
+}

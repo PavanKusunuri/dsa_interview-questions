@@ -1,0 +1,7 @@
+{
+  "fn": "num_similar_groups",
+  "cases": [
+    [[["tars", "rats", "arts", "star"]], 2],
+    [[["omv", "ovm"]], 1]
+  ]
+}

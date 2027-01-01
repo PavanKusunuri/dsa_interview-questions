@@ -1,0 +1,10 @@
+{
+  "fn": "solve_equation",
+  "cases": [
+    [["x+5-3+x=6+x-2"], "x=2"],
+    [["x=x"], "Infinite solutions"],
+    [["2x=x"], "x=0"],
+    [["x=x+2"], "No solution"],
+    [["0x=0"], "Infinite solutions"]
+  ]
+}

@@ -1,0 +1,27 @@
+# Next Closest Time
+
+**Difficulty:** Medium · **Source:** [LeetCode 681](https://leetcode.com/problems/next-closest-time/)
+
+## Problem
+
+Find the next time (possibly tomorrow) that uses only the digits of the given `HH:MM`.
+
+## Example
+
+```text
+input:  "19:34"
+output: "19:39"
+```
+
+## Approach
+
+Step forward minute by minute until all digits are allowed. At most 1440 steps.
+
+## Complexity
+
+- Time: O(1)
+- Space: O(1)
+
+## Code
+
+[Python](solution.py) · [JavaScript](solution.js) · [Test cases](tests.json)

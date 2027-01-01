@@ -1,0 +1,10 @@
+{
+  "fn": "alien_order",
+  "compare": "any_of",
+  "cases": [
+    [[["wrt", "wrf", "er", "ett", "rftt"]], ["wertf"]],
+    [[["z", "x"]], ["zx"]],
+    [[["z", "x", "z"]], [""]],
+    [[["abc", "ab"]], [""]]
+  ]
+}

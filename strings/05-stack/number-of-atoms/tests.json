@@ -1,0 +1,8 @@
+{
+  "fn": "count_of_atoms",
+  "cases": [
+    [["H2O"], "H2O"],
+    [["Mg(OH)2"], "H2MgO2"],
+    [["K4(ON(SO3)2)2"], "K4N2O14S4"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "expand",
+  "compare": "unordered",
+  "cases": [
+    [["{a,b}c{d,e}f"], ["acdf", "acef", "bcdf", "bcef"]],
+    [["abcd"], ["abcd"]]
+  ]
+}

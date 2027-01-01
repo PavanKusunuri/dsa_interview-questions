@@ -1,0 +1,9 @@
+{
+  "fn": "reorganize_string",
+  "compare": "any_of",
+  "cases": [
+    [["aab"], ["aba"]],
+    [["aaab"], [""]],
+    [["vvvlo"], ["vlvov", "vovlv"]]
+  ]
+}

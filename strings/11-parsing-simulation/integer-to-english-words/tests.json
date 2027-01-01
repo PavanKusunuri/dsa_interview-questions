@@ -1,0 +1,9 @@
+{
+  "fn": "number_to_words",
+  "cases": [
+    [[123], "One Hundred Twenty Three"],
+    [[12345], "Twelve Thousand Three Hundred Forty Five"],
+    [[1000010], "One Million Ten"],
+    [[0], "Zero"]
+  ]
+}

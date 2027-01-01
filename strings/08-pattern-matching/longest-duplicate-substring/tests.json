@@ -1,0 +1,9 @@
+{
+  "fn": "longest_dup_substring",
+  "compare": "any_of",
+  "cases": [
+    [["banana"], ["ana"]],
+    [["abcd"], [""]],
+    [["aaaaa"], ["aaaa"]]
+  ]
+}

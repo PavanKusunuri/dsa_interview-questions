@@ -1,0 +1,8 @@
+{
+  "fn": "rank_teams",
+  "cases": [
+    [[["ABC", "ACB", "ABC", "ACB", "ACB"]], "ACB"],
+    [[["WXYZ", "XYZW"]], "XWYZ"],
+    [[["ZMNAGUEDSJYLBOPHRQICWFXTVK"]], "ZMNAGUEDSJYLBOPHRQICWFXTVK"]
+  ]
+}

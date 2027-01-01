@@ -1,0 +1,7 @@
+{
+  "fn": "find_lus_length_pair",
+  "cases": [
+    [["aba", "cdc"], 3],
+    [["aaa", "aaa"], -1]
+  ]
+}

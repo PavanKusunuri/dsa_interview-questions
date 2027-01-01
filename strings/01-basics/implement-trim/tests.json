@@ -1,0 +1,8 @@
+{
+  "fn": "trim",
+  "cases": [
+    [["  hi there \n"], "hi there"],
+    [["\t\t"], ""],
+    [["ok"], "ok"]
+  ]
+}

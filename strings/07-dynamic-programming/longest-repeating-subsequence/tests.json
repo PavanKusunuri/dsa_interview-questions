@@ -1,0 +1,8 @@
+{
+  "fn": "longest_repeating_subsequence",
+  "cases": [
+    [["axxzxy"], 2],
+    [["axxxy"], 2],
+    [["abc"], 0]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "lcs_string",
+  "compare": "any_of",
+  "cases": [
+    [["abcde", "ace"], ["ace"]],
+    [["abc", "def"], [""]]
+  ]
+}

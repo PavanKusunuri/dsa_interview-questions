@@ -1,0 +1,7 @@
+{
+  "fn": "ladder_length",
+  "cases": [
+    [["hit", "cog", ["hot", "dot", "dog", "lot", "log", "cog"]], 5],
+    [["hit", "cog", ["hot", "dot", "dog", "lot", "log"]], 0]
+  ]
+}

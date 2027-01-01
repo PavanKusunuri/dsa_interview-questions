@@ -1,0 +1,8 @@
+{
+  "fn": "max_occurring_char",
+  "cases": [
+    [["sample string"], "s"],
+    [["aabb"], "a"],
+    [["z"], "z"]
+  ]
+}

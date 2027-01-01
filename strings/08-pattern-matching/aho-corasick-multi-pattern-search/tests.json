@@ -1,0 +1,8 @@
+{
+  "fn": "aho_corasick",
+  "cases": [
+    [["ushers", ["he", "she", "his", "hers"]], [1, 1, 0, 1]],
+    [["aaaa", ["a", "aa", "aaa"]], [4, 3, 2]],
+    [["abc", ["x"]], [0]]
+  ]
+}

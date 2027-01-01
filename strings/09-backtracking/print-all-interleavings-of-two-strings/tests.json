@@ -1,0 +1,8 @@
+{
+  "fn": "interleavings",
+  "compare": "unordered",
+  "cases": [
+    [["AB", "C"], ["ABC", "ACB", "CAB"]],
+    [["", "x"], ["x"]]
+  ]
+}

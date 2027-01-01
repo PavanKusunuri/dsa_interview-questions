@@ -1,0 +1,7 @@
+{
+  "fn": "full_justify",
+  "cases": [
+    [[["This", "is", "an", "example", "of", "text", "justification."], 16], ["This    is    an", "example  of text", "justification.  "]],
+    [[["What", "must", "be", "acknowledgment", "shall", "be"], 16], ["What   must   be", "acknowledgment  ", "shall be        "]]
+  ]
+}

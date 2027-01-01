@@ -1,0 +1,8 @@
+{
+  "fn": "convert",
+  "cases": [
+    [["PAYPALISHIRING", 3], "PAHNAPLSIIGYIR"],
+    [["PAYPALISHIRING", 4], "PINALSIGYAHRPI"],
+    [["AB", 1], "AB"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "wonderful_substrings",
+  "cases": [
+    [["aba"], 4],
+    [["aabb"], 9],
+    [["he"], 2]
+  ]
+}

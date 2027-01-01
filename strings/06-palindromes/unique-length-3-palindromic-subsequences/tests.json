@@ -1,0 +1,8 @@
+{
+  "fn": "count_palindromic_subsequence",
+  "cases": [
+    [["aabca"], 3],
+    [["adc"], 0],
+    [["bbcbaba"], 4]
+  ]
+}

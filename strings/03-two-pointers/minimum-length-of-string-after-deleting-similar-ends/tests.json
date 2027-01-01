@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_length",
+  "cases": [
+    [["ca"], 2],
+    [["cabaabac"], 0],
+    [["aabccabba"], 3]
+  ]
+}

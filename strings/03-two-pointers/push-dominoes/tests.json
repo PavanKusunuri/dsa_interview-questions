@@ -1,0 +1,8 @@
+{
+  "fn": "push_dominoes",
+  "cases": [
+    [["RR.L"], "RR.L"],
+    [[".L.R...LR..L.."], "LL.RR.LLRRLL.."],
+    [["R.."], "RRR"]
+  ]
+}

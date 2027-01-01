@@ -1,0 +1,8 @@
+{
+  "fn": "balanced_string",
+  "cases": [
+    [["QWER"], 0],
+    [["QQWE"], 1],
+    [["QQQW"], 2]
+  ]
+}

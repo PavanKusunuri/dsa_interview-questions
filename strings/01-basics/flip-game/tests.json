@@ -1,0 +1,8 @@
+{
+  "fn": "generate_possible_next_moves",
+  "compare": "unordered",
+  "cases": [
+    [["++++"], ["--++", "+--+", "++--"]],
+    [["+"], []]
+  ]
+}

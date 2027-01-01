@@ -1,0 +1,8 @@
+{
+  "fn": "find_lus_length",
+  "cases": [
+    [[["aba", "cdc", "eae"]], 3],
+    [[["aaa", "aaa", "aa"]], -1],
+    [[["aabbcc", "aabbcc", "cb"]], 2]
+  ]
+}

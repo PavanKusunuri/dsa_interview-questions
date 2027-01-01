@@ -1,0 +1,27 @@
+# Flip Game
+
+**Difficulty:** Easy · **Source:** [LeetCode 293](https://leetcode.com/problems/flip-game/)
+
+## Problem
+
+A move turns one adjacent `++` into `--`. Return every possible next state.
+
+## Example
+
+```text
+input:  "++++"
+output: ["--++", "+--+", "++--"]
+```
+
+## Approach
+
+Check each adjacent pair.
+
+## Complexity
+
+- Time: O(n^2)
+- Space: O(n^2) for the output
+
+## Code
+
+[Python](solution.py) · [JavaScript](solution.js) · [Test cases](tests.json)

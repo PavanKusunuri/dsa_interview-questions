@@ -1,0 +1,8 @@
+{
+  "fn": "length_longest_path",
+  "cases": [
+    [["dir\n\tsubdir1\n\tsubdir2\n\t\tfile.ext"], 20],
+    [["a"], 0],
+    [["file1.txt\nfile2.txt"], 9]
+  ]
+}

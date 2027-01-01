@@ -1,0 +1,7 @@
+{
+  "fn": "halves_are_alike",
+  "cases": [
+    [["book"], true],
+    [["textbook"], false]
+  ]
+}

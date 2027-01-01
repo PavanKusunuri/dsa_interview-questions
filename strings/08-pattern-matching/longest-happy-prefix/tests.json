@@ -1,0 +1,8 @@
+{
+  "fn": "longest_prefix",
+  "cases": [
+    [["level"], "l"],
+    [["ababab"], "abab"],
+    [["a"], ""]
+  ]
+}

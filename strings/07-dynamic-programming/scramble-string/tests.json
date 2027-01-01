@@ -1,0 +1,8 @@
+{
+  "fn": "is_scramble",
+  "cases": [
+    [["great", "rgeat"], true],
+    [["abcde", "caebd"], false],
+    [["a", "a"], true]
+  ]
+}

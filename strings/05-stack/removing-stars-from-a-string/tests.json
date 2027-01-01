@@ -1,0 +1,7 @@
+{
+  "fn": "remove_stars",
+  "cases": [
+    [["leet**cod*e"], "lecoe"],
+    [["erase*****"], ""]
+  ]
+}

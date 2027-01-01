@@ -1,0 +1,7 @@
+{
+  "fn": "add_bold_tag",
+  "cases": [
+    [["abcxyz123", ["abc", "123"]], "<b>abc</b>xyz<b>123</b>"],
+    [["aaabbcc", ["aaa", "aab", "bc"]], "<b>aaabbc</b>c"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "count_good_substrings",
+  "cases": [
+    [["xyzzaz"], 1],
+    [["aababcabc"], 4],
+    [["ab"], 0]
+  ]
+}

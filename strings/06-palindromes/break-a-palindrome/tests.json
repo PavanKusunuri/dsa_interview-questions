@@ -1,0 +1,8 @@
+{
+  "fn": "break_palindrome",
+  "cases": [
+    [["abccba"], "aaccba"],
+    [["a"], ""],
+    [["aba"], "abb"]
+  ]
+}

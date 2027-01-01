@@ -1,0 +1,8 @@
+{
+  "fn": "subsequences",
+  "compare": "unordered",
+  "cases": [
+    [["abc"], ["a", "b", "c", "ab", "ac", "bc", "abc"]],
+    [[""], []]
+  ]
+}

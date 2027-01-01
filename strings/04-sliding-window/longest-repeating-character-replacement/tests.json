@@ -1,0 +1,8 @@
+{
+  "fn": "character_replacement",
+  "cases": [
+    [["ABAB", 2], 4],
+    [["AABABBA", 1], 4],
+    [["AAAA", 0], 4]
+  ]
+}

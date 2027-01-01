@@ -1,0 +1,9 @@
+{
+  "fn": "is_strobogrammatic",
+  "cases": [
+    [["69"], true],
+    [["88"], true],
+    [["962"], false],
+    [["6"], false]
+  ]
+}

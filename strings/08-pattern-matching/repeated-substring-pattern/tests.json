@@ -1,0 +1,9 @@
+{
+  "fn": "repeated_substring_pattern",
+  "cases": [
+    [["abab"], true],
+    [["aba"], false],
+    [["abcabcabcabc"], true],
+    [["a"], false]
+  ]
+}

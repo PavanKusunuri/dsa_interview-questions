@@ -1,0 +1,8 @@
+{
+  "fn": "count_distinct_substrings",
+  "cases": [
+    [["abc"], 6],
+    [["aaa"], 3],
+    [["abab"], 7]
+  ]
+}

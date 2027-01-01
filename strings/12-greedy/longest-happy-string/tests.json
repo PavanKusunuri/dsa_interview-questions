@@ -1,0 +1,8 @@
+{
+  "fn": "longest_diverse_string",
+  "compare": "any_of",
+  "cases": [
+    [[1, 1, 7], ["ccaccbcc"]],
+    [[7, 1, 0], ["aabaa"]]
+  ]
+}

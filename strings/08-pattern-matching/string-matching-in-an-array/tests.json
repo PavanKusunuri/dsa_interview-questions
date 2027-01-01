@@ -1,0 +1,8 @@
+{
+  "fn": "string_matching",
+  "compare": "unordered",
+  "cases": [
+    [[["mass", "as", "hero", "superhero"]], ["as", "hero"]],
+    [[["blue", "green", "bu"]], []]
+  ]
+}

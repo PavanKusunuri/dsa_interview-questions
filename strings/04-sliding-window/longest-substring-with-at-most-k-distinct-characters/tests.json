@@ -1,0 +1,8 @@
+{
+  "fn": "length_of_longest_substring_k_distinct",
+  "cases": [
+    [["eceba", 2], 3],
+    [["aa", 1], 2],
+    [["abc", 0], 0]
+  ]
+}

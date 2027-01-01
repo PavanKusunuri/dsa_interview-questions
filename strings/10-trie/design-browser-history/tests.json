@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["BrowserHistory", "visit", "visit", "back", "back", "forward", "visit", "forward", "back"], [["a.com"], ["b.com"], ["c.com"], [1], [1], [1], ["d.com"], [2], [7]]], [null, null, null, "b.com", "a.com", "b.com", null, "d.com", "a.com"]]
+  ]
+}

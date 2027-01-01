@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_delete_sum",
+  "cases": [
+    [["sea", "eat"], 231],
+    [["delete", "leet"], 403]
+  ]
+}

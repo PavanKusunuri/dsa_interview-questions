@@ -1,0 +1,8 @@
+{
+  "fn": "roman_to_int",
+  "cases": [
+    [["III"], 3],
+    [["LVIII"], 58],
+    [["MCMXCIV"], 1994]
+  ]
+}

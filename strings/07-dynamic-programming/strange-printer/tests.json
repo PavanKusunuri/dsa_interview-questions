@@ -1,0 +1,8 @@
+{
+  "fn": "strange_printer",
+  "cases": [
+    [["aaabbb"], 2],
+    [["aba"], 2],
+    [["abcabc"], 5]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "count_word_paths",
+  "cases": [
+    [[["ab", "ba"], "ab"], 4],
+    [[["BBABB", "MAGIC", "IBABB"], "MAGIC"], 1],
+    [[["aa", "aa"], "aaa"], 8],
+    [[["a"], "aa"], 0]
+  ]
+}

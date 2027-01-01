@@ -1,0 +1,8 @@
+{
+  "fn": "longest_beautiful_substring",
+  "cases": [
+    [["aeiaaioaaaaeiiiiouuuooaauuaeiu"], 13],
+    [["aeeeiiiioooauuuaeiou"], 5],
+    [["a"], 0]
+  ]
+}

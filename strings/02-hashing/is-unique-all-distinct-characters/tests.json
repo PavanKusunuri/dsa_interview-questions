@@ -1,0 +1,8 @@
+{
+  "fn": "is_unique",
+  "cases": [
+    [["abcdef"], true],
+    [["hello"], false],
+    [[""], true]
+  ]
+}

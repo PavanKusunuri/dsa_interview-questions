@@ -1,0 +1,8 @@
+{
+  "fn": "is_subsequence",
+  "cases": [
+    [["abc", "ahbgdc"], true],
+    [["axc", "ahbgdc"], false],
+    [["", "a"], true]
+  ]
+}

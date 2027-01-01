@@ -1,0 +1,7 @@
+{
+  "fn": "find_words",
+  "cases": [
+    [[["Hello", "Alaska", "Dad", "Peace"]], ["Alaska", "Dad"]],
+    [[["omk"]], []]
+  ]
+}

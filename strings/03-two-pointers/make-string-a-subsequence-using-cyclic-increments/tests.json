@@ -1,0 +1,8 @@
+{
+  "fn": "can_make_subsequence",
+  "cases": [
+    [["abc", "ad"], true],
+    [["zc", "ad"], true],
+    [["ab", "d"], false]
+  ]
+}

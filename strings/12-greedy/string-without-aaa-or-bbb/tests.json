@@ -1,0 +1,8 @@
+{
+  "fn": "str_without3a3b",
+  "compare": "any_of",
+  "cases": [
+    [[1, 2], ["bab", "abb", "bba"]],
+    [[4, 1], ["aabaa"]]
+  ]
+}

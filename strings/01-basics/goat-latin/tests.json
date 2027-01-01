@@ -1,0 +1,7 @@
+{
+  "fn": "to_goat_latin",
+  "cases": [
+    [["I speak Goat Latin"], "Imaa peaksmaaa oatGmaaaa atinLmaaaaa"],
+    [["apple"], "applemaa"]
+  ]
+}

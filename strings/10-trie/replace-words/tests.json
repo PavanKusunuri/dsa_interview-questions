@@ -1,0 +1,7 @@
+{
+  "fn": "replace_words",
+  "cases": [
+    [[["cat", "bat", "rat"], "the cattle was rattled by the battery"], "the cat was rat by the bat"],
+    [[["a", "b", "c"], "aadsfasf absbs bbab cadsfafs"], "a a b c"]
+  ]
+}

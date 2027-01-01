@@ -1,0 +1,9 @@
+{
+  "fn": "group_anagrams",
+  "compare": "deep_unordered",
+  "cases": [
+    [[["eat", "tea", "tan", "ate", "nat", "bat"]], [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]],
+    [[[""]], [[""]]],
+    [[["a"]], [["a"]]]
+  ]
+}

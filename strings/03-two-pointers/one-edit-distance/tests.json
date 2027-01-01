@@ -1,0 +1,9 @@
+{
+  "fn": "is_one_edit_distance",
+  "cases": [
+    [["ab", "acb"], true],
+    [["", ""], false],
+    [["1203", "1213"], true],
+    [["a", "a"], false]
+  ]
+}

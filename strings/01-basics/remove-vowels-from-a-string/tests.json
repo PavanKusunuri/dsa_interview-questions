@@ -1,0 +1,7 @@
+{
+  "fn": "remove_vowels",
+  "cases": [
+    [["leetcodeisacommunityforcoders"], "ltcdscmmntyfrcdrs"],
+    [["aeiou"], ""]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "are_almost_equal",
+  "cases": [
+    [["bank", "kanb"], true],
+    [["attack", "defend"], false],
+    [["kelb", "kelb"], true]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "next_permutation",
+  "cases": [
+    [["abc"], "acb"],
+    [["cba"], "abc"],
+    [["aab"], "aba"]
+  ]
+}

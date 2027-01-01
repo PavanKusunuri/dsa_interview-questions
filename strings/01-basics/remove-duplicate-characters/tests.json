@@ -1,0 +1,8 @@
+{
+  "fn": "remove_duplicates",
+  "cases": [
+    [["programming"], "progamin"],
+    [["aaaa"], "a"],
+    [[""], ""]
+  ]
+}

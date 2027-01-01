@@ -1,0 +1,7 @@
+{
+  "fn": "remove_occurrences",
+  "cases": [
+    [["daabcbaabcbc", "abc"], "dab"],
+    [["axxxxyyyyb", "xy"], "ab"]
+  ]
+}

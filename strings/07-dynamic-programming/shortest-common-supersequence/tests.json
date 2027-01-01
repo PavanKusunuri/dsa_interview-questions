@@ -1,0 +1,8 @@
+{
+  "fn": "shortest_common_supersequence",
+  "compare": "any_of",
+  "cases": [
+    [["abac", "cab"], ["cabac"]],
+    [["aaaaaaaa", "aaaaaaaa"], ["aaaaaaaa"]]
+  ]
+}

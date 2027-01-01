@@ -1,0 +1,8 @@
+{
+  "fn": "repeated_string_match",
+  "cases": [
+    [["abcd", "cdabcdab"], 3],
+    [["a", "aa"], 2],
+    [["abc", "xyz"], -1]
+  ]
+}

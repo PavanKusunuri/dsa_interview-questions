@@ -1,0 +1,9 @@
+{
+  "fn": "generate_palindromes",
+  "compare": "unordered",
+  "cases": [
+    [["aabb"], ["abba", "baab"]],
+    [["abc"], []],
+    [["aaa"], ["aaa"]]
+  ]
+}

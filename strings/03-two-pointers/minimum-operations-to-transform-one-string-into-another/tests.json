@@ -1,0 +1,8 @@
+{
+  "fn": "min_front_moves",
+  "cases": [
+    [["EACBD", "EABCD"], 3],
+    [["abd", "bad"], 1],
+    [["a", "b"], -1]
+  ]
+}

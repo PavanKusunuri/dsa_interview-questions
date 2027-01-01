@@ -1,0 +1,8 @@
+{
+  "fn": "max_number_of_balloons",
+  "cases": [
+    [["nlaebolko"], 1],
+    [["loonbalxballpoon"], 2],
+    [["leetcode"], 0]
+  ]
+}

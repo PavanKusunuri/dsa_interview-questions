@@ -1,0 +1,8 @@
+{
+  "fn": "max_length_between_equal_characters",
+  "cases": [
+    [["aa"], 0],
+    [["abca"], 2],
+    [["cbzxy"], -1]
+  ]
+}

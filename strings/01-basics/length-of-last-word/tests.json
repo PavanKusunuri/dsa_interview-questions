@@ -1,0 +1,8 @@
+{
+  "fn": "length_of_last_word",
+  "cases": [
+    [["Hello World"], 5],
+    [["   fly me   to   the moon  "], 4],
+    [["a"], 1]
+  ]
+}

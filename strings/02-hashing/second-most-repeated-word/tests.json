@@ -1,0 +1,7 @@
+{
+  "fn": "second_most_repeated",
+  "cases": [
+    [[["aaa", "bbb", "ccc", "bbb", "aaa", "aaa"]], "bbb"],
+    [[["x", "y", "x"]], "y"]
+  ]
+}

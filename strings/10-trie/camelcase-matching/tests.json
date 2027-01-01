@@ -1,0 +1,7 @@
+{
+  "fn": "camel_match",
+  "cases": [
+    [[["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FB"], [true, false, true, true, false]],
+    [[["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FoBaT"], [false, true, false, false, false]]
+  ]
+}

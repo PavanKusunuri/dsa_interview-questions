@@ -1,0 +1,7 @@
+{
+  "fn": "word_squares",
+  "compare": "unordered",
+  "cases": [
+    [[["area", "lead", "wall", "lady", "ball"]], [["wall", "area", "lead", "lady"], ["ball", "area", "lead", "lady"]]]
+  ]
+}

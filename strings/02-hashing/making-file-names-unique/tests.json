@@ -1,0 +1,8 @@
+{
+  "fn": "get_folder_names",
+  "cases": [
+    [[["pes", "fifa", "gta", "pes(2019)"]], ["pes", "fifa", "gta", "pes(2019)"]],
+    [[["gta", "gta(1)", "gta", "avalon"]], ["gta", "gta(1)", "gta(2)", "avalon"]],
+    [[["wano", "wano", "wano", "wano"]], ["wano", "wano(1)", "wano(2)", "wano(3)"]]
+  ]
+}

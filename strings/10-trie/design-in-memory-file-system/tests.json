@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["FileSystem", "ls", "mkdir", "add_content_to_file", "ls", "read_content_from_file", "ls"], [[], ["/"], ["/a/b/c"], ["/a/b/c/d", "hello"], ["/"], ["/a/b/c/d"], ["/a/b/c/d"]]], [null, [], null, null, ["a"], "hello", ["d"]]]
+  ]
+}

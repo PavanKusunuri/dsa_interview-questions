@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_deletions",
+  "cases": [
+    [["aababbab"], 2],
+    [["bbaaaaabb"], 2],
+    [["ab"], 0]
+  ]
+}

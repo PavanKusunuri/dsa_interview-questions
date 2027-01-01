@@ -1,0 +1,9 @@
+{
+  "fn": "remove_b_and_ac",
+  "cases": [
+    [["abc"], ""],
+    [["aacacc"], ""],
+    [["react"], "ret"],
+    [["bcacab"], "ca"]
+  ]
+}

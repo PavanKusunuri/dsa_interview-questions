@@ -1,0 +1,7 @@
+{
+  "fn": "clear_digits",
+  "cases": [
+    [["abc"], "abc"],
+    [["cb34"], ""]
+  ]
+}

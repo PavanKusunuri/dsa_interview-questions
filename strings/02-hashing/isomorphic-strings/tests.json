@@ -1,0 +1,9 @@
+{
+  "fn": "is_isomorphic",
+  "cases": [
+    [["egg", "add"], true],
+    [["foo", "bar"], false],
+    [["paper", "title"], true],
+    [["badc", "baba"], false]
+  ]
+}

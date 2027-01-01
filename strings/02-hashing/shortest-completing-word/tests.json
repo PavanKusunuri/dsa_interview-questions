@@ -1,0 +1,7 @@
+{
+  "fn": "shortest_completing_word",
+  "cases": [
+    [["1s3 PSt", ["step", "steps", "stripe", "stepple"]], "steps"],
+    [["1s3 456", ["looks", "pest", "stew", "show"]], "pest"]
+  ]
+}

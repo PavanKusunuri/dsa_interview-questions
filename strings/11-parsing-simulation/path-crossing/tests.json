@@ -1,0 +1,7 @@
+{
+  "fn": "is_path_crossing",
+  "cases": [
+    [["NES"], false],
+    [["NESWW"], true]
+  ]
+}

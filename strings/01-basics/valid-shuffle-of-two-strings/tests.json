@@ -1,0 +1,8 @@
+{
+  "fn": "is_valid_shuffle",
+  "cases": [
+    [["XY", "12", "X1Y2"], true],
+    [["XY", "12", "Y1X"], false],
+    [["", "", ""], true]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "min_deletion_size",
+  "cases": [
+    [[["cba", "daf", "ghi"]], 1],
+    [[["a", "b"]], 0],
+    [[["zyx", "wvu", "tsr"]], 3]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "valid_palindrome",
+  "cases": [
+    [["aba"], true],
+    [["abca"], true],
+    [["abc"], false],
+    [["deeee"], true]
+  ]
+}

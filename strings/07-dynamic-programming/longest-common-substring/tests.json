@@ -1,0 +1,8 @@
+{
+  "fn": "longest_common_substring",
+  "cases": [
+    [["ABABC", "BABCA"], 4],
+    [["abcdxyz", "xyzabcd"], 4],
+    [["abc", "def"], 0]
+  ]
+}

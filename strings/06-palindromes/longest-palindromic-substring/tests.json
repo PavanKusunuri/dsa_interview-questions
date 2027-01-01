@@ -1,0 +1,10 @@
+{
+  "fn": "longest_palindrome",
+  "compare": "any_of",
+  "cases": [
+    [["babad"], ["bab", "aba"]],
+    [["cbbd"], ["bb"]],
+    [["a"], ["a"]],
+    [["forgeeksskeegfor"], ["geeksskeeg"]]
+  ]
+}

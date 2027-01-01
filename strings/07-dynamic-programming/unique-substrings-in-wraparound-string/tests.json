@@ -1,0 +1,8 @@
+{
+  "fn": "find_substring_in_wraproundstring",
+  "cases": [
+    [["a"], 1],
+    [["cac"], 2],
+    [["zab"], 6]
+  ]
+}

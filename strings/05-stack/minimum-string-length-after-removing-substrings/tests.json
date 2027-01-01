@@ -1,0 +1,7 @@
+{
+  "fn": "min_length_after_removal",
+  "cases": [
+    [["ABFCACDB"], 2],
+    [["ACBBD"], 5]
+  ]
+}

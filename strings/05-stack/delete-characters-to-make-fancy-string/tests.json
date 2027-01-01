@@ -1,0 +1,7 @@
+{
+  "fn": "make_fancy_string",
+  "cases": [
+    [["leeetcode"], "leetcode"],
+    [["aaabaaaa"], "aabaa"]
+  ]
+}

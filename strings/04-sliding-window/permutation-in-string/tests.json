@@ -1,0 +1,9 @@
+{
+  "fn": "check_inclusion",
+  "cases": [
+    [["ab", "eidbaooo"], true],
+    [["ab", "eidboaoo"], false],
+    [["a", "a"], true],
+    [["abc", "ab"], false]
+  ]
+}

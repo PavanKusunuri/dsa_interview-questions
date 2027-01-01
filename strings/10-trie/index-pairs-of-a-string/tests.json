@@ -1,0 +1,7 @@
+{
+  "fn": "index_pairs",
+  "cases": [
+    [["thestoryofleetcodeandme", ["story", "fleet", "leetcode"]], [[3, 7], [9, 13], [10, 17]]],
+    [["ababa", ["aba", "ab"]], [[0, 1], [0, 2], [2, 3], [2, 4]]]
+  ]
+}

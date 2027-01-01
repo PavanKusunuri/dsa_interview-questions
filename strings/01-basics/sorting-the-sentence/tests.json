@@ -1,0 +1,7 @@
+{
+  "fn": "sort_sentence",
+  "cases": [
+    [["is2 sentence4 This1 a3"], "This is a sentence"],
+    [["Me1"], "Me"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "merge_alternately",
+  "cases": [
+    [["abc", "pqr"], "apbqcr"],
+    [["ab", "pqrs"], "apbqrs"],
+    [["abcd", "pq"], "apbqcd"]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "close_strings",
+  "cases": [
+    [["abc", "bca"], true],
+    [["a", "aa"], false],
+    [["cabbba", "abbccc"], true],
+    [["uau", "ssx"], false]
+  ]
+}

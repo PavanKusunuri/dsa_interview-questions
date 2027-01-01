@@ -1,0 +1,8 @@
+{
+  "fn": "is_long_pressed_name",
+  "cases": [
+    [["alex", "aaleex"], true],
+    [["saeed", "ssaaedd"], false],
+    [["abc", "ab"], false]
+  ]
+}

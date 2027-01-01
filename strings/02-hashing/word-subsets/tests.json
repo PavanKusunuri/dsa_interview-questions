@@ -1,0 +1,8 @@
+{
+  "fn": "word_subsets",
+  "compare": "unordered",
+  "cases": [
+    [[["amazon", "apple", "facebook", "google", "leetcode"], ["e", "o"]], ["facebook", "google", "leetcode"]],
+    [[["amazon", "apple", "facebook", "google", "leetcode"], ["lo", "eo"]], ["google", "leetcode"]]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "longest_palindrome_words",
+  "cases": [
+    [[["lc", "cl", "gg"]], 6],
+    [[["ab", "ty", "yt", "lc", "cl", "ab"]], 8],
+    [[["cc", "ll", "xx"]], 2]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "is_prefix_of_word",
+  "cases": [
+    [["i love eating burger", "burg"], 4],
+    [["i am tired", "you"], -1]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "uncommon_from_sentences",
+  "compare": "unordered",
+  "cases": [
+    [["this apple is sweet", "this apple is sour"], ["sweet", "sour"]],
+    [["apple apple", "banana"], ["banana"]]
+  ]
+}

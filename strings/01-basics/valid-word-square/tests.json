@@ -1,0 +1,7 @@
+{
+  "fn": "valid_word_square",
+  "cases": [
+    [[["abcd", "bnrt", "crmy", "dtye"]], true],
+    [[["ball", "area", "read", "lady"]], false]
+  ]
+}

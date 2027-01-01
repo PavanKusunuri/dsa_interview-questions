@@ -1,0 +1,8 @@
+{
+  "fn": "to_snake_case",
+  "cases": [
+    [["helloWorld"], "hello_world"],
+    [["Name"], "name"],
+    [["a"], "a"]
+  ]
+}

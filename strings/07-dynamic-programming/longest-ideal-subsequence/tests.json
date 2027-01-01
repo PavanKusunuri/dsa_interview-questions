@@ -1,0 +1,8 @@
+{
+  "fn": "longest_ideal_string",
+  "cases": [
+    [["acfgbd", 2], 4],
+    [["abcd", 3], 4],
+    [["azaza", 0], 3]
+  ]
+}

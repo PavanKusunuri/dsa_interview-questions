@@ -1,0 +1,8 @@
+{
+  "fn": "infix_to_postfix",
+  "cases": [
+    [["a+b*(c^d-e)^(f+g*h)-i"], "abcd^e-fgh*+^*+i-"],
+    [["a+b-c"], "ab+c-"],
+    [["a^b^c"], "abc^^"]
+  ]
+}

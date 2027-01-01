@@ -1,0 +1,7 @@
+{
+  "fn": "find_replace_string",
+  "cases": [
+    [["abcd", [0, 2], ["a", "cd"], ["eee", "ffff"]], "eeebffff"],
+    [["abcd", [0, 2], ["ab", "ec"], ["eee", "ffff"]], "eeecd"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "distinct_echo_substrings",
+  "cases": [
+    [["abcabcabc"], 3],
+    [["leetcodeleetcode"], 2],
+    [["aaaa"], 2]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "min_rotation",
+  "cases": [
+    [["bca"], "abc"],
+    [["cabab"], "ababc"],
+    [["aaa"], "aaa"]
+  ]
+}

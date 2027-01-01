@@ -1,0 +1,7 @@
+{
+  "fn": "predict_party_victory",
+  "cases": [
+    [["RD"], "Radiant"],
+    [["RDD"], "Dire"]
+  ]
+}

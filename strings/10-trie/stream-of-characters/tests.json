@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["StreamChecker", "query", "query", "query", "query", "query", "query"], [[["cd", "f", "kl"]], ["a"], ["b"], ["c"], ["d"], ["e"], ["f"]]], [null, false, false, false, true, false, true]]
+  ]
+}

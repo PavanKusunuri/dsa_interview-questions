@@ -1,0 +1,10 @@
+{
+  "fn": "detect_capital_use",
+  "cases": [
+    [["USA"], true],
+    [["FlaG"], false],
+    [["leetcode"], true],
+    [["Google"], true],
+    [["g"], true]
+  ]
+}

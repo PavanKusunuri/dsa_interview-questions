@@ -1,0 +1,7 @@
+{
+  "fn": "find_and_replace_pattern",
+  "cases": [
+    [[["abc", "deq", "mee", "aqq", "dkd", "ccc"], "abb"], ["mee", "aqq"]],
+    [[["a", "b", "c"], "a"], ["a", "b", "c"]]
+  ]
+}

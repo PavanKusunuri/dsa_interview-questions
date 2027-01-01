@@ -1,0 +1,8 @@
+{
+  "fn": "take_characters",
+  "cases": [
+    [["aabaaaacaabc", 2], 8],
+    [["a", 1], -1],
+    [["abc", 0], 0]
+  ]
+}

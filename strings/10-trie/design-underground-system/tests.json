@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["UndergroundSystem", "check_in", "check_out", "check_in", "check_out", "get_average_time"], [[], [1, "A", 3], [1, "B", 8], [2, "A", 10], [2, "B", 20], ["A", "B"]]], [null, null, null, null, null, 7.5]]
+  ]
+}

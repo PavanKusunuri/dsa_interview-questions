@@ -1,0 +1,8 @@
+{
+  "fn": "remove_subfolders",
+  "compare": "unordered",
+  "cases": [
+    [[["/a", "/a/b", "/c/d", "/c/d/e", "/c/f"]], ["/a", "/c/d", "/c/f"]],
+    [[["/a/b/c", "/a/b/ca", "/a/b/d"]], ["/a/b/c", "/a/b/ca", "/a/b/d"]]
+  ]
+}

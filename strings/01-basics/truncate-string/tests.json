@@ -1,0 +1,8 @@
+{
+  "fn": "truncate",
+  "cases": [
+    [["Hello World", 8], "Hello..."],
+    [["Hi", 8], "Hi"],
+    [["abcdef", 3], "..."]
+  ]
+}

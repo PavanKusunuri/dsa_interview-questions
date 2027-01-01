@@ -1,0 +1,7 @@
+{
+  "fn": "caesar_cipher",
+  "cases": [
+    [["Hello, World!", 3], "Khoor, Zruog!"],
+    [["abc", -1], "zab"]
+  ]
+}

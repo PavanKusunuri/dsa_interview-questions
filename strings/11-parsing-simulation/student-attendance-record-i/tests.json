@@ -1,0 +1,8 @@
+{
+  "fn": "check_record",
+  "cases": [
+    [["PPALLP"], true],
+    [["PPALLL"], false],
+    [["AA"], false]
+  ]
+}

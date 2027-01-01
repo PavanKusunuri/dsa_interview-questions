@@ -1,0 +1,7 @@
+{
+  "fn": "find_duplicates",
+  "cases": [
+    [["programming"], ["r", "g", "m"]],
+    [["abc"], []]
+  ]
+}

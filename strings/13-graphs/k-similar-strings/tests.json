@@ -1,0 +1,8 @@
+{
+  "fn": "k_similarity",
+  "cases": [
+    [["ab", "ba"], 1],
+    [["abc", "bca"], 2],
+    [["abccaacceecdeea", "bcaacceeccdeaae"], 9]
+  ]
+}

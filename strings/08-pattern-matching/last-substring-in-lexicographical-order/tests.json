@@ -1,0 +1,8 @@
+{
+  "fn": "last_substring",
+  "cases": [
+    [["abab"], "bab"],
+    [["leetcode"], "tcode"],
+    [["zzz"], "zzz"]
+  ]
+}

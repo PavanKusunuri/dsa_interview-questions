@@ -1,0 +1,8 @@
+{
+  "fn": "is_alien_sorted",
+  "cases": [
+    [[["hello", "leetcode"], "hlabcdefgijkmnopqrstuvwxyz"], true],
+    [[["word", "world", "row"], "worldabcefghijkmnpqstuvxyz"], false],
+    [[["apple", "app"], "abcdefghijklmnopqrstuvwxyz"], false]
+  ]
+}

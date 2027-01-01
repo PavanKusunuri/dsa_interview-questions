@@ -1,0 +1,8 @@
+{
+  "fn": "can_permute_palindrome",
+  "cases": [
+    [["code"], false],
+    [["aab"], true],
+    [["carerac"], true]
+  ]
+}

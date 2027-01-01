@@ -1,0 +1,10 @@
+{
+  "fn": "length_of_longest_substring",
+  "cases": [
+    [["abcabcbb"], 3],
+    [["bbbbb"], 1],
+    [["pwwkew"], 3],
+    [["abba"], 2],
+    [[""], 0]
+  ]
+}

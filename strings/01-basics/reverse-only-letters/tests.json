@@ -1,0 +1,8 @@
+{
+  "fn": "reverse_only_letters",
+  "cases": [
+    [["ab-cd"], "dc-ba"],
+    [["a-bC-dEf-ghIj"], "j-Ih-gfE-dCba"],
+    [["123"], "123"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "sum_numbers",
+  "cases": [
+    [["1abc23"], 24],
+    [["geeks4geeks"], 4],
+    [["none"], 0]
+  ]
+}

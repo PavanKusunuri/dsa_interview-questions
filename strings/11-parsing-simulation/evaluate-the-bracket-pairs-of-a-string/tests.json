@@ -1,0 +1,7 @@
+{
+  "fn": "evaluate",
+  "cases": [
+    [["(name)is(age)yearsold", [["name", "bob"], ["age", "two"]]], "bobistwoyearsold"],
+    [["hi(name)", [["a", "b"]]], "hi?"]
+  ]
+}

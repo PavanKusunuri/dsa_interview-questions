@@ -1,0 +1,8 @@
+{
+  "fn": "unique_letter_string",
+  "cases": [
+    [["ABC"], 10],
+    [["ABA"], 8],
+    [["LEETCODE"], 92]
+  ]
+}

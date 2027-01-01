@@ -1,0 +1,7 @@
+{
+  "fn": "custom_sort_string",
+  "cases": [
+    [["cba", "abcd"], "cbad"],
+    [["kqep", "pekeq"], "kqeep"]
+  ]
+}

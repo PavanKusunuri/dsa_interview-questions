@@ -1,0 +1,7 @@
+{
+  "fn": "entity_parser",
+  "cases": [
+    [["&amp; is an entity but &ambassador; is not."], "& is an entity but &ambassador; is not."],
+    [["x &gt; y &amp;gt;"], "x > y &gt;"]
+  ]
+}

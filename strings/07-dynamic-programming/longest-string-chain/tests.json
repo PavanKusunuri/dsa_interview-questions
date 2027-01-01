@@ -1,0 +1,8 @@
+{
+  "fn": "longest_str_chain",
+  "cases": [
+    [[["a", "b", "ba", "bca", "bda", "bdca"]], 4],
+    [[["xbc", "pcxbcf", "xb", "cxbc", "pcxbc"]], 5],
+    [[["abcd", "dbqca"]], 1]
+  ]
+}

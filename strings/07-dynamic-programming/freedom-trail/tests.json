@@ -1,0 +1,7 @@
+{
+  "fn": "find_rotate_steps",
+  "cases": [
+    [["godding", "gd"], 4],
+    [["godding", "godding"], 13]
+  ]
+}

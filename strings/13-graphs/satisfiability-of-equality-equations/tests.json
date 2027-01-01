@@ -1,0 +1,8 @@
+{
+  "fn": "equations_possible",
+  "cases": [
+    [[["a==b", "b!=a"]], false],
+    [[["b==a", "a==b"]], true],
+    [[["a==b", "b==c", "a!=c"]], false]
+  ]
+}

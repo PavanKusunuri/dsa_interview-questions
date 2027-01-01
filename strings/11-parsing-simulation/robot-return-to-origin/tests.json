@@ -1,0 +1,7 @@
+{
+  "fn": "judge_circle",
+  "cases": [
+    [["UD"], true],
+    [["LL"], false]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "longest_palindrome_length",
+  "cases": [
+    [["abccccdd"], 7],
+    [["a"], 1],
+    [["Aa"], 1],
+    [["bb"], 2]
+  ]
+}

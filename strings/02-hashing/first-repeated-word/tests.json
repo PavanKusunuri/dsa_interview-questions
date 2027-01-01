@@ -1,0 +1,7 @@
+{
+  "fn": "first_repeated_word",
+  "cases": [
+    [["he had had he"], "had"],
+    [["a b c"], ""]
+  ]
+}

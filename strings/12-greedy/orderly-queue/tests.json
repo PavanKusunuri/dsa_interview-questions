@@ -1,0 +1,7 @@
+{
+  "fn": "orderly_queue",
+  "cases": [
+    [["cba", 1], "acb"],
+    [["baaca", 3], "aaabc"]
+  ]
+}

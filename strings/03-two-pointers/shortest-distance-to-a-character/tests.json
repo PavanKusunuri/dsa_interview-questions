@@ -1,0 +1,7 @@
+{
+  "fn": "shortest_to_char",
+  "cases": [
+    [["loveleetcode", "e"], [3, 2, 1, 0, 1, 0, 0, 1, 2, 2, 1, 0]],
+    [["aaab", "b"], [3, 2, 1, 0]]
+  ]
+}

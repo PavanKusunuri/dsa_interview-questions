@@ -1,0 +1,8 @@
+{
+  "fn": "can_construct",
+  "cases": [
+    [["a", "b"], false],
+    [["aa", "ab"], false],
+    [["aa", "aab"], true]
+  ]
+}

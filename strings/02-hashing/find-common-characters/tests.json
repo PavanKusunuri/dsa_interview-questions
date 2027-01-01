@@ -1,0 +1,8 @@
+{
+  "fn": "common_chars",
+  "compare": "unordered",
+  "cases": [
+    [[["bella", "label", "roller"]], ["e", "l", "l"]],
+    [[["cool", "lock", "cook"]], ["c", "o"]]
+  ]
+}

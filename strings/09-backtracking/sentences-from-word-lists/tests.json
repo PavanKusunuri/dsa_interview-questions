@@ -1,0 +1,8 @@
+{
+  "fn": "sentences_from_lists",
+  "compare": "unordered",
+  "cases": [
+    [[[["you", "we"], ["have", "are"]]], ["you have", "you are", "we have", "we are"]],
+    [[[["a"]]], ["a"]]
+  ]
+}

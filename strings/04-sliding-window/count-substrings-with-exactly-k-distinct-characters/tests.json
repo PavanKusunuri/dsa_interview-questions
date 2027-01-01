@@ -1,0 +1,8 @@
+{
+  "fn": "count_exactly_k",
+  "cases": [
+    [["pqpqs", 2], 7],
+    [["aba", 2], 3],
+    [["abc", 3], 1]
+  ]
+}

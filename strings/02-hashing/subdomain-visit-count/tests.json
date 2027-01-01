@@ -1,0 +1,8 @@
+{
+  "fn": "subdomain_visits",
+  "compare": "unordered",
+  "cases": [
+    [[["9001 discuss.leetcode.com"]], ["9001 leetcode.com", "9001 discuss.leetcode.com", "9001 com"]],
+    [[["5 a.com", "2 b.com"]], ["5 a.com", "7 com", "2 b.com"]]
+  ]
+}

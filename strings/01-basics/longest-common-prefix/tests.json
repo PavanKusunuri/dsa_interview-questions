@@ -1,0 +1,9 @@
+{
+  "fn": "longest_common_prefix",
+  "cases": [
+    [[["flower", "flow", "flight"]], "fl"],
+    [[["dog", "racecar", "car"]], ""],
+    [[["ab", "a"]], "a"],
+    [[["same", "same"]], "same"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "is_interleave",
+  "cases": [
+    [["aabcc", "dbbca", "aadbbcbcac"], true],
+    [["aabcc", "dbbca", "aadbbbaccc"], false],
+    [["", "", ""], true]
+  ]
+}

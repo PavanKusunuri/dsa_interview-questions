@@ -1,0 +1,7 @@
+{
+  "fn": "dest_city",
+  "cases": [
+    [[[["London", "New York"], ["New York", "Lima"], ["Lima", "Sao Paulo"]]], "Sao Paulo"],
+    [[[["A", "Z"]]], "Z"]
+  ]
+}

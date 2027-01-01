@@ -1,0 +1,7 @@
+{
+  "fn": "longest_continuous_substring",
+  "cases": [
+    [["abacaba"], 2],
+    [["abcde"], 5]
+  ]
+}

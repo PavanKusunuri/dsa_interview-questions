@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["MapSum", "insert", "sum", "insert", "sum", "insert", "sum"], [[], ["apple", 3], ["ap"], ["app", 2], ["ap"], ["apple", 1], ["ap"]]], [null, null, 3, null, 5, null, 3]]
+  ]
+}

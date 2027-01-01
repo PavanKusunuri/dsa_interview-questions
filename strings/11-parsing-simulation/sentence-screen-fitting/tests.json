@@ -1,0 +1,8 @@
+{
+  "fn": "words_typing",
+  "cases": [
+    [[["hello", "world"], 2, 8], 1],
+    [[["a", "bcd", "e"], 3, 6], 2],
+    [[["i", "had", "apple", "pie"], 4, 5], 1]
+  ]
+}

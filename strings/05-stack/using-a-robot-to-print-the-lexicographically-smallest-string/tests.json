@@ -1,0 +1,8 @@
+{
+  "fn": "robot_with_string",
+  "cases": [
+    [["zza"], "azz"],
+    [["bac"], "abc"],
+    [["bdda"], "addb"]
+  ]
+}

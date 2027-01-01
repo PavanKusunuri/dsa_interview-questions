@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["PathSystem", "create_path", "create_path", "create_path", "get", "create_path", "get"], [[], ["/leet", 1], ["/leet/code", 2], ["/leet/code", 3], ["/leet/code"], ["/c/d", 1], ["/c"]]], [null, true, true, false, 2, false, -1]]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "remove_palindrome_sub",
+  "cases": [
+    [["ababa"], 1],
+    [["abb"], 2],
+    [[""], 0]
+  ]
+}

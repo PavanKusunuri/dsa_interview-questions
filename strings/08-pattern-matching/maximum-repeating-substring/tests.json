@@ -1,0 +1,7 @@
+{
+  "fn": "max_repeating",
+  "cases": [
+    [["ababc", "ab"], 2],
+    [["ababc", "ac"], 0]
+  ]
+}

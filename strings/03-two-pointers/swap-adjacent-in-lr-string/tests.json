@@ -1,0 +1,8 @@
+{
+  "fn": "can_transform",
+  "cases": [
+    [["RXXLRXRXL", "XRLXXRRLX"], true],
+    [["X", "L"], false],
+    [["LXXLXRLXXL", "XLLXRXLXLX"], false]
+  ]
+}

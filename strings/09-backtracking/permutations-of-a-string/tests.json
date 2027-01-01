@@ -1,0 +1,8 @@
+{
+  "fn": "string_permutations",
+  "cases": [
+    [["abc"], ["abc", "acb", "bac", "bca", "cab", "cba"]],
+    [["aab"], ["aab", "aba", "baa"]],
+    [["a"], ["a"]]
+  ]
+}

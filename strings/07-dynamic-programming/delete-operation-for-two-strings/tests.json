@@ -1,0 +1,7 @@
+{
+  "fn": "min_delete_steps",
+  "cases": [
+    [["sea", "eat"], 2],
+    [["leetcode", "etco"], 4]
+  ]
+}

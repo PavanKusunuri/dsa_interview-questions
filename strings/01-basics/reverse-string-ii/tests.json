@@ -1,0 +1,8 @@
+{
+  "fn": "reverse_str",
+  "cases": [
+    [["abcdefg", 2], "bacdfeg"],
+    [["abcd", 2], "bacd"],
+    [["abc", 5], "cba"]
+  ]
+}

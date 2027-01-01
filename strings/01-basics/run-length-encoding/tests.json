@@ -1,0 +1,8 @@
+{
+  "fn": "encode",
+  "cases": [
+    [["aaabccccccccccccd"], "3a1b12c1d"],
+    [["abc"], "1a1b1c"],
+    [[""], ""]
+  ]
+}

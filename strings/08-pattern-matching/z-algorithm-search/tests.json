@@ -1,0 +1,8 @@
+{
+  "fn": "z_search",
+  "cases": [
+    [["abracadabra", "abra"], [0, 7]],
+    [["aaaa", "aa"], [0, 1, 2]],
+    [["abc", "abcd"], []]
+  ]
+}

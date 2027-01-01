@@ -1,0 +1,8 @@
+{
+  "fn": "is_robot_bounded",
+  "cases": [
+    [["GGLLGG"], true],
+    [["GG"], false],
+    [["GL"], true]
+  ]
+}

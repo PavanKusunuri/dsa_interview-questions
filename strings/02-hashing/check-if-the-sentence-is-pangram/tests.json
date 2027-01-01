@@ -1,0 +1,7 @@
+{
+  "fn": "check_if_pangram",
+  "cases": [
+    [["thequickbrownfoxjumpsoverthelazydog"], true],
+    [["leetcode"], false]
+  ]
+}

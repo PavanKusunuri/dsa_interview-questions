@@ -1,0 +1,7 @@
+{
+  "fn": "interpret",
+  "cases": [
+    [["G()(al)"], "Goal"],
+    [["(al)G(al)()()G"], "alGalooG"]
+  ]
+}

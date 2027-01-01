@@ -1,0 +1,8 @@
+{
+  "fn": "gcd_of_strings",
+  "cases": [
+    [["ABCABC", "ABC"], "ABC"],
+    [["ABABAB", "ABAB"], "AB"],
+    [["LEET", "CODE"], ""]
+  ]
+}

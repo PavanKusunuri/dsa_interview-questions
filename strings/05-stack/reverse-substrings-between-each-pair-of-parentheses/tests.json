@@ -1,0 +1,8 @@
+{
+  "fn": "reverse_parentheses",
+  "cases": [
+    [["(abcd)"], "dcba"],
+    [["(u(love)i)"], "iloveu"],
+    [["(ed(et(oc))el)"], "leetcode"]
+  ]
+}

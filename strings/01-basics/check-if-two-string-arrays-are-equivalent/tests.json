@@ -1,0 +1,8 @@
+{
+  "fn": "array_strings_are_equal",
+  "cases": [
+    [[["ab", "c"], ["a", "bc"]], true],
+    [[["a", "cb"], ["ab", "c"]], false],
+    [[["abc"], ["ab"]], false]
+  ]
+}

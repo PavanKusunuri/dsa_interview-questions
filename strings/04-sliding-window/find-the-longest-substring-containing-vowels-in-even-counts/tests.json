@@ -1,0 +1,8 @@
+{
+  "fn": "find_the_longest_substring",
+  "cases": [
+    [["eleetminicoworoep"], 13],
+    [["leetcodeisgreat"], 5],
+    [["bcbcbc"], 6]
+  ]
+}

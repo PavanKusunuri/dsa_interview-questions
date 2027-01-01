@@ -1,0 +1,8 @@
+{
+  "fn": "customers_turned_away",
+  "cases": [
+    [[2, "ABBAJJKZKZ"], 0],
+    [[1, "ABCBCA"], 2],
+    [[3, "GACCBDDBAGEE"], 1]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "can_construct_k",
+  "cases": [
+    [["annabelle", 2], true],
+    [["leetcode", 3], false],
+    [["true", 4], true],
+    [["a", 2], false]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "capitalize_words",
+  "cases": [
+    [["hello world"], "Hello World"],
+    [["  two  spaces "], "  Two  Spaces "],
+    [[""], ""]
+  ]
+}

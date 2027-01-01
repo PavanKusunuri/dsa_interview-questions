@@ -1,0 +1,9 @@
+{
+  "fn": "buddy_strings",
+  "cases": [
+    [["ab", "ba"], true],
+    [["ab", "ab"], false],
+    [["aa", "aa"], true],
+    [["abcd", "badc"], false]
+  ]
+}

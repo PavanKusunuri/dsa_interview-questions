@@ -1,0 +1,9 @@
+{
+  "fn": "str_str",
+  "cases": [
+    [["sadbutsad", "sad"], 0],
+    [["leetcode", "leeto"], -1],
+    [["aabaaabaaac", "aabaaac"], 4],
+    [["abc", ""], 0]
+  ]
+}

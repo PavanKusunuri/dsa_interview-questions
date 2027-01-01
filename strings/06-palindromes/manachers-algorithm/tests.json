@@ -1,0 +1,9 @@
+{
+  "fn": "palindrome_radii_longest",
+  "cases": [
+    [["abacaba"], 7],
+    [["abba"], 4],
+    [["abc"], 1],
+    [[""], 0]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "remove_chars",
+  "cases": [
+    [["computer", "cat"], "ompuer"],
+    [["abc", ""], "abc"]
+  ]
+}

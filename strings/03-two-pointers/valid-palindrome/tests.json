@@ -1,0 +1,9 @@
+{
+  "fn": "is_palindrome",
+  "cases": [
+    [["A man, a plan, a canal: Panama"], true],
+    [["race a car"], false],
+    [[" "], true],
+    [["0P"], false]
+  ]
+}

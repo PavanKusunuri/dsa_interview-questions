@@ -1,0 +1,7 @@
+{
+  "fn": "partition_labels",
+  "cases": [
+    [["ababcbacadefegdehijhklij"], [9, 7, 8]],
+    [["eccbbbbdec"], [10]]
+  ]
+}

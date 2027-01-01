@@ -1,0 +1,8 @@
+{
+  "fn": "to_lower_case",
+  "cases": [
+    [["Hello"], "hello"],
+    [["LOVELY-123"], "lovely-123"],
+    [["here"], "here"]
+  ]
+}

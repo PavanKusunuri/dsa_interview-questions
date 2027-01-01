@@ -1,0 +1,7 @@
+{
+  "fn": "shortest_word_distance",
+  "cases": [
+    [[["practice", "makes", "perfect", "coding", "makes"], "makes", "coding"], 1],
+    [[["practice", "makes", "perfect", "coding", "makes"], "makes", "makes"], 3]
+  ]
+}

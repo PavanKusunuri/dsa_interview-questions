@@ -1,0 +1,8 @@
+{
+  "fn": "horspool",
+  "cases": [
+    [["here is a simple example", "example"], 17],
+    [["aaaaab", "aab"], 3],
+    [["abc", "z"], -1]
+  ]
+}

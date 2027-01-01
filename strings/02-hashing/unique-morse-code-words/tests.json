@@ -1,0 +1,7 @@
+{
+  "fn": "unique_morse_representations",
+  "cases": [
+    [[["gin", "zen", "gig", "msg"]], 2],
+    [[["a"]], 1]
+  ]
+}

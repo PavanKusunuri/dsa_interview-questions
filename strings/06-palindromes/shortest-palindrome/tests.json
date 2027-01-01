@@ -1,0 +1,8 @@
+{
+  "fn": "shortest_palindrome",
+  "cases": [
+    [["aacecaaa"], "aaacecaaa"],
+    [["abcd"], "dcbabcd"],
+    [[""], ""]
+  ]
+}

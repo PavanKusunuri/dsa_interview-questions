@@ -1,0 +1,27 @@
+# Basic Calculator III
+
+**Difficulty:** Hard · **Source:** [LeetCode 772](https://leetcode.com/problems/basic-calculator-iii/)
+
+## Problem
+
+Evaluate an expression with `+ - * /` **and** brackets. Division truncates toward zero.
+
+## Example
+
+```text
+input:  "1+1"
+output: 2
+```
+
+## Approach
+
+Basic Calculator II plus recursion: when `(` appears, recursively evaluate up to the matching `)` and treat the result as a number. A shared iterator keeps the position.
+
+## Complexity
+
+- Time: O(n)
+- Space: O(n)
+
+## Code
+
+[Python](solution.py) · [JavaScript](solution.js) · [Test cases](tests.json)

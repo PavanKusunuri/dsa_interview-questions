@@ -1,0 +1,7 @@
+{
+  "fn": "are_occurrences_equal",
+  "cases": [
+    [["abacbc"], true],
+    [["aaabb"], false]
+  ]
+}

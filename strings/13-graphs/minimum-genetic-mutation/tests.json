@@ -1,0 +1,8 @@
+{
+  "fn": "min_mutation",
+  "cases": [
+    [["AACCGGTT", "AACCGGTA", ["AACCGGTA"]], 1],
+    [["AACCGGTT", "AAACGGTA", ["AACCGGTA", "AACCGCTA", "AAACGGTA"]], 2],
+    [["AACCGGTT", "AACCGGTA", []], -1]
+  ]
+}

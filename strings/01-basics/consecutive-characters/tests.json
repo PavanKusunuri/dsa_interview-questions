@@ -1,0 +1,7 @@
+{
+  "fn": "max_power",
+  "cases": [
+    [["leetcode"], 2],
+    [["abbcccddddeeeeedcba"], 5]
+  ]
+}

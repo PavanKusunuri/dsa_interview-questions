@@ -1,0 +1,7 @@
+{
+  "fn": "accounts_merge",
+  "compare": "unordered",
+  "cases": [
+    [[[["John", "a@m.com", "b@m.com"], ["John", "b@m.com", "c@m.com"], ["Mary", "m@m.com"], ["John", "j@m.com"]]], [["John", "a@m.com", "b@m.com", "c@m.com"], ["Mary", "m@m.com"], ["John", "j@m.com"]]]
+  ]
+}

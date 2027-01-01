@@ -1,0 +1,8 @@
+{
+  "fn": "find_the_difference",
+  "cases": [
+    [["abcd", "abcde"], "e"],
+    [["", "y"], "y"],
+    [["aa", "aaa"], "a"]
+  ]
+}

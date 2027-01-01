@@ -1,0 +1,7 @@
+{
+  "fn": "min_stickers",
+  "cases": [
+    [[["with", "example", "science"], "thehat"], 3],
+    [[["notice", "possible"], "basicbasic"], -1]
+  ]
+}

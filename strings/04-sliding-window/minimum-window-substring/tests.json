@@ -1,0 +1,9 @@
+{
+  "fn": "min_window",
+  "cases": [
+    [["ADOBECODEBANC", "ABC"], "BANC"],
+    [["a", "a"], "a"],
+    [["a", "aa"], ""],
+    [["aaflslflsldkalskaaa", "aaa"], "aaa"]
+  ]
+}

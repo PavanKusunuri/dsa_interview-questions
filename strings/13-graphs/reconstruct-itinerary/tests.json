@@ -1,0 +1,7 @@
+{
+  "fn": "find_itinerary",
+  "cases": [
+    [[[["MUC", "LHR"], ["JFK", "MUC"], ["SFO", "SJC"], ["LHR", "SFO"]]], ["JFK", "MUC", "LHR", "SFO", "SJC"]],
+    [[[["JFK", "KUL"], ["JFK", "NRT"], ["NRT", "JFK"]]], ["JFK", "NRT", "JFK", "KUL"]]
+  ]
+}

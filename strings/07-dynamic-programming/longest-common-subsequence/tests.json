@@ -1,0 +1,8 @@
+{
+  "fn": "longest_common_subsequence",
+  "cases": [
+    [["abcde", "ace"], 3],
+    [["abc", "abc"], 3],
+    [["abc", "def"], 0]
+  ]
+}

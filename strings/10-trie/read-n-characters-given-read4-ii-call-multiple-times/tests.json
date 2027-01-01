@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["FileReader", "read", "read", "read", "read"], [["abcdefghij"], [1], [5], [10], [3]]], [null, "a", "bcdef", "ghij", ""]]
+  ]
+}

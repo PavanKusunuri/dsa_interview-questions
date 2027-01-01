@@ -1,0 +1,7 @@
+{
+  "fn": "word_wrap_cost",
+  "cases": [
+    [[["aaa", "bb", "cc", "ddddd"], 6], 10],
+    [[["a"], 5], 0]
+  ]
+}

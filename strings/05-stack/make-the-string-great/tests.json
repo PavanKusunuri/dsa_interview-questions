@@ -1,0 +1,8 @@
+{
+  "fn": "make_good",
+  "cases": [
+    [["leEeetcode"], "leetcode"],
+    [["abBAcC"], ""],
+    [["s"], "s"]
+  ]
+}

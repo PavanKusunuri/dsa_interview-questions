@@ -1,0 +1,9 @@
+{
+  "fn": "backspace_compare",
+  "cases": [
+    [["ab#c", "ad#c"], true],
+    [["ab##", "c#d#"], true],
+    [["a#c", "b"], false],
+    [["bxj##tw", "bxo#j##tw"], true]
+  ]
+}

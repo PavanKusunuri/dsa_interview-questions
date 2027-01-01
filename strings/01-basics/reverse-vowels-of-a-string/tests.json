@@ -1,0 +1,8 @@
+{
+  "fn": "reverse_vowels",
+  "cases": [
+    [["IceCreAm"], "AceCreIm"],
+    [["leetcode"], "leotcede"],
+    [["bcd"], "bcd"]
+  ]
+}

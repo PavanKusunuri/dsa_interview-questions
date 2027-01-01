@@ -1,0 +1,9 @@
+{
+  "fn": "min_number_of_frogs",
+  "cases": [
+    [["croakcroak"], 1],
+    [["crcoakroak"], 2],
+    [["croakcrook"], -1],
+    [["croa"], -1]
+  ]
+}

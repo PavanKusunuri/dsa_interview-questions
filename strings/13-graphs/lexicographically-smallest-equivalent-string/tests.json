@@ -1,0 +1,7 @@
+{
+  "fn": "smallest_equivalent_string",
+  "cases": [
+    [["parker", "morris", "parser"], "makkek"],
+    [["hello", "world", "hold"], "hdld"]
+  ]
+}

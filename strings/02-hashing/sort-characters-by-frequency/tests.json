@@ -1,0 +1,8 @@
+{
+  "fn": "frequency_sort",
+  "cases": [
+    [["tree"], "eert"],
+    [["cccaaa"], "aaaccc"],
+    [["Aabb"], "bbAa"]
+  ]
+}

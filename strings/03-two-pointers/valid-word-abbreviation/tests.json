@@ -1,0 +1,9 @@
+{
+  "fn": "valid_word_abbreviation",
+  "cases": [
+    [["internationalization", "i12iz4n"], true],
+    [["apple", "a2e"], false],
+    [["word", "w0rd"], false],
+    [["word", "4"], true]
+  ]
+}

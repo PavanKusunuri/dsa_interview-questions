@@ -1,0 +1,8 @@
+{
+  "fn": "find_all_recipes",
+  "compare": "unordered",
+  "cases": [
+    [[["bread", "sandwich"], [["yeast", "flour"], ["bread", "meat"]], ["yeast", "flour", "meat"]], ["bread", "sandwich"]],
+    [[["a", "b"], [["b"], ["a"]], ["x"]], []]
+  ]
+}

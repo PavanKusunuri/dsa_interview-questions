@@ -1,0 +1,8 @@
+{
+  "fn": "has_redundant_brackets",
+  "cases": [
+    [["((a+b))"], true],
+    [["(a+(b*c))"], false],
+    [["(a)"], true]
+  ]
+}

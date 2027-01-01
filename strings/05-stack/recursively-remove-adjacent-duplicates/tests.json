@@ -1,0 +1,8 @@
+{
+  "fn": "remove_all_runs",
+  "cases": [
+    [["geeksforgeek"], "gksforgk"],
+    [["abccbccba"], ""],
+    [["acaaabbbacdddd"], "acac"]
+  ]
+}

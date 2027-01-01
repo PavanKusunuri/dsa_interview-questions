@@ -1,0 +1,8 @@
+{
+  "fn": "distinct_subseq_ii",
+  "cases": [
+    [["abc"], 7],
+    [["aba"], 6],
+    [["aaa"], 3]
+  ]
+}

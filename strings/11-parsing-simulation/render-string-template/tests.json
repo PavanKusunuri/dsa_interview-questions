@@ -1,0 +1,7 @@
+{
+  "fn": "render",
+  "cases": [
+    [["Hi {{name}}, you are {{ age }}", {"name": "Ann", "age": 30}], "Hi Ann, you are 30"],
+    [["{{missing}}", {}], "{{missing}}"]
+  ]
+}
