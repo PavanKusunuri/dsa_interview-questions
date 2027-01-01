@@ -1,0 +1,7 @@
+{
+  "fn": "count_prefixes",
+  "cases": [
+    [[["a", "b", "c", "ab", "bc", "abc"], "abc"], 3],
+    [[["a", "a"], "aa"], 2]
+  ]
+}

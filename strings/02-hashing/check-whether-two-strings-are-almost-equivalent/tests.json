@@ -1,0 +1,8 @@
+{
+  "fn": "check_almost_equivalent",
+  "cases": [
+    [["aaaa", "bccb"], false],
+    [["abcdeef", "abaaacc"], true],
+    [["zzzz", "zzza"], true]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "count_vowel_substrings",
+  "cases": [
+    [["aeiouu"], 2],
+    [["unicornarihan"], 0],
+    [["cuaieuouac"], 7]
+  ]
+}

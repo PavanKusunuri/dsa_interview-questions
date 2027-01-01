@@ -1,0 +1,7 @@
+{
+  "fn": "percentage_letter",
+  "cases": [
+    [["foobar", "o"], 33],
+    [["jjjj", "k"], 0]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "first_palindrome",
+  "cases": [
+    [[["abc", "car", "ada", "racecar", "cool"]], "ada"],
+    [[["notapalindrome", "racecar"]], "racecar"],
+    [[["def", "ghi"]], ""]
+  ]
+}

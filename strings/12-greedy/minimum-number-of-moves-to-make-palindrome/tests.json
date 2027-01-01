@@ -1,0 +1,7 @@
+{
+  "fn": "min_moves_to_make_palindrome",
+  "cases": [
+    [["aabb"], 2],
+    [["letelt"], 2]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "digit_count",
+  "cases": [
+    [["1210"], true],
+    [["030"], false]
+  ]
+}

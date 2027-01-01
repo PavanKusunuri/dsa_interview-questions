@@ -1,0 +1,8 @@
+{
+  "fn": "check_string",
+  "cases": [
+    [["aaabbb"], true],
+    [["abab"], false],
+    [["bbb"], true]
+  ]
+}

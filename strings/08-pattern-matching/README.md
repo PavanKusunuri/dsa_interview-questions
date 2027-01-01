@@ -27,3 +27,5 @@ Sorted from easy to hard.
 | 19 | [Suffix Array Construction](suffix-array/README.md) | Hard | - | [py](suffix-array/solution.py) · [js](suffix-array/solution.js) |
 | 20 | [Count Distinct Substrings](count-distinct-substrings/README.md) | Hard | - | [py](count-distinct-substrings/solution.py) · [js](count-distinct-substrings/solution.js) |
 | 21 | [Aho-Corasick Multi-Pattern Search](aho-corasick-multi-pattern-search/README.md) | Hard | - | [py](aho-corasick-multi-pattern-search/solution.py) · [js](aho-corasick-multi-pattern-search/solution.js) |
+| 22 | [Substring with a Given Hash](find-substring-with-given-hash-value/README.md) | Hard | [2156](https://leetcode.com/problems/find-substring-with-given-hash-value/) | [py](find-substring-with-given-hash-value/solution.py) · [js](find-substring-with-given-hash-value/solution.js) |
+| 23 | [Match a Substring After Replacements](match-substring-after-replacement/README.md) | Hard | [2301](https://leetcode.com/problems/match-substring-after-replacement/) | [py](match-substring-after-replacement/solution.py) · [js](match-substring-after-replacement/solution.js) |

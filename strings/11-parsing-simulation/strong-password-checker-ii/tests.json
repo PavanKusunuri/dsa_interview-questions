@@ -1,0 +1,8 @@
+{
+  "fn": "strong_password_checker_ii",
+  "cases": [
+    [["IloveLe3tcode!"], true],
+    [["Me+You--IsMyDream"], false],
+    [["1aB!"], false]
+  ]
+}

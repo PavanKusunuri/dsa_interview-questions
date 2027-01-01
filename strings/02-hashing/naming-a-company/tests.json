@@ -1,0 +1,7 @@
+{
+  "fn": "distinct_names",
+  "cases": [
+    [[["coffee", "donuts", "time", "toffee"]], 6],
+    [[["lack", "back"]], 0]
+  ]
+}

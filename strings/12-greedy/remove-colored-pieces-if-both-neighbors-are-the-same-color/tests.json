@@ -1,0 +1,8 @@
+{
+  "fn": "winner_of_game",
+  "cases": [
+    [["AAABABB"], true],
+    [["AA"], false],
+    [["ABBBBBBBAAA"], false]
+  ]
+}

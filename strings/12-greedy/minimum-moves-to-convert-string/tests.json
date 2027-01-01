@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_moves",
+  "cases": [
+    [["XXX"], 1],
+    [["XXOX"], 2],
+    [["OOOO"], 0]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "maximum_subsequence_count",
+  "cases": [
+    [["abdcdbc", "ac"], 4],
+    [["aabb", "ab"], 6],
+    [["aaa", "aa"], 6]
+  ]
+}

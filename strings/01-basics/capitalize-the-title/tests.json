@@ -1,0 +1,8 @@
+{
+  "fn": "capitalize_title",
+  "cases": [
+    [["capiTalIze tHe titLe"], "Capitalize The Title"],
+    [["First leTTeR of EACH Word"], "First Letter of Each Word"],
+    [["i lOve leetcode"], "i Love Leetcode"]
+  ]
+}

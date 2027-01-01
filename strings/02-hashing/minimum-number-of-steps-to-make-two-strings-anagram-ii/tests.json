@@ -1,0 +1,7 @@
+{
+  "fn": "min_steps",
+  "cases": [
+    [["leetcode", "coats"], 7],
+    [["night", "thing"], 0]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "group_strings",
+  "compare": "any_of",
+  "cases": [
+    [[["a", "b", "ab", "cde"]], [[2, 3]]],
+    [[["a", "ab", "abc"]], [[1, 3]]]
+  ]
+}
