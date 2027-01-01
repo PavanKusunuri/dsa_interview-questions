@@ -1,0 +1,7 @@
+{
+  "fn": "guess_the_word",
+  "cases": [
+    [[["acckzz", "ccbazz", "eiowzz", "abcczz"], "acckzz"], "acckzz"],
+    [[["hamada", "khaled"], "hamada"], "hamada"]
+  ]
+}

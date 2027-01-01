@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["CombinationIterator", "next", "has_next", "next", "has_next", "next", "has_next"], [["abc", 2], [], [], [], [], [], []]], [null, "ab", true, "ac", true, "bc", false]]
+  ]
+}

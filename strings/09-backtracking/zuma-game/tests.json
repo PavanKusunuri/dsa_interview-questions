@@ -1,0 +1,9 @@
+{
+  "fn": "find_min_step",
+  "cases": [
+    [["WRRBBW", "RB"], -1],
+    [["WWRRBBWW", "WRBRW"], 2],
+    [["G", "GGGGG"], 2],
+    [["RRWWRRBBRR", "WB"], 2]
+  ]
+}

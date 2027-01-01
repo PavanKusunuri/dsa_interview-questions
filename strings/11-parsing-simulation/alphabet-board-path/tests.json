@@ -1,0 +1,8 @@
+{
+  "fn": "alphabet_board_path",
+  "cases": [
+    [["leet"], "DDR!UURRR!!DDD!"],
+    [["code"], "RR!DDRR!UUL!R!"],
+    [["zb"], "DDDDD!UUUUUR!"]
+  ]
+}

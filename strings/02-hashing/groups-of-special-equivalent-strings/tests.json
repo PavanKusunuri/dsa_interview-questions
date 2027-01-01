@@ -1,0 +1,7 @@
+{
+  "fn": "num_special_equiv_groups",
+  "cases": [
+    [[["abcd", "cdab", "cbad", "xyzz", "zzxy", "zzyx"]], 3],
+    [[["abc", "acb", "bac", "bca", "cab", "cba"]], 3]
+  ]
+}

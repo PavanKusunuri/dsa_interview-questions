@@ -1,0 +1,6 @@
+{
+  "fn": "people_indexes",
+  "cases": [
+    [[[["leetcode", "google", "facebook"], ["google", "microsoft"], ["google", "facebook"], ["google"], ["amazon"]]], [0, 1, 4]]
+  ]
+}

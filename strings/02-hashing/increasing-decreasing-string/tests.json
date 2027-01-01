@@ -1,0 +1,7 @@
+{
+  "fn": "sort_string",
+  "cases": [
+    [["aaaabbbbcccc"], "abccbaabccba"],
+    [["rat"], "art"]
+  ]
+}

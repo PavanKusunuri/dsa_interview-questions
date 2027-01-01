@@ -3,21 +3,13 @@
 Checklist source: the problem metadata (number, slug, difficulty, topic tags) shipped in the npm package `algo-coach-mcp` 0.3.1. It is a third-party snapshot, not LeetCode's own list, so it may miss some problems.
 
 - Tagged `string` in the snapshot: **755**
-- Solved in this repo: **329**
-- Not solved yet: **426** (listed below). 321 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
+- Solved in this repo: **377**
+- Not solved yet: **378** (listed below). 321 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
 
 ## Not solved yet
 
-### Easy (129)
+### Easy (121)
 
-- [ ] 806. [number of lines to write string](https://leetcode.com/problems/number-of-lines-to-write-string/)
-- [ ] 830. [positions of large groups](https://leetcode.com/problems/positions-of-large-groups/)
-- [ ] 1078. [occurrences after bigram](https://leetcode.com/problems/occurrences-after-bigram/)
-- [ ] 1360. [number of days between two dates](https://leetcode.com/problems/number-of-days-between-two-dates/)
-- [ ] 1370. [increasing decreasing string](https://leetcode.com/problems/increasing-decreasing-string/)
-- [ ] 1374. [generate a string with characters that have odd counts](https://leetcode.com/problems/generate-a-string-with-characters-that-have-odd-counts/)
-- [ ] 1417. [reformat the string](https://leetcode.com/problems/reformat-the-string/)
-- [ ] 1422. [maximum score after splitting a string](https://leetcode.com/problems/maximum-score-after-splitting-a-string/)
 - [ ] 1576. [replace all s to avoid consecutive repeating characters](https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/)
 - [ ] 1592. [rearrange spaces between words](https://leetcode.com/problems/rearrange-spaces-between-words/)
 - [ ] 1629. [slowest key](https://leetcode.com/problems/slowest-key/)
@@ -140,28 +132,8 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3921. [score validator](https://leetcode.com/problems/score-validator/)
 - [ ] 3931. [check adjacent digit differences](https://leetcode.com/problems/check-adjacent-digit-differences/)
 
-### Medium (183)
+### Medium (163)
 
-- [ ] 449. [serialize and deserialize bst](https://leetcode.com/problems/serialize-and-deserialize-bst/)
-- [ ] 481. [magical string](https://leetcode.com/problems/magical-string/)
-- [ ] 756. [pyramid transition matrix](https://leetcode.com/problems/pyramid-transition-matrix/)
-- [ ] 893. [groups of special equivalent strings](https://leetcode.com/problems/groups-of-special-equivalent-strings/)
-- [ ] 955. [delete columns to make sorted ii](https://leetcode.com/problems/delete-columns-to-make-sorted-ii/)
-- [ ] 1016. [binary string with substrings representing 1 to n](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/)
-- [ ] 1081. [smallest subsequence of distinct characters](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/)
-- [ ] 1111. [maximum nesting depth of two valid parentheses strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/)
-- [ ] 1138. [alphabet board path](https://leetcode.com/problems/alphabet-board-path/)
-- [ ] 1170. [compare strings by frequency of the smallest character](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/)
-- [ ] 1247. [minimum swaps to make strings equal](https://leetcode.com/problems/minimum-swaps-to-make-strings-equal/)
-- [ ] 1286. [iterator for combination](https://leetcode.com/problems/iterator-for-combination/)
-- [ ] 1297. [maximum number of occurrences of a substring](https://leetcode.com/problems/maximum-number-of-occurrences-of-a-substring/)
-- [ ] 1324. [print words vertically](https://leetcode.com/problems/print-words-vertically/)
-- [ ] 1348. [tweet counts per frequency](https://leetcode.com/problems/tweet-counts-per-frequency/)
-- [ ] 1418. [display table of food orders in a restaurant](https://leetcode.com/problems/display-table-of-food-orders-in-a-restaurant/)
-- [ ] 1433. [check if a string can break another string](https://leetcode.com/problems/check-if-a-string-can-break-another-string/)
-- [ ] 1447. [simplified fractions](https://leetcode.com/problems/simplified-fractions/)
-- [ ] 1451. [rearrange words in a sentence](https://leetcode.com/problems/rearrange-words-in-a-sentence/)
-- [ ] 1452. [people whose list of favorite companies is not a subset of another list](https://leetcode.com/problems/people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/)
 - [ ] 1513. [number of substrings with only 1s](https://leetcode.com/problems/number-of-substrings-with-only-1s/)
 - [ ] 1529. [minimum suffix flips](https://leetcode.com/problems/minimum-suffix-flips/)
 - [ ] 1540. [can convert string in k moves](https://leetcode.com/problems/can-convert-string-in-k-moves/)
@@ -326,28 +298,8 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3952. [maximum total value of covered indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/)
 - [ ] 3955. [valid binary strings with cost limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/)
 
-### Hard (114)
+### Hard (94)
 
-- [ ] 466. [count the repetitions](https://leetcode.com/problems/count-the-repetitions/)
-- [ ] 488. [zuma game](https://leetcode.com/problems/zuma-game/)
-- [ ] 736. [parse lisp expression](https://leetcode.com/problems/parse-lisp-expression/)
-- [ ] 761. [special binary string](https://leetcode.com/problems/special-binary-string/)
-- [ ] 770. [basic calculator iv](https://leetcode.com/problems/basic-calculator-iv/)
-- [ ] 843. [guess the word](https://leetcode.com/problems/guess-the-word/)
-- [ ] 902. [numbers at most n given digit set](https://leetcode.com/problems/numbers-at-most-n-given-digit-set/)
-- [ ] 903. [valid permutations for di sequence](https://leetcode.com/problems/valid-permutations-for-di-sequence/)
-- [ ] 906. [super palindromes](https://leetcode.com/problems/super-palindromes/)
-- [ ] 936. [stamping the sequence](https://leetcode.com/problems/stamping-the-sequence/)
-- [ ] 943. [find the shortest superstring](https://leetcode.com/problems/find-the-shortest-superstring/)
-- [ ] 960. [delete columns to make sorted iii](https://leetcode.com/problems/delete-columns-to-make-sorted-iii/)
-- [ ] 972. [equal rational numbers](https://leetcode.com/problems/equal-rational-numbers/)
-- [ ] 1028. [recover a tree from preorder traversal](https://leetcode.com/problems/recover-a-tree-from-preorder-traversal/)
-- [ ] 1096. [brace expansion ii](https://leetcode.com/problems/brace-expansion-ii/)
-- [ ] 1278. [palindrome partitioning iii](https://leetcode.com/problems/palindrome-partitioning-iii/)
-- [ ] 1307. [verbal arithmetic puzzle](https://leetcode.com/problems/verbal-arithmetic-puzzle/)
-- [ ] 1320. [minimum distance to type a word using two fingers](https://leetcode.com/problems/minimum-distance-to-type-a-word-using-two-fingers/)
-- [ ] 1397. [find all good strings](https://leetcode.com/problems/find-all-good-strings/)
-- [ ] 1416. [restore the array](https://leetcode.com/problems/restore-the-array/)
 - [ ] 1505. [minimum possible integer after at most k adjacent swaps on digits](https://leetcode.com/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/)
 - [ ] 1520. [maximum number of non overlapping substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/)
 - [ ] 1531. [string compression ii](https://leetcode.com/problems/string-compression-ii/)

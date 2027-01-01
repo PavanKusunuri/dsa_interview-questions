@@ -1,0 +1,7 @@
+{
+  "fn": "arrange_words",
+  "cases": [
+    [["Leetcode is cool"], "Is cool leetcode"],
+    [["Keep calm and code on"], "On and keep calm code"]
+  ]
+}

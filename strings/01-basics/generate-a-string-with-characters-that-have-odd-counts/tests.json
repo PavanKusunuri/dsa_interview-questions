@@ -1,0 +1,8 @@
+{
+  "fn": "generate_the_string",
+  "cases": [
+    [[4], "aaab"],
+    [[2], "ab"],
+    [[7], "aaaaaaa"]
+  ]
+}

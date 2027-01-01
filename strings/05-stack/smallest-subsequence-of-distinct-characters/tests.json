@@ -1,0 +1,7 @@
+{
+  "fn": "smallest_subsequence",
+  "cases": [
+    [["bcabc"], "abc"],
+    [["cbacdcbc"], "acdb"]
+  ]
+}

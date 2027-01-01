@@ -1,0 +1,7 @@
+{
+  "fn": "pyramid_transition",
+  "cases": [
+    [["BCD", ["BCC", "CDE", "CEA", "FFF"]], true],
+    [["AAAA", ["AAB", "AAC", "BCD", "BBE", "DEF"]], false]
+  ]
+}

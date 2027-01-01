@@ -1,0 +1,8 @@
+{
+  "fn": "get_max_repetitions",
+  "cases": [
+    [["acb", 4, "ab", 2], 2],
+    [["acb", 1, "acb", 1], 1],
+    [["aaa", 3, "aa", 1], 4]
+  ]
+}

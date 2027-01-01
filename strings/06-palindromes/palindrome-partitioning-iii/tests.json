@@ -1,0 +1,8 @@
+{
+  "fn": "palindrome_partition_iii",
+  "cases": [
+    [["abc", 2], 1],
+    [["aabbc", 3], 0],
+    [["leetcode", 8], 0]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_distance",
+  "cases": [
+    [["CAKE"], 3],
+    [["HAPPY"], 6]
+  ]
+}

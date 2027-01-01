@@ -1,0 +1,8 @@
+{
+  "fn": "stamping_works",
+  "cases": [
+    [["abc", "ababc"], true],
+    [["abca", "aabcaca"], true],
+    [["abc", "abd"], false]
+  ]
+}

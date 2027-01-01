@@ -1,0 +1,8 @@
+{
+  "fn": "is_solvable",
+  "cases": [
+    [[["SEND", "MORE"], "MONEY"], true],
+    [[["SIX", "SEVEN", "SEVEN"], "TWENTY"], true],
+    [[["LEET", "CODE"], "POINT"], false]
+  ]
+}

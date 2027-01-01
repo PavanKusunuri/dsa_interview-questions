@@ -1,0 +1,8 @@
+{
+  "fn": "check_if_can_break",
+  "cases": [
+    [["abc", "xya"], true],
+    [["abe", "acd"], false],
+    [["leetcodee", "interview"], true]
+  ]
+}

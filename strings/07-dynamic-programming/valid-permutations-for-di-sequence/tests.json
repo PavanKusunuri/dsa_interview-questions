@@ -1,0 +1,9 @@
+{
+  "fn": "num_perms_di_sequence",
+  "cases": [
+    [["DID"], 5],
+    [["D"], 1],
+    [["II"], 1],
+    [["ID"], 2]
+  ]
+}

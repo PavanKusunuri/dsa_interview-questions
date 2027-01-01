@@ -1,0 +1,7 @@
+{
+  "fn": "superstring_length",
+  "cases": [
+    [[["alex", "loves", "leetcode"]], 17],
+    [[["catg", "ctaagt", "gcta", "ttca", "atgcatc"]], 16]
+  ]
+}

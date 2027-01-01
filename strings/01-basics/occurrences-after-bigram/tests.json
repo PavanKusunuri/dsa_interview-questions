@@ -1,0 +1,7 @@
+{
+  "fn": "find_ocurrences",
+  "cases": [
+    [["alice is a good girl she is a good student", "a", "good"], ["girl", "student"]],
+    [["we will we will rock you", "we", "will"], ["we", "rock"]]
+  ]
+}

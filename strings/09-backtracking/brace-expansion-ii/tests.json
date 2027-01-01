@@ -1,0 +1,7 @@
+{
+  "fn": "brace_expansion_ii",
+  "cases": [
+    [["{a,b}{c,{d,e}}"], ["ac", "ad", "ae", "bc", "bd", "be"]],
+    [["{{a,z},a{b,c},{ab,z}}"], ["a", "ab", "ac", "z"]]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "superpalindromes_in_range",
+  "cases": [
+    [["4", "1000"], 4],
+    [["1", "2"], 1]
+  ]
+}

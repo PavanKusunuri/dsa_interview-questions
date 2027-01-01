@@ -1,0 +1,7 @@
+{
+  "fn": "num_smaller_by_frequency",
+  "cases": [
+    [[["cbd"], ["zaaaz"]], [1]],
+    [[["bbb", "cc"], ["a", "aa", "aaa", "aaaa"]], [1, 2]]
+  ]
+}
