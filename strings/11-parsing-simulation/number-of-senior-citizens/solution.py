@@ -1,0 +1,2 @@
+def count_seniors(details: list[str]) -> int:
+    return sum(int(d[11:13]) > 60 for d in details)

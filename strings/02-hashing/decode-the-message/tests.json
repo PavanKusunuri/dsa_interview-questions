@@ -1,0 +1,7 @@
+{
+  "fn": "decode_message",
+  "cases": [
+    [["the quick brown fox jumps over the lazy dog", "vkbs bs t suepuv"], "this is a secret"],
+    [["eljuxhpwnyrdgtqkviszcfmabo", "zwx hnfx lqantp mnoeius ycgk vcnjrdb"], "the five boxing wizards jump quickly"]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "maximum_cost_substring",
+  "cases": [
+    [["adaa", "d", [-1000]], 2],
+    [["abc", "abc", [-1, -1, -1]], 0]
+  ]
+}

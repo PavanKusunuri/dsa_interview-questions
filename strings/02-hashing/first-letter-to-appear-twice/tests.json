@@ -1,0 +1,7 @@
+{
+  "fn": "repeated_character",
+  "cases": [
+    [["abccbaacz"], "c"],
+    [["abcdd"], "d"]
+  ]
+}

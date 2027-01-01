@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_recolors",
+  "cases": [
+    [["WBBWWBBWBW", 7], 3],
+    [["WBWBBBW", 2], 0]
+  ]
+}

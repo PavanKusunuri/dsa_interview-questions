@@ -1,0 +1,8 @@
+{
+  "fn": "equal_frequency",
+  "cases": [
+    [["abcc"], true],
+    [["aazz"], false],
+    [["bac"], true]
+  ]
+}

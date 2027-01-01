@@ -1,0 +1,8 @@
+{
+  "fn": "make_smallest_palindrome",
+  "cases": [
+    [["egcfe"], "efcfe"],
+    [["abcd"], "abba"],
+    [["seven"], "neven"]
+  ]
+}

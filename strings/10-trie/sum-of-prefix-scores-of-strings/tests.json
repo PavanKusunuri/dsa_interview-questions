@@ -1,0 +1,7 @@
+{
+  "fn": "sum_prefix_scores",
+  "cases": [
+    [[["abc", "ab", "bc", "b"]], [5, 4, 3, 2]],
+    [[["abcd"]], [4]]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "seconds_to_remove_occurrences",
+  "cases": [
+    [["0110101"], 4],
+    [["11100"], 0]
+  ]
+}

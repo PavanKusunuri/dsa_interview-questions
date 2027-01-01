@@ -1,0 +1,8 @@
+{
+  "fn": "best_closing_time",
+  "cases": [
+    [["YYNY"], 2],
+    [["NNNNN"], 0],
+    [["YYYY"], 4]
+  ]
+}

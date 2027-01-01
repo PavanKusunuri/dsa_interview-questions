@@ -1,0 +1,7 @@
+{
+  "fn": "count_anagrams",
+  "cases": [
+    [["too hot"], 18],
+    [["aa"], 1]
+  ]
+}

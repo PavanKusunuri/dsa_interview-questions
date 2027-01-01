@@ -1,0 +1,7 @@
+{
+  "fn": "max_palindromes",
+  "cases": [
+    [["abaccdbbd", 3], 2],
+    [["adbcda", 2], 0]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "is_it_possible",
+  "cases": [
+    [["ac", "b"], false],
+    [["abcc", "aab"], true],
+    [["abcde", "fghij"], true]
+  ]
+}

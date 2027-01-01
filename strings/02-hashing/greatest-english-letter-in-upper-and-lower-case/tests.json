@@ -1,0 +1,8 @@
+{
+  "fn": "greatest_letter",
+  "cases": [
+    [["lEeTcOdE"], "E"],
+    [["arRAzFif"], "R"],
+    [["AbCdEfGhIjK"], ""]
+  ]
+}

@@ -3,35 +3,13 @@
 Checklist source: the problem metadata (number, slug, difficulty, topic tags) shipped in the npm package `algo-coach-mcp` 0.3.1. It is a third-party snapshot, not LeetCode's own list, so it may miss some problems.
 
 - Tagged `string` in the snapshot: **755**
-- Solved in this repo: **494**
-- Not solved yet: **261** (listed below). 261 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
+- Solved in this repo: **545**
+- Not solved yet: **210** (listed below). 210 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
 
 ## Not solved yet
 
-### Easy (76)
+### Easy (54)
 
-- [ ] 2309. [greatest english letter in upper and lower case](https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/)
-- [ ] 2315. [count asterisks](https://leetcode.com/problems/count-asterisks/)
-- [ ] 2325. [decode the message](https://leetcode.com/problems/decode-the-message/)
-- [ ] 2351. [first letter to appear twice](https://leetcode.com/problems/first-letter-to-appear-twice/)
-- [ ] 2379. [minimum recolors to get k consecutive black blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/)
-- [ ] 2399. [check distances between same letters](https://leetcode.com/problems/check-distances-between-same-letters/)
-- [ ] 2409. [count days spent together](https://leetcode.com/problems/count-days-spent-together/)
-- [ ] 2418. [sort the people](https://leetcode.com/problems/sort-the-people/)
-- [ ] 2423. [remove letter to equalize frequency](https://leetcode.com/problems/remove-letter-to-equalize-frequency/)
-- [ ] 2437. [number of valid clock times](https://leetcode.com/problems/number-of-valid-clock-times/)
-- [ ] 2446. [determine if two events have conflict](https://leetcode.com/problems/determine-if-two-events-have-conflict/)
-- [ ] 2451. [odd string difference](https://leetcode.com/problems/odd-string-difference/)
-- [ ] 2490. [circular sentence](https://leetcode.com/problems/circular-sentence/)
-- [ ] 2496. [maximum value of a string in an array](https://leetcode.com/problems/maximum-value-of-a-string-in-an-array/)
-- [ ] 2506. [count pairs of similar strings](https://leetcode.com/problems/count-pairs-of-similar-strings/)
-- [ ] 2515. [shortest distance to target string in a circular array](https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/)
-- [ ] 2586. [count the number of vowel strings in range](https://leetcode.com/problems/count-the-number-of-vowel-strings-in-range/)
-- [ ] 2609. [find the longest balanced substring of a binary string](https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string/)
-- [ ] 2678. [number of senior citizens](https://leetcode.com/problems/number-of-senior-citizens/)
-- [ ] 2697. [lexicographically smallest palindrome](https://leetcode.com/problems/lexicographically-smallest-palindrome/)
-- [ ] 2710. [remove trailing zeros from a string](https://leetcode.com/problems/remove-trailing-zeros-from-a-string/)
-- [ ] 2716. [minimize string length](https://leetcode.com/problems/minimize-string-length/)
 - [ ] 2744. [find maximum number of string pairs](https://leetcode.com/problems/find-maximum-number-of-string-pairs/)
 - [ ] 2788. [split strings by separator](https://leetcode.com/problems/split-strings-by-separator/)
 - [ ] 2810. [faulty keyboard](https://leetcode.com/problems/faulty-keyboard/)
@@ -87,27 +65,8 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3921. [score validator](https://leetcode.com/problems/score-validator/)
 - [ ] 3931. [check adjacent digit differences](https://leetcode.com/problems/check-adjacent-digit-differences/)
 
-### Medium (122)
+### Medium (103)
 
-- [ ] 2311. [longest binary subsequence less than or equal to k](https://leetcode.com/problems/longest-binary-subsequence-less-than-or-equal-to-k/)
-- [ ] 2343. [query kth smallest trimmed number](https://leetcode.com/problems/query-kth-smallest-trimmed-number/)
-- [ ] 2375. [construct smallest number from di string](https://leetcode.com/problems/construct-smallest-number-from-di-string/)
-- [ ] 2380. [time needed to rearrange a binary string](https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string/)
-- [ ] 2384. [largest palindromic number](https://leetcode.com/problems/largest-palindromic-number/)
-- [ ] 2391. [minimum amount of time to collect garbage](https://leetcode.com/problems/minimum-amount-of-time-to-collect-garbage/)
-- [ ] 2452. [words within two edits of dictionary](https://leetcode.com/problems/words-within-two-edits-of-dictionary/)
-- [ ] 2456. [most popular video creator](https://leetcode.com/problems/most-popular-video-creator/)
-- [ ] 2483. [minimum penalty for a shop](https://leetcode.com/problems/minimum-penalty-for-a-shop/)
-- [ ] 2512. [reward top k students](https://leetcode.com/problems/reward-top-k-students/)
-- [ ] 2522. [partition string into substrings with values at most k](https://leetcode.com/problems/partition-string-into-substrings-with-values-at-most-k/)
-- [ ] 2531. [make number of distinct characters equal](https://leetcode.com/problems/make-number-of-distinct-characters-equal/)
-- [ ] 2546. [apply bitwise operations to make strings equal](https://leetcode.com/problems/apply-bitwise-operations-to-make-strings-equal/)
-- [ ] 2559. [count vowel strings in ranges](https://leetcode.com/problems/count-vowel-strings-in-ranges/)
-- [ ] 2564. [substring xor queries](https://leetcode.com/problems/substring-xor-queries/)
-- [ ] 2575. [find the divisibility array of a string](https://leetcode.com/problems/find-the-divisibility-array-of-a-string/)
-- [ ] 2606. [find the substring with maximum cost](https://leetcode.com/problems/find-the-substring-with-maximum-cost/)
-- [ ] 2645. [minimum additions to make valid string](https://leetcode.com/problems/minimum-additions-to-make-valid-string/)
-- [ ] 2712. [minimum cost to make all characters equal](https://leetcode.com/problems/minimum-cost-to-make-all-characters-equal/)
 - [ ] 2730. [find the longest semi repetitive substring](https://leetcode.com/problems/find-the-longest-semi-repetitive-substring/)
 - [ ] 2734. [lexicographically smallest string after substring operation](https://leetcode.com/problems/lexicographically-smallest-string-after-substring-operation/)
 - [ ] 2746. [decremental string concatenation](https://leetcode.com/problems/decremental-string-concatenation/)
@@ -212,19 +171,9 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3952. [maximum total value of covered indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/)
 - [ ] 3955. [valid binary strings with cost limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/)
 
-### Hard (63)
+### Hard (53)
 
-- [ ] 2416. [sum of prefix scores of strings](https://leetcode.com/problems/sum-of-prefix-scores-of-strings/)
-- [ ] 2430. [maximum deletions on a string](https://leetcode.com/problems/maximum-deletions-on-a-string/)
-- [ ] 2468. [split message based on limit](https://leetcode.com/problems/split-message-based-on-limit/)
-- [ ] 2472. [maximum number of non overlapping palindrome substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/)
-- [ ] 2478. [number of beautiful partitions](https://leetcode.com/problems/number-of-beautiful-partitions/)
 - [ ] 2484. [count palindromic subsequences](https://leetcode.com/problems/count-palindromic-subsequences/)
-- [ ] 2514. [count anagrams](https://leetcode.com/problems/count-anagrams/)
-- [ ] 2565. [subsequence with the minimum score](https://leetcode.com/problems/subsequence-with-the-minimum-score/)
-- [ ] 2573. [find the string with lcp](https://leetcode.com/problems/find-the-string-with-lcp/)
-- [ ] 2663. [lexicographically smallest beautiful string](https://leetcode.com/problems/lexicographically-smallest-beautiful-string/)
-- [ ] 2719. [count of integers](https://leetcode.com/problems/count-of-integers/)
 - [ ] 2781. [length of the longest valid substring](https://leetcode.com/problems/length-of-the-longest-valid-substring/)
 - [ ] 2801. [count stepping numbers in range](https://leetcode.com/problems/count-stepping-numbers-in-range/)
 - [ ] 2842. [count k subsequences of a string with maximum beauty](https://leetcode.com/problems/count-k-subsequences-of-a-string-with-maximum-beauty/)

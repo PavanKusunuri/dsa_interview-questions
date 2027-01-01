@@ -1,0 +1,7 @@
+{
+  "fn": "garbage_collection",
+  "cases": [
+    [[["G", "P", "GP", "GG"], [2, 4, 3]], 21],
+    [[["MMM", "PGM", "GP"], [3, 10]], 37]
+  ]
+}

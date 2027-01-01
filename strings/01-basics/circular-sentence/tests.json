@@ -1,0 +1,8 @@
+{
+  "fn": "is_circular_sentence",
+  "cases": [
+    [["leetcode exercises sound delightful"], true],
+    [["eetcode"], true],
+    [["Leetcode is cool"], false]
+  ]
+}

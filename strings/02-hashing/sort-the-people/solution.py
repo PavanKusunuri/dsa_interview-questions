@@ -1,0 +1,2 @@
+def sort_people(names: list[str], heights: list[int]) -> list[str]:
+    return [name for _, name in sorted(zip(heights, names), reverse=True)]

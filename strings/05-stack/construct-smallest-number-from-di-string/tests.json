@@ -1,0 +1,7 @@
+{
+  "fn": "smallest_number",
+  "cases": [
+    [["IIIDIDDD"], "123549876"],
+    [["DDD"], "4321"]
+  ]
+}
