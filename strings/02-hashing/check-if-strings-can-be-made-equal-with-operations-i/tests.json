@@ -1,0 +1,7 @@
+{
+  "fn": "can_be_equal_four",
+  "cases": [
+    [["abcd", "cdab"], true],
+    [["abcd", "dacb"], false]
+  ]
+}

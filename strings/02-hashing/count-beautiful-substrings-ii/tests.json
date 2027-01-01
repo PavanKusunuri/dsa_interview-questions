@@ -1,0 +1,8 @@
+{
+  "fn": "beautiful_substrings",
+  "cases": [
+    [["baeyh", 2], 2],
+    [["abba", 1], 3],
+    [["bcdf", 1], 0]
+  ]
+}

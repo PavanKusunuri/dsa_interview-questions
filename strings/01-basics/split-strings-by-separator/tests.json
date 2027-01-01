@@ -1,0 +1,8 @@
+{
+  "fn": "split_words_by_separator",
+  "cases": [
+    [[["one.two.three", "four.five", "six"], "."], ["one", "two", "three", "four", "five", "six"]],
+    [[["$easy$", "$problem$"], "$"], ["easy", "problem"]],
+    [[["|||"], "|"], []]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_string",
+  "cases": [
+    [["abc", "bca", "aaa"], "aaabca"],
+    [["ab", "ba", "aba"], "aba"]
+  ]
+}

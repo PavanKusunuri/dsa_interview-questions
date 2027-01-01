@@ -1,0 +1,8 @@
+{
+  "fn": "minimize_concatenated_length",
+  "cases": [
+    [[["aa", "ab", "bc"]], 4],
+    [[["ab", "b"]], 2],
+    [[["aaa", "c", "aba"]], 6]
+  ]
+}

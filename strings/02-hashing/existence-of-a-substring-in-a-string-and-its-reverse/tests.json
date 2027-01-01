@@ -1,0 +1,8 @@
+{
+  "fn": "is_substring_present",
+  "cases": [
+    [["leetcode"], true],
+    [["abcba"], true],
+    [["abcd"], false]
+  ]
+}

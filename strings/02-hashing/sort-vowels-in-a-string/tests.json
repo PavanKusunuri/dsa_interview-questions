@@ -1,0 +1,7 @@
+{
+  "fn": "sort_vowels",
+  "cases": [
+    [["lEetcOde"], "lEOtcede"],
+    [["lYmpH"], "lYmpH"]
+  ]
+}

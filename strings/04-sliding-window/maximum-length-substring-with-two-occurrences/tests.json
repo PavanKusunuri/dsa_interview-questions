@@ -1,0 +1,7 @@
+{
+  "fn": "maximum_length_substring",
+  "cases": [
+    [["bcbbbcba"], 4],
+    [["aaaa"], 2]
+  ]
+}

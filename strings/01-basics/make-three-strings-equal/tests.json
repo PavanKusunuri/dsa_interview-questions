@@ -1,0 +1,7 @@
+{
+  "fn": "find_minimum_operations",
+  "cases": [
+    [["abc", "abb", "ab"], 2],
+    [["dac", "bac", "cac"], -1]
+  ]
+}

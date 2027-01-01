@@ -1,0 +1,8 @@
+{
+  "fn": "count_k_subsequences_max_beauty",
+  "cases": [
+    [["bcca", 2], 4],
+    [["abbcd", 4], 2],
+    [["aaa", 2], 0]
+  ]
+}

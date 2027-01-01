@@ -1,0 +1,8 @@
+{
+  "fn": "max_palindromes_after_operations",
+  "cases": [
+    [[["abbb", "ba", "aa"]], 3],
+    [[["abc", "ab"]], 2],
+    [[["cd", "ef", "a"]], 1]
+  ]
+}

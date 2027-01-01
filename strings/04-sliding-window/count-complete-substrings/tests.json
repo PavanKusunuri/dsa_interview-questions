@@ -1,0 +1,7 @@
+{
+  "fn": "count_complete_substrings",
+  "cases": [
+    [["igigee", 2], 3],
+    [["aaabbbccc", 3], 6]
+  ]
+}

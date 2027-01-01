@@ -1,0 +1,7 @@
+{
+  "fn": "final_string",
+  "cases": [
+    [["string"], "rtsng"],
+    [["poiinter"], "ponter"]
+  ]
+}

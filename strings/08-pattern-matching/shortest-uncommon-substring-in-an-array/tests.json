@@ -1,0 +1,7 @@
+{
+  "fn": "shortest_substrings",
+  "cases": [
+    [[["cab", "ad", "bad", "c"]], ["ab", "", "ba", ""]],
+    [[["abc", "bcd", "abcd"]], ["", "", "abcd"]]
+  ]
+}

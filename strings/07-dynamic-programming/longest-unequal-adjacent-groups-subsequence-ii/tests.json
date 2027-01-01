@@ -1,0 +1,8 @@
+{
+  "fn": "get_words_in_longest_subsequence",
+  "compare": "any_of",
+  "cases": [
+    [[["bab", "dab", "cab"], [1, 2, 2]], [["bab", "dab"], ["bab", "cab"]]],
+    [[["a", "b", "c", "d"], [1, 2, 3, 4]], [["a", "b", "c", "d"]]]
+  ]
+}

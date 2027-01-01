@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_beautiful_substrings",
+  "cases": [
+    [["1011"], 2],
+    [["111"], 3],
+    [["0"], -1]
+  ]
+}

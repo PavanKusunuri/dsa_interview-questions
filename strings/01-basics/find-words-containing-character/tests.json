@@ -1,0 +1,8 @@
+{
+  "fn": "find_words_containing",
+  "cases": [
+    [[["leet", "code"], "e"], [0, 1]],
+    [[["abc", "bcd", "aaaa", "cbd"], "a"], [0, 2]],
+    [[["abc", "bcd", "aaaa", "cbd"], "z"], []]
+  ]
+}

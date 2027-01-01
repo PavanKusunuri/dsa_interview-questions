@@ -1,0 +1,8 @@
+{
+  "fn": "maximum_number_of_string_pairs",
+  "cases": [
+    [[["cd", "ac", "dc", "ca", "zz"]], 2],
+    [[["ab", "ba", "cc"]], 1],
+    [[["aa", "ab"]], 0]
+  ]
+}

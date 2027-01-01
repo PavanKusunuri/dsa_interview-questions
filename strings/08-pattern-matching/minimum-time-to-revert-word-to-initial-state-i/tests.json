@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_time_to_initial_small",
+  "cases": [
+    [["abacaba", 3], 2],
+    [["abacaba", 4], 1],
+    [["abcbabcd", 2], 4]
+  ]
+}

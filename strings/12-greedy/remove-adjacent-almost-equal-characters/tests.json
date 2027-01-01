@@ -1,0 +1,8 @@
+{
+  "fn": "remove_almost_equal_characters",
+  "cases": [
+    [["aaaaa"], 2],
+    [["abddez"], 2],
+    [["zyxyxyz"], 3]
+  ]
+}

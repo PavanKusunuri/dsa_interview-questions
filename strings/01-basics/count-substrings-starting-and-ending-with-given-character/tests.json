@@ -1,0 +1,7 @@
+{
+  "fn": "count_substrings_bounded",
+  "cases": [
+    [["abada", "a"], 6],
+    [["zzz", "z"], 6]
+  ]
+}

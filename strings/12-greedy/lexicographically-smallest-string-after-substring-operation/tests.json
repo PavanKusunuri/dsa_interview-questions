@@ -1,0 +1,9 @@
+{
+  "fn": "smallest_string",
+  "cases": [
+    [["cbabc"], "baabc"],
+    [["acbbc"], "abaab"],
+    [["leetcode"], "kddsbncd"],
+    [["aaa"], "aaz"]
+  ]
+}

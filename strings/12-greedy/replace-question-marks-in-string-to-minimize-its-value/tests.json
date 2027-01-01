@@ -1,0 +1,8 @@
+{
+  "fn": "minimize_string_value",
+  "cases": [
+    [["???"], "abc"],
+    [["a?a?"], "abac"],
+    [["abcdefghijklmnopqrstuvwxyz??"], "abcdefghijklmnopqrstuvwxyzab"]
+  ]
+}

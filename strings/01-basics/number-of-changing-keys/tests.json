@@ -1,0 +1,7 @@
+{
+  "fn": "count_key_changes",
+  "cases": [
+    [["aAbBcC"], 2],
+    [["AaAaAaaA"], 0]
+  ]
+}

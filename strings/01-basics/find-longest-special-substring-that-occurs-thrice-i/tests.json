@@ -1,0 +1,8 @@
+{
+  "fn": "maximum_length_thrice_small",
+  "cases": [
+    [["aaaa"], 2],
+    [["abcdef"], -1],
+    [["abcaba"], 1]
+  ]
+}
