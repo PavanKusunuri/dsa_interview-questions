@@ -16,7 +16,7 @@ Grouped by pattern. Work through them in this order.
 | [Trie and design](10-trie/README.md) | 37 | 2 | 20 | 15 |
 | [Parsing, math and simulation](11-parsing-simulation/README.md) | 115 | 50 | 54 | 11 |
 | [Greedy and construction](12-greedy/README.md) | 94 | 15 | 65 | 14 |
-| [Graphs on strings](13-graphs/README.md) | 29 | 0 | 16 | 13 |
-| **Total** | **855** | **265** | **407** | **183** |
+| [Graphs on strings](13-graphs/README.md) | 30 | 0 | 17 | 13 |
+| **Total** | **856** | **265** | **408** | **183** |
 
 Also here: [pattern cheat sheet](CHEATSHEET.md) · [coverage of every string-tagged problem](COVERAGE.md)
