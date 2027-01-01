@@ -1,0 +1,7 @@
+{
+  "fn": "reverse_degree",
+  "cases": [
+    [["abc"], 148],
+    [["zaza"], 160]
+  ]
+}

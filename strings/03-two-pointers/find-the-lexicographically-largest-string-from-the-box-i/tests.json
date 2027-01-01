@@ -1,0 +1,7 @@
+{
+  "fn": "answer_string",
+  "cases": [
+    [["dbca", 2], "dbc"],
+    [["gggg", 4], "g"]
+  ]
+}

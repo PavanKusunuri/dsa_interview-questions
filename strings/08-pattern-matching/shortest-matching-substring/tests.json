@@ -1,0 +1,9 @@
+{
+  "fn": "shortest_matching_substring",
+  "cases": [
+    [["abaacbaecebce", "ba*c*ce"], 8],
+    [["baccbaadbc", "cc*baa*adb"], -1],
+    [["a", "**"], 0],
+    [["madlogic", "*adlogi*"], 6]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "make_string_good",
+  "cases": [
+    [["acab"], 1],
+    [["wddw"], 0],
+    [["aaabc"], 2]
+  ]
+}

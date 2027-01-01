@@ -1,0 +1,8 @@
+{
+  "fn": "count_balanced_permutations",
+  "cases": [
+    [["123"], 2],
+    [["112"], 1],
+    [["12345"], 0]
+  ]
+}

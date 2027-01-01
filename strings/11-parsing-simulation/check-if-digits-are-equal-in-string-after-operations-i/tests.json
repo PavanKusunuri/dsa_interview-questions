@@ -1,0 +1,7 @@
+{
+  "fn": "has_same_digits_small",
+  "cases": [
+    [["3902"], true],
+    [["34789"], false]
+  ]
+}

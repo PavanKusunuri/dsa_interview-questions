@@ -1,0 +1,7 @@
+{
+  "fn": "max_distance_after_changes",
+  "cases": [
+    [["NWSE", 1], 3],
+    [["NSWWEW", 3], 6]
+  ]
+}

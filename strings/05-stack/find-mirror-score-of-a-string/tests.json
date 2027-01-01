@@ -1,0 +1,7 @@
+{
+  "fn": "calculate_score",
+  "cases": [
+    [["aczzx"], 5],
+    [["abcdef"], 0]
+  ]
+}

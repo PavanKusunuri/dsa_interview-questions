@@ -1,0 +1,8 @@
+{
+  "fn": "generate_string",
+  "cases": [
+    [["TFTF", "ab"], "ababa"],
+    [["TFTF", "abc"], ""],
+    [["F", "d"], "a"]
+  ]
+}

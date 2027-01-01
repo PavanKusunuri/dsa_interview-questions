@@ -1,0 +1,8 @@
+{
+  "fn": "min_deletion_for_distinct",
+  "cases": [
+    [["abc", 2], 1],
+    [["aabb", 2], 0],
+    [["yyyzz", 1], 2]
+  ]
+}

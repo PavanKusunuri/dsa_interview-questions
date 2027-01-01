@@ -1,0 +1,8 @@
+{
+  "fn": "smallest_palindrome_rearrangement",
+  "cases": [
+    [["z"], "z"],
+    [["babab"], "abbba"],
+    [["daccad"], "acddca"]
+  ]
+}

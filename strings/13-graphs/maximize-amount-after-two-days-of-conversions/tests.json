@@ -1,0 +1,8 @@
+{
+  "fn": "max_amount",
+  "cases": [
+    [["EUR", [["EUR", "USD"], ["USD", "JPY"]], [2, 3], [["JPY", "USD"], ["USD", "CHF"], ["CHF", "EUR"]], [4, 5, 6]], 720.0],
+    [["NGN", [["NGN", "EUR"]], [9], [["NGN", "EUR"]], [6]], 1.5],
+    [["USD", [["USD", "EUR"]], [1], [["EUR", "JPY"]], [10]], 1.0]
+  ]
+}

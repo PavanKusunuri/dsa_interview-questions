@@ -1,0 +1,7 @@
+{
+  "fn": "max_freq_sum",
+  "cases": [
+    [["successes"], 6],
+    [["aeiaeia"], 3]
+  ]
+}

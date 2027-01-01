@@ -1,0 +1,7 @@
+{
+  "fn": "max_difference",
+  "cases": [
+    [["aaaaabbc"], 3],
+    [["abcabcab"], 1]
+  ]
+}

@@ -3,21 +3,13 @@
 Checklist source: the problem metadata (number, slug, difficulty, topic tags) shipped in the npm package `algo-coach-mcp` 0.3.1. It is a third-party snapshot, not LeetCode's own list, so it may miss some problems.
 
 - Tagged `string` in the snapshot: **755**
-- Solved in this repo: **650**
-- Not solved yet: **105** (listed below). 105 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
+- Solved in this repo: **690**
+- Not solved yet: **65** (listed below). 65 of them are numbered 2000 or higher. Leaving them out was a judgement that they come up less often in interviews, not something that was measured, so check this list against your target companies.
 
 ## Not solved yet
 
-### Easy (25)
+### Easy (17)
 
-- [ ] 3407. [substring matching pattern](https://leetcode.com/problems/substring-matching-pattern/)
-- [ ] 3438. [find valid pair of adjacent digits in string](https://leetcode.com/problems/find-valid-pair-of-adjacent-digits-in-string/)
-- [ ] 3442. [maximum difference between even and odd frequency i](https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-i/)
-- [ ] 3456. [find special substring of length k](https://leetcode.com/problems/find-special-substring-of-length-k/)
-- [ ] 3461. [check if digits are equal in string after operations i](https://leetcode.com/problems/check-if-digits-are-equal-in-string-after-operations-i/)
-- [ ] 3498. [reverse degree of a string](https://leetcode.com/problems/reverse-degree-of-a-string/)
-- [ ] 3541. [find most frequent vowel and consonant](https://leetcode.com/problems/find-most-frequent-vowel-and-consonant/)
-- [ ] 3545. [minimum deletions for at most k distinct characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/)
 - [ ] 3582. [generate tag for video caption](https://leetcode.com/problems/generate-tag-for-video-caption/)
 - [ ] 3602. [hexadecimal and hexatrigesimal conversion](https://leetcode.com/problems/hexadecimal-and-hexatrigesimal-conversion/)
 - [ ] 3606. [coupon code validator](https://leetcode.com/problems/coupon-code-validator/)
@@ -36,24 +28,9 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3921. [score validator](https://leetcode.com/problems/score-validator/)
 - [ ] 3931. [check adjacent digit differences](https://leetcode.com/problems/check-adjacent-digit-differences/)
 
-### Medium (52)
+### Medium (37)
 
 - [ ] 3331. [find subtree sizes after changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/)
-- [ ] 3361. [shift distance between two strings](https://leetcode.com/problems/shift-distance-between-two-strings/)
-- [ ] 3365. [rearrange k substrings to form target string](https://leetcode.com/problems/rearrange-k-substrings-to-form-target-string/)
-- [ ] 3387. [maximize amount after two days of conversions](https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions/)
-- [ ] 3403. [find the lexicographically largest string from the box i](https://leetcode.com/problems/find-the-lexicographically-largest-string-from-the-box-i/)
-- [ ] 3412. [find mirror score of a string](https://leetcode.com/problems/find-mirror-score-of-a-string/)
-- [ ] 3443. [maximum manhattan distance after k changes](https://leetcode.com/problems/maximum-manhattan-distance-after-k-changes/)
-- [ ] 3458. [select k disjoint special substrings](https://leetcode.com/problems/select-k-disjoint-special-substrings/)
-- [ ] 3472. [longest palindromic subsequence after at most k operations](https://leetcode.com/problems/longest-palindromic-subsequence-after-at-most-k-operations/)
-- [ ] 3484. [design spreadsheet](https://leetcode.com/problems/design-spreadsheet/)
-- [ ] 3499. [maximize active section with trade i](https://leetcode.com/problems/maximize-active-section-with-trade-i/)
-- [ ] 3503. [longest palindrome after substring concatenation i](https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-i/)
-- [ ] 3517. [smallest palindromic rearrangement i](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/)
-- [ ] 3522. [calculate score after performing instructions](https://leetcode.com/problems/calculate-score-after-performing-instructions/)
-- [ ] 3527. [find the most common response](https://leetcode.com/problems/find-the-most-common-response/)
-- [ ] 3529. [count cells in overlapping horizontal and vertical substrings](https://leetcode.com/problems/count-cells-in-overlapping-horizontal-and-vertical-substrings/)
 - [ ] 3556. [sum of largest prime substrings](https://leetcode.com/problems/sum-of-largest-prime-substrings/)
 - [ ] 3557. [find maximum number of non intersecting substrings](https://leetcode.com/problems/find-maximum-number-of-non-intersecting-substrings/)
 - [ ] 3561. [resulting string after adjacent removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/)
@@ -91,26 +68,9 @@ Checklist source: the problem metadata (number, slug, difficulty, topic tags) sh
 - [ ] 3952. [maximum total value of covered indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/)
 - [ ] 3955. [valid binary strings with cost limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/)
 
-### Hard (28)
+### Hard (11)
 
 - [ ] 2484. [count palindromic subsequences](https://leetcode.com/problems/count-palindromic-subsequences/)
-- [ ] 3343. [count number of balanced permutations](https://leetcode.com/problems/count-number-of-balanced-permutations/)
-- [ ] 3348. [smallest divisible digit product ii](https://leetcode.com/problems/smallest-divisible-digit-product-ii/)
-- [ ] 3352. [count k reducible numbers less than n](https://leetcode.com/problems/count-k-reducible-numbers-less-than-n/)
-- [ ] 3389. [minimum operations to make character frequencies equal](https://leetcode.com/problems/minimum-operations-to-make-character-frequencies-equal/)
-- [ ] 3399. [smallest substring with identical characters ii](https://leetcode.com/problems/smallest-substring-with-identical-characters-ii/)
-- [ ] 3435. [frequencies of shortest supersequences](https://leetcode.com/problems/frequencies-of-shortest-supersequences/)
-- [ ] 3441. [minimum cost good caption](https://leetcode.com/problems/minimum-cost-good-caption/)
-- [ ] 3445. [maximum difference between even and odd frequency ii](https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-ii/)
-- [ ] 3448. [count substrings divisible by last digit](https://leetcode.com/problems/count-substrings-divisible-by-last-digit/)
-- [ ] 3455. [shortest matching substring](https://leetcode.com/problems/shortest-matching-substring/)
-- [ ] 3463. [check if digits are equal in string after operations ii](https://leetcode.com/problems/check-if-digits-are-equal-in-string-after-operations-ii/)
-- [ ] 3474. [lexicographically smallest generated string](https://leetcode.com/problems/lexicographically-smallest-generated-string/)
-- [ ] 3485. [longest common prefix of k strings after removal](https://leetcode.com/problems/longest-common-prefix-of-k-strings-after-removal/)
-- [ ] 3501. [maximize active section with trade ii](https://leetcode.com/problems/maximize-active-section-with-trade-ii/)
-- [ ] 3504. [longest palindrome after substring concatenation ii](https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-ii/)
-- [ ] 3518. [smallest palindromic rearrangement ii](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/)
-- [ ] 3519. [count numbers with non decreasing digits](https://leetcode.com/problems/count-numbers-with-non-decreasing-digits/)
 - [ ] 3563. [lexicographically smallest string after adjacent removals](https://leetcode.com/problems/lexicographically-smallest-string-after-adjacent-removals/)
 - [ ] 3579. [minimum steps to convert string with operations](https://leetcode.com/problems/minimum-steps-to-convert-string-with-operations/)
 - [ ] 3614. [process string with special operations ii](https://leetcode.com/problems/process-string-with-special-operations-ii/)

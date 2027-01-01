@@ -1,0 +1,8 @@
+{
+  "fn": "min_cost_good_caption",
+  "cases": [
+    [["cdcd"], "cccc"],
+    [["aca"], "aaa"],
+    [["bc"], ""]
+  ]
+}
