@@ -1,0 +1,8 @@
+{
+  "fn": "can_traverse_all_pairs",
+  "cases": [
+    [[[2, 3, 6]], true],
+    [[[3, 9, 5]], false],
+    [[[4, 3, 12, 8]], true]
+  ]
+}

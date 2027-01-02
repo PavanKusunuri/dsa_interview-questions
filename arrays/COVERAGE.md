@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1020**
+- Solved under `arrays/`: **1065**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1013** (728 free, 285 Premium)
+- Not solved yet: **968** (683 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1020 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1065 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -185,59 +185,14 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2534. [Time Taken to Cross the Door](https://leetcode.com/problems/time-taken-to-cross-the-door/) (Hard, Premium)
 - [ ] 2548. [Maximum Price to Fill a Bag](https://leetcode.com/problems/maximum-price-to-fill-a-bag/) (Medium, Premium)
 - [ ] 2557. [Maximum Number of Integers to Choose From a Range II](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-ii/) (Medium, Premium)
-- [ ] 2592. [Maximize Greatness of an Array](https://leetcode.com/problems/maximize-greatness-of-an-array/) (Medium)
-- [ ] 2593. [Find Score of an Array After Marking All Elements](https://leetcode.com/problems/find-score-of-an-array-after-marking-all-elements/) (Medium)
-- [ ] 2594. [Minimum Time to Repair Cars](https://leetcode.com/problems/minimum-time-to-repair-cars/) (Medium)
-- [ ] 2596. [Check Knight Tour Configuration](https://leetcode.com/problems/check-knight-tour-configuration/) (Medium)
-- [ ] 2597. [The Number of Beautiful Subsets](https://leetcode.com/problems/the-number-of-beautiful-subsets/) (Medium)
-- [ ] 2598. [Smallest Missing Non-negative Integer After Operations](https://leetcode.com/problems/smallest-missing-non-negative-integer-after-operations/) (Medium)
 - [ ] 2599. [Make the Prefix Sum Non-negative](https://leetcode.com/problems/make-the-prefix-sum-non-negative/) (Medium, Premium)
-- [ ] 2601. [Prime Subtraction Operation](https://leetcode.com/problems/prime-subtraction-operation/) (Medium)
-- [ ] 2602. [Minimum Operations to Make All Array Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-all-array-elements-equal/) (Medium)
-- [ ] 2603. [Collect Coins in a Tree](https://leetcode.com/problems/collect-coins-in-a-tree/) (Hard)
 - [ ] 2604. [Minimum Time to Eat All Grains](https://leetcode.com/problems/minimum-time-to-eat-all-grains/) (Hard, Premium)
-- [ ] 2605. [Form Smallest Number From Two Digit Arrays](https://leetcode.com/problems/form-smallest-number-from-two-digit-arrays/) (Easy)
-- [ ] 2607. [Make K-Subarray Sums Equal](https://leetcode.com/problems/make-k-subarray-sums-equal/) (Medium)
-- [ ] 2610. [Convert an Array Into a 2D Array With Conditions](https://leetcode.com/problems/convert-an-array-into-a-2d-array-with-conditions/) (Medium)
-- [ ] 2611. [Mice and Cheese](https://leetcode.com/problems/mice-and-cheese/) (Medium)
-- [ ] 2612. [Minimum Reverse Operations](https://leetcode.com/problems/minimum-reverse-operations/) (Hard)
 - [ ] 2613. [Beautiful Pairs](https://leetcode.com/problems/beautiful-pairs/) (Hard, Premium)
-- [ ] 2614. [Prime In Diagonal](https://leetcode.com/problems/prime-in-diagonal/) (Easy)
-- [ ] 2615. [Sum of Distances](https://leetcode.com/problems/sum-of-distances/) (Medium)
-- [ ] 2616. [Minimize the Maximum Difference of Pairs](https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs/) (Medium)
-- [ ] 2617. [Minimum Number of Visited Cells in a Grid](https://leetcode.com/problems/minimum-number-of-visited-cells-in-a-grid/) (Hard)
 - [ ] 2638. [Count the Number of K-Free Subsets](https://leetcode.com/problems/count-the-number-of-k-free-subsets/) (Medium, Premium)
-- [ ] 2639. [Find the Width of Columns of a Grid](https://leetcode.com/problems/find-the-width-of-columns-of-a-grid/) (Easy)
-- [ ] 2640. [Find the Score of All Prefixes of an Array](https://leetcode.com/problems/find-the-score-of-all-prefixes-of-an-array/) (Medium)
-- [ ] 2643. [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) (Easy)
-- [ ] 2644. [Find the Maximum Divisibility Score](https://leetcode.com/problems/find-the-maximum-divisibility-score/) (Easy)
-- [ ] 2646. [Minimize the Total Price of the Trips](https://leetcode.com/problems/minimize-the-total-price-of-the-trips/) (Hard)
 - [ ] 2647. [Color the Triangle Red](https://leetcode.com/problems/color-the-triangle-red/) (Hard, Premium)
-- [ ] 2653. [Sliding Subarray Beauty](https://leetcode.com/problems/sliding-subarray-beauty/) (Medium)
-- [ ] 2654. [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) (Medium)
 - [ ] 2655. [Find Maximal Uncovered Ranges](https://leetcode.com/problems/find-maximal-uncovered-ranges/) (Medium, Premium)
-- [ ] 2656. [Maximum Sum With Exactly K Elements ](https://leetcode.com/problems/maximum-sum-with-exactly-k-elements/) (Easy)
-- [ ] 2657. [Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) (Medium)
-- [ ] 2658. [Maximum Number of Fish in a Grid](https://leetcode.com/problems/maximum-number-of-fish-in-a-grid/) (Medium)
-- [ ] 2659. [Make Array Empty](https://leetcode.com/problems/make-array-empty/) (Hard)
-- [ ] 2660. [Determine the Winner of a Bowling Game](https://leetcode.com/problems/determine-the-winner-of-a-bowling-game/) (Easy)
-- [ ] 2661. [First Completely Painted Row or Column](https://leetcode.com/problems/first-completely-painted-row-or-column/) (Medium)
-- [ ] 2662. [Minimum Cost of a Path With Special Roads](https://leetcode.com/problems/minimum-cost-of-a-path-with-special-roads/) (Medium)
 - [ ] 2664. [The Knight’s Tour](https://leetcode.com/problems/the-knights-tour/) (Medium, Premium)
-- [ ] 2670. [Find the Distinct Difference Array](https://leetcode.com/problems/find-the-distinct-difference-array/) (Easy)
-- [ ] 2672. [Number of Adjacent Elements With the Same Color](https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color/) (Medium)
-- [ ] 2673. [Make Costs of Paths Equal in a Binary Tree](https://leetcode.com/problems/make-costs-of-paths-equal-in-a-binary-tree/) (Medium)
-- [ ] 2679. [Sum in a Matrix](https://leetcode.com/problems/sum-in-a-matrix/) (Medium)
-- [ ] 2680. [Maximum OR](https://leetcode.com/problems/maximum-or/) (Medium)
-- [ ] 2681. [Power of Heroes](https://leetcode.com/problems/power-of-heroes/) (Hard)
-- [ ] 2682. [Find the Losers of the Circular Game](https://leetcode.com/problems/find-the-losers-of-the-circular-game/) (Easy)
-- [ ] 2683. [Neighboring Bitwise XOR](https://leetcode.com/problems/neighboring-bitwise-xor/) (Medium)
-- [ ] 2684. [Maximum Number of Moves in a Grid](https://leetcode.com/problems/maximum-number-of-moves-in-a-grid/) (Medium)
 - [ ] 2702. [Minimum Operations to Make Numbers Non-positive](https://leetcode.com/problems/minimum-operations-to-make-numbers-non-positive/) (Hard, Premium)
-- [ ] 2706. [Buy Two Chocolates](https://leetcode.com/problems/buy-two-chocolates/) (Easy)
-- [ ] 2708. [Maximum Strength of a Group](https://leetcode.com/problems/maximum-strength-of-a-group/) (Medium)
-- [ ] 2709. [Greatest Common Divisor Traversal](https://leetcode.com/problems/greatest-common-divisor-traversal/) (Hard)
-- [ ] 2711. [Difference of Number of Distinct Values on Diagonals](https://leetcode.com/problems/difference-of-number-of-distinct-values-on-diagonals/) (Medium)
 - [ ] 2713. [Maximum Strictly Increasing Cells in a Matrix](https://leetcode.com/problems/maximum-strictly-increasing-cells-in-a-matrix/) (Hard)
 - [ ] 2717. [Semi-Ordered Permutation](https://leetcode.com/problems/semi-ordered-permutation/) (Easy)
 - [ ] 2718. [Sum of Matrix After Queries](https://leetcode.com/problems/sum-of-matrix-after-queries/) (Medium)
