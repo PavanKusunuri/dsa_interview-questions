@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1155**
+- Solved under `arrays/`: **1200**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **878** (593 free, 285 Premium)
+- Not solved yet: **833** (548 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1155 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1200 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -205,60 +205,15 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2898. [Maximum Linear Stock Score](https://leetcode.com/problems/maximum-linear-stock-score/) (Medium, Premium)
 - [ ] 2907. [Maximum Profitable Triplets With Increasing Prices I](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-i/) (Medium, Premium)
 - [ ] 2921. [Maximum Profitable Triplets With Increasing Prices II](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-ii/) (Hard, Premium)
-- [ ] 2935. [Maximum Strong Pair XOR II](https://leetcode.com/problems/maximum-strong-pair-xor-ii/) (Hard)
 - [ ] 2936. [Number of Equal Numbers Blocks](https://leetcode.com/problems/number-of-equal-numbers-blocks/) (Medium, Premium)
-- [ ] 2940. [Find Building Where Alice and Bob Can Meet](https://leetcode.com/problems/find-building-where-alice-and-bob-can-meet/) (Hard)
 - [ ] 2941. [Maximum GCD-Sum of a Subarray](https://leetcode.com/problems/maximum-gcd-sum-of-a-subarray/) (Hard, Premium)
-- [ ] 2943. [Maximize Area of Square Hole in Grid](https://leetcode.com/problems/maximize-area-of-square-hole-in-grid/) (Medium)
-- [ ] 2944. [Minimum Number of Coins for Fruits](https://leetcode.com/problems/minimum-number-of-coins-for-fruits/) (Medium)
-- [ ] 2945. [Find Maximum Non-decreasing Array Length](https://leetcode.com/problems/find-maximum-non-decreasing-array-length/) (Hard)
-- [ ] 2946. [Matrix Similarity After Cyclic Shifts](https://leetcode.com/problems/matrix-similarity-after-cyclic-shifts/) (Easy)
-- [ ] 2948. [Make Lexicographically Smallest Array by Swapping Elements](https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/) (Medium)
-- [ ] 2951. [Find the Peaks](https://leetcode.com/problems/find-the-peaks/) (Easy)
-- [ ] 2952. [Minimum Number of Coins to be Added](https://leetcode.com/problems/minimum-number-of-coins-to-be-added/) (Medium)
-- [ ] 2954. [Count the Number of Infection Sequences](https://leetcode.com/problems/count-the-number-of-infection-sequences/) (Hard)
-- [ ] 2956. [Find Common Elements Between Two Arrays](https://leetcode.com/problems/find-common-elements-between-two-arrays/) (Easy)
-- [ ] 2958. [Length of Longest Subarray With at Most K Frequency](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/) (Medium)
-- [ ] 2960. [Count Tested Devices After Test Operations](https://leetcode.com/problems/count-tested-devices-after-test-operations/) (Easy)
-- [ ] 2961. [Double Modular Exponentiation](https://leetcode.com/problems/double-modular-exponentiation/) (Medium)
-- [ ] 2962. [Count Subarrays Where Max Element Appears at Least K Times](https://leetcode.com/problems/count-subarrays-where-max-element-appears-at-least-k-times/) (Medium)
-- [ ] 2963. [Count the Number of Good Partitions](https://leetcode.com/problems/count-the-number-of-good-partitions/) (Hard)
 - [ ] 2964. [Number of Divisible Triplet Sums](https://leetcode.com/problems/number-of-divisible-triplet-sums/) (Medium, Premium)
-- [ ] 2965. [Find Missing and Repeated Values](https://leetcode.com/problems/find-missing-and-repeated-values/) (Easy)
-- [ ] 2966. [Divide Array Into Arrays With Max Difference](https://leetcode.com/problems/divide-array-into-arrays-with-max-difference/) (Medium)
-- [ ] 2967. [Minimum Cost to Make Array Equalindromic](https://leetcode.com/problems/minimum-cost-to-make-array-equalindromic/) (Medium)
-- [ ] 2968. [Apply Operations to Maximize Frequency Score](https://leetcode.com/problems/apply-operations-to-maximize-frequency-score/) (Hard)
 - [ ] 2969. [Minimum Number of Coins for Fruits II](https://leetcode.com/problems/minimum-number-of-coins-for-fruits-ii/) (Hard, Premium)
-- [ ] 2970. [Count the Number of Incremovable Subarrays I](https://leetcode.com/problems/count-the-number-of-incremovable-subarrays-i/) (Easy)
-- [ ] 2971. [Find Polygon With the Largest Perimeter](https://leetcode.com/problems/find-polygon-with-the-largest-perimeter/) (Medium)
-- [ ] 2972. [Count the Number of Incremovable Subarrays II](https://leetcode.com/problems/count-the-number-of-incremovable-subarrays-ii/) (Hard)
-- [ ] 2974. [Minimum Number Game](https://leetcode.com/problems/minimum-number-game/) (Easy)
-- [ ] 2975. [Maximum Square Area by Removing Fences From a Field](https://leetcode.com/problems/maximum-square-area-by-removing-fences-from-a-field/) (Medium)
-- [ ] 2980. [Check if Bitwise OR Has Trailing Zeros](https://leetcode.com/problems/check-if-bitwise-or-has-trailing-zeros/) (Easy)
 - [ ] 2992. [Number of Self-Divisible Permutations](https://leetcode.com/problems/number-of-self-divisible-permutations/) (Medium, Premium)
-- [ ] 2996. [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) (Easy)
-- [ ] 2997. [Minimum Number of Operations to Make Array XOR Equal to K](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/) (Medium)
-- [ ] 3000. [Maximum Area of Longest Diagonal Rectangle](https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle/) (Easy)
-- [ ] 3002. [Maximum Size of a Set After Removals](https://leetcode.com/problems/maximum-size-of-a-set-after-removals/) (Medium)
 - [ ] 3004. [Maximum Subtree of the Same Color](https://leetcode.com/problems/maximum-subtree-of-the-same-color/) (Medium, Premium)
-- [ ] 3005. [Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/) (Easy)
 - [ ] 3009. [Maximum Number of Intersections on the Chart](https://leetcode.com/problems/maximum-number-of-intersections-on-the-chart/) (Hard, Premium)
-- [ ] 3010. [Divide an Array Into Subarrays With Minimum Cost I](https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-i/) (Easy)
-- [ ] 3011. [Find if Array Can Be Sorted](https://leetcode.com/problems/find-if-array-can-be-sorted/) (Medium)
-- [ ] 3012. [Minimize Length of Array Using Operations](https://leetcode.com/problems/minimize-length-of-array-using-operations/) (Medium)
-- [ ] 3013. [Divide an Array Into Subarrays With Minimum Cost II](https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-ii/) (Hard)
 - [ ] 3018. [Maximum Number of Removal Queries That Can Be Processed I](https://leetcode.com/problems/maximum-number-of-removal-queries-that-can-be-processed-i/) (Hard, Premium)
-- [ ] 3020. [Find the Maximum Number of Elements in Subset](https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/) (Medium)
-- [ ] 3022. [Minimize OR of Remaining Elements Using Operations](https://leetcode.com/problems/minimize-or-of-remaining-elements-using-operations/) (Hard)
 - [ ] 3023. [Find Pattern in Infinite Stream I](https://leetcode.com/problems/find-pattern-in-infinite-stream-i/) (Medium, Premium)
-- [ ] 3024. [Type of Triangle](https://leetcode.com/problems/type-of-triangle/) (Easy)
-- [ ] 3025. [Find the Number of Ways to Place People I](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i/) (Medium)
-- [ ] 3026. [Maximum Good Subarray Sum](https://leetcode.com/problems/maximum-good-subarray-sum/) (Medium)
-- [ ] 3027. [Find the Number of Ways to Place People II](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-ii/) (Hard)
-- [ ] 3028. [Ant on the Boundary](https://leetcode.com/problems/ant-on-the-boundary/) (Easy)
-- [ ] 3030. [Find the Grid of Region Average](https://leetcode.com/problems/find-the-grid-of-region-average/) (Medium)
-- [ ] 3033. [Modify the Matrix](https://leetcode.com/problems/modify-the-matrix/) (Easy)
-- [ ] 3034. [Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/) (Medium)
 - [ ] 3036. [Number of Subarrays That Match a Pattern II](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii/) (Hard)
 - [ ] 3037. [Find Pattern in Infinite Stream II](https://leetcode.com/problems/find-pattern-in-infinite-stream-ii/) (Hard, Premium)
 - [ ] 3038. [Maximum Number of Operations With the Same Score I](https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-i/) (Easy)

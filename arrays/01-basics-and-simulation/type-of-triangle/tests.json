@@ -1,0 +1,7 @@
+{
+  "fn": "triangle_type",
+  "cases": [
+    [[[3, 3, 3]], "equilateral"],
+    [[[3, 4, 5]], "scalene"]
+  ]
+}
