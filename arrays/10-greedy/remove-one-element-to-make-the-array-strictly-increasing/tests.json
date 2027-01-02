@@ -1,0 +1,8 @@
+{
+  "fn": "can_be_increasing",
+  "cases": [
+    [[[1, 2, 10, 5, 7]], true],
+    [[[2, 3, 1, 2]], false],
+    [[[1, 1, 1]], false]
+  ]
+}
