@@ -3,58 +3,18 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1908**
+- Solved under `arrays/`: **1948**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **125** (0 free, 125 Premium)
+- Not solved yet: **85** (0 free, 85 Premium)
 
 ## How far the solutions were checked
 
 - **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
-- **Premium problems (160 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
+- **Premium problems (200 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
 ## Not solved yet
 
-- [ ] 2464. [Minimum Subarrays in a Valid Split](https://leetcode.com/problems/minimum-subarrays-in-a-valid-split/) (Medium, Premium)
-- [ ] 2473. [Minimum Cost to Buy Apples](https://leetcode.com/problems/minimum-cost-to-buy-apples/) (Medium, Premium)
-- [ ] 2495. [Number of Subarrays Having Even Product](https://leetcode.com/problems/number-of-subarrays-having-even-product/) (Medium, Premium)
-- [ ] 2505. [Bitwise OR of All Subsequence Sums](https://leetcode.com/problems/bitwise-or-of-all-subsequence-sums/) (Medium, Premium)
-- [ ] 2510. [Check if There is a Path With Equal Number of 0's And 1's](https://leetcode.com/problems/check-if-there-is-a-path-with-equal-number-of-0s-and-1s/) (Medium, Premium)
-- [ ] 2519. [Count the Number of K-Big Indices](https://leetcode.com/problems/count-the-number-of-k-big-indices/) (Hard, Premium)
-- [ ] 2524. [Maximum Frequency Score of a Subarray](https://leetcode.com/problems/maximum-frequency-score-of-a-subarray/) (Hard, Premium)
-- [ ] 2534. [Time Taken to Cross the Door](https://leetcode.com/problems/time-taken-to-cross-the-door/) (Hard, Premium)
-- [ ] 2548. [Maximum Price to Fill a Bag](https://leetcode.com/problems/maximum-price-to-fill-a-bag/) (Medium, Premium)
-- [ ] 2557. [Maximum Number of Integers to Choose From a Range II](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-ii/) (Medium, Premium)
-- [ ] 2599. [Make the Prefix Sum Non-negative](https://leetcode.com/problems/make-the-prefix-sum-non-negative/) (Medium, Premium)
-- [ ] 2604. [Minimum Time to Eat All Grains](https://leetcode.com/problems/minimum-time-to-eat-all-grains/) (Hard, Premium)
-- [ ] 2613. [Beautiful Pairs](https://leetcode.com/problems/beautiful-pairs/) (Hard, Premium)
-- [ ] 2638. [Count the Number of K-Free Subsets](https://leetcode.com/problems/count-the-number-of-k-free-subsets/) (Medium, Premium)
-- [ ] 2647. [Color the Triangle Red](https://leetcode.com/problems/color-the-triangle-red/) (Hard, Premium)
-- [ ] 2655. [Find Maximal Uncovered Ranges](https://leetcode.com/problems/find-maximal-uncovered-ranges/) (Medium, Premium)
-- [ ] 2664. [The Knight’s Tour](https://leetcode.com/problems/the-knights-tour/) (Medium, Premium)
-- [ ] 2702. [Minimum Operations to Make Numbers Non-positive](https://leetcode.com/problems/minimum-operations-to-make-numbers-non-positive/) (Hard, Premium)
-- [ ] 2728. [Count Houses in a Circular Street](https://leetcode.com/problems/count-houses-in-a-circular-street/) (Easy, Premium)
-- [ ] 2737. [Find the Closest Marked Node](https://leetcode.com/problems/find-the-closest-marked-node/) (Medium, Premium)
-- [ ] 2814. [Minimum Time Takes to Reach Destination Without Drowning](https://leetcode.com/problems/minimum-time-takes-to-reach-destination-without-drowning/) (Hard, Premium)
-- [ ] 2819. [Minimum Relative Loss After Buying Chocolates](https://leetcode.com/problems/minimum-relative-loss-after-buying-chocolates/) (Hard, Premium)
-- [ ] 2832. [Maximal Range That Each Element Is Maximum in It](https://leetcode.com/problems/maximal-range-that-each-element-is-maximum-in-it/) (Medium, Premium)
-- [ ] 2838. [Maximum Coins Heroes Can Collect](https://leetcode.com/problems/maximum-coins-heroes-can-collect/) (Medium, Premium)
-- [ ] 2852. [Sum of Remoteness of All Cells](https://leetcode.com/problems/sum-of-remoteness-of-all-cells/) (Medium, Premium)
-- [ ] 2863. [Maximum Length of Semi-Decreasing Subarrays](https://leetcode.com/problems/maximum-length-of-semi-decreasing-subarrays/) (Medium, Premium)
-- [ ] 2892. [Minimizing Array After Replacing Pairs With Their Product](https://leetcode.com/problems/minimizing-array-after-replacing-pairs-with-their-product/) (Medium, Premium)
-- [ ] 2898. [Maximum Linear Stock Score](https://leetcode.com/problems/maximum-linear-stock-score/) (Medium, Premium)
-- [ ] 2907. [Maximum Profitable Triplets With Increasing Prices I](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-i/) (Medium, Premium)
-- [ ] 2921. [Maximum Profitable Triplets With Increasing Prices II](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-ii/) (Hard, Premium)
-- [ ] 2936. [Number of Equal Numbers Blocks](https://leetcode.com/problems/number-of-equal-numbers-blocks/) (Medium, Premium)
-- [ ] 2941. [Maximum GCD-Sum of a Subarray](https://leetcode.com/problems/maximum-gcd-sum-of-a-subarray/) (Hard, Premium)
-- [ ] 2964. [Number of Divisible Triplet Sums](https://leetcode.com/problems/number-of-divisible-triplet-sums/) (Medium, Premium)
-- [ ] 2969. [Minimum Number of Coins for Fruits II](https://leetcode.com/problems/minimum-number-of-coins-for-fruits-ii/) (Hard, Premium)
-- [ ] 2992. [Number of Self-Divisible Permutations](https://leetcode.com/problems/number-of-self-divisible-permutations/) (Medium, Premium)
-- [ ] 3004. [Maximum Subtree of the Same Color](https://leetcode.com/problems/maximum-subtree-of-the-same-color/) (Medium, Premium)
-- [ ] 3009. [Maximum Number of Intersections on the Chart](https://leetcode.com/problems/maximum-number-of-intersections-on-the-chart/) (Hard, Premium)
-- [ ] 3018. [Maximum Number of Removal Queries That Can Be Processed I](https://leetcode.com/problems/maximum-number-of-removal-queries-that-can-be-processed-i/) (Hard, Premium)
-- [ ] 3023. [Find Pattern in Infinite Stream I](https://leetcode.com/problems/find-pattern-in-infinite-stream-i/) (Medium, Premium)
-- [ ] 3037. [Find Pattern in Infinite Stream II](https://leetcode.com/problems/find-pattern-in-infinite-stream-ii/) (Hard, Premium)
 - [ ] 3073. [Maximum Increasing Triplet Value](https://leetcode.com/problems/maximum-increasing-triplet-value/) (Medium, Premium)
 - [ ] 3078. [Match Alphanumerical Pattern in Matrix I](https://leetcode.com/problems/match-alphanumerical-pattern-in-matrix-i/) (Medium, Premium)
 - [ ] 3109. [Find the Index of Permutation](https://leetcode.com/problems/find-the-index-of-permutation/) (Medium, Premium)

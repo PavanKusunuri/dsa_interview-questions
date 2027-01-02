@@ -59,6 +59,8 @@ def matches(actual, expected, mode):
         return deep_sort(actual) == deep_sort(expected)
     if mode == "any_of":
         return actual in expected
+    if mode == "any_set":  # any of the listed answers, its items in any order
+        return sorted(actual, key=sort_key) in [sorted(e, key=sort_key) for e in expected]
     return actual == expected
 
 

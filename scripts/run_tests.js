@@ -40,6 +40,8 @@ function matches(actual, expected, mode) {
   if (mode === 'unordered') return key(sortByKey(a)) === key(sortByKey(expected));
   if (mode === 'deep_unordered') return key(deepSort(a)) === key(deepSort(expected));
   if (mode === 'any_of') return expected.some((e) => key(a) === key(e));
+  // any of the listed answers, its items in any order
+  if (mode === 'any_set') return expected.some((e) => key(sortByKey(a)) === key(sortByKey(e)));
   return key(a) === key(expected);
 }
 
