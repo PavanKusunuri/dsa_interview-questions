@@ -1,0 +1,7 @@
+{
+  "fn": "can_make_subsequence",
+  "cases": [
+    [["cat", "chat"], true],
+    [["plane", "apple"], false]
+  ]
+}

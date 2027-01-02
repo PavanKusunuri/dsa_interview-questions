@@ -1,0 +1,9 @@
+{
+  "fn": "rearrange_string",
+  "compare": "any_of",
+  "cases": [
+    [["aabc", "a", "c"], ["bcaa", "cbaa", "caba", "caab"]],
+    [["ab", "a", "b"], ["ba"]],
+    [["aaaa", "b", "c"], ["aaaa"]]
+  ]
+}

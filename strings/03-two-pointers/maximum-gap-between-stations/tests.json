@@ -1,0 +1,8 @@
+{
+  "fn": "maximum_gap",
+  "cases": [
+    [["aa", "aaaa"], 3],
+    [["xyz", "xyzz"], 2],
+    [["cbc", "cbcdbc"], 4]
+  ]
+}

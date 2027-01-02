@@ -1,0 +1,8 @@
+{
+  "fn": "count_valid_substrings",
+  "cases": [
+    [["abac"], 9],
+    [["abc"], 5],
+    [["ac"], 3]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "is_palindromic",
+  "cases": [
+    [["ff"], true],
+    [["leet"], false]
+  ]
+}

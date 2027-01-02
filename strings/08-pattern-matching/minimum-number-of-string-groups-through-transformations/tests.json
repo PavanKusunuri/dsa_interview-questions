@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_groups",
+  "cases": [
+    [[["ntgwz", "zwntg"]], 1],
+    [[["abc", "cab", "bac", "acb", "bca", "cba"]], 3],
+    [[["leet", "abb", "bab", "deed", "edde", "code", "bba"]], 5]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "interleave_characters",
+  "cases": [
+    [["abc", "bac", "abc"], 5],
+    [["cd", "cd", "ccd"], 4],
+    [["xy", "xy", "xyxy"], 2],
+    [["ab", "cde", "ace"], 1]
+  ]
+}

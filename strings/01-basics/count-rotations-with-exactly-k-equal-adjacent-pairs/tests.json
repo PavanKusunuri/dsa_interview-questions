@@ -1,0 +1,7 @@
+{
+  "fn": "count_rotations",
+  "cases": [
+    [["aab", 1], 2],
+    [["abca", 0], 1]
+  ]
+}
