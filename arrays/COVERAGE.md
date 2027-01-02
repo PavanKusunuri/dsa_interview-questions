@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **480**
+- Solved under `arrays/`: **525**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1553** (1268 free, 285 Premium)
+- Not solved yet: **1508** (1223 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (480 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (525 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -100,54 +100,9 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 1272. [Remove Interval](https://leetcode.com/problems/remove-interval/) (Medium, Premium)
 - [ ] 1273. [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) (Medium, Premium)
 - [ ] 1274. [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) (Hard, Premium)
-- [ ] 1338. [Reduce Array Size to The Half](https://leetcode.com/problems/reduce-array-size-to-the-half/) (Medium)
-- [ ] 1340. [Jump Game V](https://leetcode.com/problems/jump-game-v/) (Hard)
-- [ ] 1343. [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) (Medium)
-- [ ] 1345. [Jump Game IV](https://leetcode.com/problems/jump-game-iv/) (Hard)
-- [ ] 1346. [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist/) (Easy)
-- [ ] 1349. [Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) (Hard)
-- [ ] 1351. [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) (Easy)
-- [ ] 1352. [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) (Medium)
-- [ ] 1354. [Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums/) (Hard)
-- [ ] 1357. [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) (Medium)
-- [ ] 1363. [Largest Multiple of Three](https://leetcode.com/problems/largest-multiple-of-three/) (Hard)
-- [ ] 1365. [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) (Easy)
-- [ ] 1368. [Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) (Hard)
-- [ ] 1375. [Number of Times Binary String Is Prefix-Aligned](https://leetcode.com/problems/number-of-times-binary-string-is-prefix-aligned/) (Medium)
-- [ ] 1380. [Lucky Numbers in a Matrix](https://leetcode.com/problems/lucky-numbers-in-a-matrix/) (Easy)
-- [ ] 1381. [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) (Medium)
-- [ ] 1383. [Maximum Performance of a Team](https://leetcode.com/problems/maximum-performance-of-a-team/) (Hard)
-- [ ] 1385. [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) (Easy)
-- [ ] 1386. [Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) (Medium)
-- [ ] 1388. [Pizza With 3n Slices](https://leetcode.com/problems/pizza-with-3n-slices/) (Hard)
-- [ ] 1389. [Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/) (Easy)
-- [ ] 1390. [Four Divisors](https://leetcode.com/problems/four-divisors/) (Medium)
-- [ ] 1391. [Check if There is a Valid Path in a Grid](https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid/) (Medium)
-- [ ] 1394. [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) (Easy)
-- [ ] 1395. [Count Number of Teams](https://leetcode.com/problems/count-number-of-teams/) (Medium)
-- [ ] 1402. [Reducing Dishes](https://leetcode.com/problems/reducing-dishes/) (Hard)
-- [ ] 1403. [Minimum Subsequence in Non-Increasing Order](https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/) (Easy)
-- [ ] 1406. [Stone Game III](https://leetcode.com/problems/stone-game-iii/) (Hard)
-- [ ] 1409. [Queries on a Permutation With Key](https://leetcode.com/problems/queries-on-a-permutation-with-key/) (Medium)
-- [ ] 1413. [Minimum Value to Get Positive Step by Step Sum](https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/) (Easy)
-- [ ] 1424. [Diagonal Traverse II](https://leetcode.com/problems/diagonal-traverse-ii/) (Medium)
-- [ ] 1425. [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) (Hard)
 - [ ] 1426. [Counting Elements](https://leetcode.com/problems/counting-elements/) (Easy, Premium)
 - [ ] 1428. [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) (Medium, Premium)
 - [ ] 1429. [First Unique Number](https://leetcode.com/problems/first-unique-number/) (Medium, Premium)
-- [ ] 1431. [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) (Easy)
-- [ ] 1434. [Number of Ways to Wear Different Hats to Each Other](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/) (Hard)
-- [ ] 1437. [Check If All 1's Are at Least Length K Places Away](https://leetcode.com/problems/check-if-all-1s-are-at-least-length-k-places-away/) (Easy)
-- [ ] 1439. [Find the Kth Smallest Sum of a Matrix With Sorted Rows](https://leetcode.com/problems/find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows/) (Hard)
-- [ ] 1441. [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) (Medium)
-- [ ] 1442. [Count Triplets That Can Form Two Arrays of Equal XOR](https://leetcode.com/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/) (Medium)
-- [ ] 1444. [Number of Ways of Cutting a Pizza](https://leetcode.com/problems/number-of-ways-of-cutting-a-pizza/) (Hard)
-- [ ] 1449. [Form Largest Integer With Digits That Add up to Target](https://leetcode.com/problems/form-largest-integer-with-digits-that-add-up-to-target/) (Hard)
-- [ ] 1450. [Number of Students Doing Homework at a Given Time](https://leetcode.com/problems/number-of-students-doing-homework-at-a-given-time/) (Easy)
-- [ ] 1453. [Maximum Number of Darts Inside of a Circular Dartboard](https://leetcode.com/problems/maximum-number-of-darts-inside-of-a-circular-dartboard/) (Hard)
-- [ ] 1458. [Max Dot Product of Two Subsequences](https://leetcode.com/problems/max-dot-product-of-two-subsequences/) (Hard)
-- [ ] 1460. [Make Two Arrays Equal by Reversing Subarrays](https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/) (Easy)
-- [ ] 1463. [Cherry Pickup II](https://leetcode.com/problems/cherry-pickup-ii/) (Hard)
 - [ ] 1464. [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) (Easy)
 - [ ] 1465. [Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](https://leetcode.com/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/) (Medium)
 - [ ] 1467. [Probability of a Two Boxes Having The Same Number of Distinct Balls](https://leetcode.com/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/) (Hard)

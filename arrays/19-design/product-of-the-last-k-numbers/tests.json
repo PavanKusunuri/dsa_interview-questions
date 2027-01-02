@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["ProductOfNumbers", "add", "add", "add", "add", "add", "get_product", "get_product", "get_product", "add", "get_product"], [[], [3], [0], [2], [5], [4], [2], [3], [4], [8], [2]]], [null, null, null, null, null, null, 20, 40, 0, null, 32]]
+  ]
+}
