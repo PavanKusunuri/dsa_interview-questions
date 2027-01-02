@@ -1,0 +1,7 @@
+{
+  "fn": "value_after_k_seconds",
+  "cases": [
+    [[4, 5], 56],
+    [[5, 3], 35]
+  ]
+}

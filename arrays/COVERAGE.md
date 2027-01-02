@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1245**
+- Solved under `arrays/`: **1290**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **788** (503 free, 285 Premium)
+- Not solved yet: **743** (458 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1245 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1290 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -218,58 +218,13 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3073. [Maximum Increasing Triplet Value](https://leetcode.com/problems/maximum-increasing-triplet-value/) (Medium, Premium)
 - [ ] 3078. [Match Alphanumerical Pattern in Matrix I](https://leetcode.com/problems/match-alphanumerical-pattern-in-matrix-i/) (Medium, Premium)
 - [ ] 3109. [Find the Index of Permutation](https://leetcode.com/problems/find-the-index-of-permutation/) (Medium, Premium)
-- [ ] 3132. [Find the Integer Added to Array II](https://leetcode.com/problems/find-the-integer-added-to-array-ii/) (Medium)
-- [ ] 3134. [Find the Median of the Uniqueness Array](https://leetcode.com/problems/find-the-median-of-the-uniqueness-array/) (Hard)
-- [ ] 3139. [Minimum Cost to Equalize Array](https://leetcode.com/problems/minimum-cost-to-equalize-array/) (Hard)
 - [ ] 3141. [Maximum Hamming Distances](https://leetcode.com/problems/maximum-hamming-distances/) (Hard, Premium)
-- [ ] 3142. [Check if Grid Satisfies Conditions](https://leetcode.com/problems/check-if-grid-satisfies-conditions/) (Easy)
-- [ ] 3145. [Find Products of Elements of Big Array](https://leetcode.com/problems/find-products-of-elements-of-big-array/) (Hard)
-- [ ] 3147. [Taking Maximum Energy From the Mystic Dungeon](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/) (Medium)
-- [ ] 3148. [Maximum Difference Score in a Grid](https://leetcode.com/problems/maximum-difference-score-in-a-grid/) (Medium)
-- [ ] 3149. [Find the Minimum Cost Array Permutation](https://leetcode.com/problems/find-the-minimum-cost-array-permutation/) (Hard)
-- [ ] 3151. [Special Array I](https://leetcode.com/problems/special-array-i/) (Easy)
-- [ ] 3152. [Special Array II](https://leetcode.com/problems/special-array-ii/) (Medium)
-- [ ] 3153. [Sum of Digit Differences of All Pairs](https://leetcode.com/problems/sum-of-digit-differences-of-all-pairs/) (Medium)
 - [ ] 3155. [Maximum Number of Upgradable Servers](https://leetcode.com/problems/maximum-number-of-upgradable-servers/) (Medium, Premium)
-- [ ] 3158. [Find the XOR of Numbers Which Appear Twice](https://leetcode.com/problems/find-the-xor-of-numbers-which-appear-twice/) (Easy)
-- [ ] 3159. [Find Occurrences of an Element in an Array](https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array/) (Medium)
-- [ ] 3160. [Find the Number of Distinct Colors Among the Balls](https://leetcode.com/problems/find-the-number-of-distinct-colors-among-the-balls/) (Medium)
-- [ ] 3161. [Block Placement Queries](https://leetcode.com/problems/block-placement-queries/) (Hard)
-- [ ] 3162. [Find the Number of Good Pairs I](https://leetcode.com/problems/find-the-number-of-good-pairs-i/) (Easy)
-- [ ] 3164. [Find the Number of Good Pairs II](https://leetcode.com/problems/find-the-number-of-good-pairs-ii/) (Medium)
-- [ ] 3165. [Maximum Sum of Subsequence With Non-adjacent Elements](https://leetcode.com/problems/maximum-sum-of-subsequence-with-non-adjacent-elements/) (Hard)
-- [ ] 3169. [Count Days Without Meetings](https://leetcode.com/problems/count-days-without-meetings/) (Medium)
-- [ ] 3171. [Find Subarray With Bitwise OR Closest to K](https://leetcode.com/problems/find-subarray-with-bitwise-or-closest-to-k/) (Hard)
 - [ ] 3173. [Bitwise OR of Adjacent Elements](https://leetcode.com/problems/bitwise-or-of-adjacent-elements/) (Easy, Premium)
-- [ ] 3175. [Find The First Player to win K Games in a Row](https://leetcode.com/problems/find-the-first-player-to-win-k-games-in-a-row/) (Medium)
-- [ ] 3176. [Find the Maximum Length of a Good Subsequence I](https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i/) (Medium)
-- [ ] 3177. [Find the Maximum Length of a Good Subsequence II](https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-ii/) (Hard)
-- [ ] 3179. [Find the N-th Value After K Seconds](https://leetcode.com/problems/find-the-n-th-value-after-k-seconds/) (Medium)
-- [ ] 3180. [Maximum Total Reward Using Operations I](https://leetcode.com/problems/maximum-total-reward-using-operations-i/) (Medium)
-- [ ] 3181. [Maximum Total Reward Using Operations II](https://leetcode.com/problems/maximum-total-reward-using-operations-ii/) (Hard)
 - [ ] 3183. [The Number of Ways to Make the Sum](https://leetcode.com/problems/the-number-of-ways-to-make-the-sum/) (Medium, Premium)
-- [ ] 3184. [Count Pairs That Form a Complete Day I](https://leetcode.com/problems/count-pairs-that-form-a-complete-day-i/) (Easy)
-- [ ] 3185. [Count Pairs That Form a Complete Day II](https://leetcode.com/problems/count-pairs-that-form-a-complete-day-ii/) (Medium)
-- [ ] 3186. [Maximum Total Damage With Spell Casting](https://leetcode.com/problems/maximum-total-damage-with-spell-casting/) (Medium)
-- [ ] 3187. [Peaks in Array](https://leetcode.com/problems/peaks-in-array/) (Hard)
 - [ ] 3189. [Minimum Moves to Get a Peaceful Board](https://leetcode.com/problems/minimum-moves-to-get-a-peaceful-board/) (Medium, Premium)
-- [ ] 3190. [Find Minimum Operations to Make All Elements Divisible by Three](https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/) (Easy)
-- [ ] 3191. [Minimum Operations to Make Binary Array Elements Equal to One I](https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-i/) (Medium)
-- [ ] 3192. [Minimum Operations to Make Binary Array Elements Equal to One II](https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-ii/) (Medium)
-- [ ] 3193. [Count the Number of Inversions](https://leetcode.com/problems/count-the-number-of-inversions/) (Hard)
-- [ ] 3194. [Minimum Average of Smallest and Largest Elements](https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/) (Easy)
-- [ ] 3195. [Find the Minimum Area to Cover All Ones I](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-i/) (Medium)
-- [ ] 3196. [Maximize Total Cost of Alternating Subarrays](https://leetcode.com/problems/maximize-total-cost-of-alternating-subarrays/) (Medium)
-- [ ] 3197. [Find the Minimum Area to Cover All Ones II](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-ii/) (Hard)
 - [ ] 3199. [Count Triplets with Even XOR Set Bits I](https://leetcode.com/problems/count-triplets-with-even-xor-set-bits-i/) (Easy, Premium)
-- [ ] 3200. [Maximum Height of a Triangle](https://leetcode.com/problems/maximum-height-of-a-triangle/) (Easy)
-- [ ] 3201. [Find the Maximum Length of Valid Subsequence I](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-i/) (Medium)
-- [ ] 3202. [Find the Maximum Length of Valid Subsequence II](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-ii/) (Medium)
 - [ ] 3205. [Maximum Array Hopping Score I](https://leetcode.com/problems/maximum-array-hopping-score-i/) (Medium, Premium)
-- [ ] 3206. [Alternating Groups I](https://leetcode.com/problems/alternating-groups-i/) (Easy)
-- [ ] 3207. [Maximum Points After Enemy Battles](https://leetcode.com/problems/maximum-points-after-enemy-battles/) (Medium)
-- [ ] 3208. [Alternating Groups II](https://leetcode.com/problems/alternating-groups-ii/) (Medium)
-- [ ] 3209. [Number of Subarrays With AND Value of K](https://leetcode.com/problems/number-of-subarrays-with-and-value-of-k/) (Hard)
 - [ ] 3212. [Count Submatrices With Equal Frequency of X and Y](https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/) (Medium)
 - [ ] 3215. [Count Triplets with Even XOR Set Bits II](https://leetcode.com/problems/count-triplets-with-even-xor-set-bits-ii/) (Medium, Premium)
 - [ ] 3217. [Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) (Medium)
