@@ -67,17 +67,25 @@ function findShortestPath(master) {
   const robot = master.grid ? costRobot(master) : master;
   const cost = new Map([['0,0', 0]]);
   let goal = robot.isTarget() ? '0,0' : null;
-  const explore = (r, c) => {
-    for (const [d, [dr, dc, back]] of Object.entries(STEPS)) {
-      const key = `${r + dr},${c + dc}`;
-      if (cost.has(key) || !robot.canMove(d)) continue;
-      cost.set(key, robot.move(d));
-      if (robot.isTarget()) goal = key;
-      explore(r + dr, c + dc);
-      robot.move(back);
+  // depth-first exploration with an explicit stack, as recursion would overflow on large grids
+  const moves = Object.entries(STEPS);
+  const path = [{ r: 0, c: 0, tried: 0, back: null }];
+  while (path.length) {
+    const here = path[path.length - 1];
+    if (here.tried === moves.length) {
+      path.pop();
+      if (here.back) robot.move(here.back);
+      continue;
     }
-  };
-  explore(0, 0);
+    const [d, [dr, dc, back]] = moves[here.tried++];
+    const r = here.r + dr;
+    const c = here.c + dc;
+    const key = `${r},${c}`;
+    if (cost.has(key) || !robot.canMove(d)) continue;
+    cost.set(key, robot.move(d));
+    if (robot.isTarget()) goal = key;
+    path.push({ r, c, tried: 0, back });
+  }
   if (goal === null) return -1;
   const best = new Map([['0,0', 0]]);
   const heap = new Heap((a, b) => a[0] - b[0]);

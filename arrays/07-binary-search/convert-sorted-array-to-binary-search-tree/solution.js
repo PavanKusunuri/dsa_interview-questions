@@ -5,19 +5,6 @@ class TreeNode {
     this.right = right;
   }
 }
-
-// LeetCode's level-order form, used by the tests
-function levelOrder(root) {
-  const result = [];
-  const queue = [root];
-  for (let i = 0; i < queue.length; i++) {
-    const node = queue[i];
-    result.push(node ? node.val : null);
-    if (node) queue.push(node.left, node.right);
-  }
-  while (result.length && result[result.length - 1] === null) result.pop();
-  return result;
-}
 function construct(nums, low, high) {
   if (low > high) return null;
   const mid = (low + high + 1) >> 1;
@@ -25,7 +12,7 @@ function construct(nums, low, high) {
 }
 
 function sortedArrayToBST(nums) {
-  return levelOrder(construct(nums, 0, nums.length - 1));
+  return construct(nums, 0, nums.length - 1);
 }
 
 module.exports = { sortedArrayToBST };

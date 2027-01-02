@@ -5,20 +5,7 @@ class TreeNode {
     this.right = right;
   }
 }
-
-// LeetCode's level-order form, used by the tests
-function levelOrder(root) {
-  const result = [];
-  const queue = [root];
-  for (let i = 0; i < queue.length; i++) {
-    const node = queue[i];
-    result.push(node ? node.val : null);
-    if (node) queue.push(node.left, node.right);
-  }
-  while (result.length && result[result.length - 1] === null) result.pop();
-  return result;
-}
-function construct(preorder, postorder) {
+function constructFromPrePost(preorder, postorder) {
   const root = new TreeNode(preorder[0]);
   const stack = [root];
   let done = 0;
@@ -34,10 +21,6 @@ function construct(preorder, postorder) {
     stack.push(node);
   }
   return root;
-}
-
-function constructFromPrePost(preorder, postorder) {
-  return levelOrder(construct(preorder, postorder));
 }
 
 module.exports = { constructFromPrePost };

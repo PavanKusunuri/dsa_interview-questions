@@ -64,6 +64,34 @@ def matches(actual, expected, mode):
     return actual == expected
 
 
+def level_order(root):
+    """A binary tree in LeetCode's level-order form."""
+    result, queue = [], [root]
+    for node in queue:
+        result.append(node.val if node else None)
+        if node:
+            queue += [node.left, node.right]
+    while result and result[-1] is None:
+        result.pop()
+    return result
+
+
+def quad_order(root):
+    """A quad tree as LeetCode's level-order list of [isLeaf, val]."""
+    result, queue = [], [root]
+    for node in queue:
+        result.append([int(node.isLeaf), int(node.val)] if node else None)
+        if node:
+            queue += [node.topLeft, node.topRight, node.bottomLeft, node.bottomRight]
+    while result and result[-1] is None:
+        result.pop()
+    return result
+
+
+# solutions that return nodes are compared in list form
+RETURNS = {"tree": level_order, "trees": lambda roots: [level_order(r) for r in roots], "quadtree": quad_order}
+
+
 def run_case(module, spec, args):
     args = copy.deepcopy(args)
     if spec.get("design"):
@@ -76,6 +104,8 @@ def run_case(module, spec, args):
         return args[spec["mutates"]]
     if "prefix" in spec:  # returns k; the first k items of an argument are the answer
         return [result, args[spec["prefix"]][:result]]
+    if "returns" in spec:
+        return RETURNS[spec["returns"]](result)
     return result
 
 

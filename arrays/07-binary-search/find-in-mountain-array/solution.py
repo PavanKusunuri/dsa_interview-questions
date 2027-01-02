@@ -1,5 +1,5 @@
-def find_in_mountain_array(mountain_arr: list[int], target: int) -> int:
-    # LeetCode passes (target, mountain_arr) with get() and length(); the tests pass a list
+def find_in_mountain_array(target: list[int], mountain_arr: int) -> int:
+    # LeetCode's mountain_arr has get() and length(); the tests pass a list
     if isinstance(mountain_arr, list):
         get, n = mountain_arr.__getitem__, len(mountain_arr)
     else:

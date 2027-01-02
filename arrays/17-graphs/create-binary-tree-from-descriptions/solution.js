@@ -5,20 +5,7 @@ class TreeNode {
     this.right = right;
   }
 }
-
-// LeetCode's level-order form, used by the tests
-function levelOrder(root) {
-  const result = [];
-  const queue = [root];
-  for (let i = 0; i < queue.length; i++) {
-    const node = queue[i];
-    result.push(node ? node.val : null);
-    if (node) queue.push(node.left, node.right);
-  }
-  while (result.length && result[result.length - 1] === null) result.pop();
-  return result;
-}
-function construct(descriptions) {
+function createBinaryTree(descriptions) {
   const nodes = new Map();
   const children = new Set();
   const node = (value) => {
@@ -30,10 +17,6 @@ function construct(descriptions) {
     children.add(child);
   }
   return nodes.get([...nodes.keys()].find((value) => !children.has(value)));
-}
-
-function createBinaryTree(descriptions) {
-  return levelOrder(construct(descriptions));
 }
 
 module.exports = { createBinaryTree };

@@ -2,18 +2,6 @@ class TreeNode:
     def __init__(self, val: int = 0, left: "TreeNode | None" = None, right: "TreeNode | None" = None):
         self.val, self.left, self.right = val, left, right
 
-
-def level_order(root: "TreeNode | None") -> list:
-    """LeetCode's level-order form, used by the tests."""
-    result, queue = [], [root]
-    for node in queue:
-        result.append(node.val if node else None)
-        if node:
-            queue += [node.left, node.right]
-    while result and result[-1] is None:
-        result.pop()
-    return result
-
 def build(values):
     nodes = [None if v is None else TreeNode(v) for v in values]
     children = iter(nodes[1:])
@@ -39,4 +27,4 @@ def del_nodes(root, to_delete: list[int]):
         return None if gone else node
 
     prune(root, True)
-    return [level_order(node) for node in forest]
+    return forest

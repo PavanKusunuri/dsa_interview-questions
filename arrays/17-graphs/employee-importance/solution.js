@@ -1,4 +1,5 @@
-function getImportance(employees, id) {
+// LeetCode's JavaScript template spells this with a capital G
+function GetImportance(employees, id) {
   // LeetCode passes objects; the tests here pass [id, importance, subordinates]
   const rows = employees.map((e) => (Array.isArray(e) ? e : [e.id, e.importance, e.subordinates]));
   const byId = new Map(rows.map((e) => [e[0], e]));
@@ -12,4 +13,4 @@ function getImportance(employees, id) {
   return total;
 }
 
-module.exports = { getImportance };
+module.exports = { getImportance:GetImportance };

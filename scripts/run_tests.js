@@ -45,6 +45,29 @@ function matches(actual, expected, mode) {
   return key(a) === key(expected);
 }
 
+// A tree in LeetCode's level-order form; `children` lists a node's child slots.
+function levelForm(root, value, children) {
+  const result = [];
+  const queue = [root];
+  for (let i = 0; i < queue.length; i++) {
+    const node = queue[i];
+    result.push(node ? value(node) : null);
+    if (node) queue.push(...children(node));
+  }
+  while (result.length && result[result.length - 1] === null) result.pop();
+  return result;
+}
+
+const levelOrder = (root) => levelForm(root, (n) => n.val, (n) => [n.left, n.right]);
+
+// solutions that return nodes are compared in list form
+const RETURNS = {
+  tree: levelOrder,
+  trees: (roots) => roots.map(levelOrder),
+  quadtree: (root) =>
+    levelForm(root, (n) => [Number(n.isLeaf), Number(n.val)], (n) => [n.topLeft, n.topRight, n.bottomLeft, n.bottomRight]),
+};
+
 function runCase(solution, spec, rawArgs) {
   const args = JSON.parse(JSON.stringify(rawArgs));
   if (spec.design) {
@@ -55,6 +78,7 @@ function runCase(solution, spec, rawArgs) {
   const result = solution[toCamel(spec.fn)](...args);
   if ('mutates' in spec) return args[spec.mutates]; // edits an argument in place
   if ('prefix' in spec) return [result, args[spec.prefix].slice(0, result)]; // returns k
+  if ('returns' in spec) return RETURNS[spec.returns](result);
   return result;
 }
 

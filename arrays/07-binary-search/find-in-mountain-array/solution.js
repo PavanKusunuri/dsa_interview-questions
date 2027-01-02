@@ -1,5 +1,5 @@
-function findInMountainArray(mountainArr, target) {
-  // LeetCode passes (target, mountainArr) with get() and length(); the tests pass an array
+function findInMountainArray(target, mountainArr) {
+  // LeetCode's mountainArr has get() and length(); the tests pass an array
   const plain = Array.isArray(mountainArr);
   const get = (i) => (plain ? mountainArr[i] : mountainArr.get(i));
   const n = plain ? mountainArr.length : mountainArr.length();

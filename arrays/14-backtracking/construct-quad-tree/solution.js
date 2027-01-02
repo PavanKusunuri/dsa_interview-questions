@@ -1,41 +1,26 @@
 class Node {
-  constructor(val, isLeaf, children = null) {
+  constructor(val, isLeaf, topLeft = null, topRight = null, bottomLeft = null, bottomRight = null) {
     this.val = val;
     this.isLeaf = isLeaf;
-    this.children = children;
+    this.topLeft = topLeft;
+    this.topRight = topRight;
+    this.bottomLeft = bottomLeft;
+    this.bottomRight = bottomRight;
   }
-}
-
-function build(grid, r, c, size) {
-  let uniform = true;
-  for (let i = r; i < r + size && uniform; i++) {
-    for (let j = c; j < c + size; j++) if (grid[i][j] !== grid[r][c]) uniform = false;
-  }
-  if (uniform) return new Node(grid[r][c], 1);
-  const half = size / 2;
-  const corners = [[r, c], [r, c + half], [r + half, c], [r + half, c + half]];
-  return new Node(1, 0, corners.map(([i, j]) => build(grid, i, j, half)));
-}
-
-// LeetCode's level-order [isLeaf, val] form, used by the tests
-function serialize(root) {
-  const result = [];
-  const queue = [root];
-  for (let i = 0; i < queue.length; i++) {
-    const node = queue[i];
-    if (node === null) {
-      result.push(null);
-      continue;
-    }
-    result.push([node.isLeaf, node.val]);
-    queue.push(...(node.children ?? [null, null, null, null]));
-  }
-  while (result.length && result[result.length - 1] === null) result.pop();
-  return result;
 }
 
 function construct(grid) {
-  return serialize(build(grid, 0, 0, grid.length));
+  const build = (r, c, size) => {
+    if (size === 1) return new Node(grid[r][c], true);
+    const half = size / 2;
+    const parts = [
+      build(r, c, half), build(r, c + half, half),
+      build(r + half, c, half), build(r + half, c + half, half),
+    ];
+    if (parts.every((p) => p.isLeaf && p.val === parts[0].val)) return new Node(parts[0].val, true);
+    return new Node(true, false, ...parts);
+  };
+  return build(0, 0, grid.length);
 }
 
 module.exports = { construct };

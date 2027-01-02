@@ -9,9 +9,11 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 
 ## How far the solutions were checked
 
-- **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
-- **Premium problems (260 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
+- **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement (1146, 2711 and 3590 use hand-written cases, as their examples could not be read automatically). Function arguments were compared with LeetCode's code templates. Hard problems numbered 3000 and above were also compared with a brute-force solution on random inputs, as were some others.
+- **Premium problems (260 here):** written from knowledge of each problem, because the statements are visible to subscribers only, and marked in each README. Each was compared with a brute-force solution on random inputs. The brute force follows the same understanding of the problem, so it catches coding mistakes but **not a misremembered rule or signature**.
+- Where a problem accepts several answers, the tests accept the listed alternatives or any order.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
+- Python solutions use `snake_case` names; rename to LeetCode's `camelCase` before submitting there.
 
 ## Not solved yet
 

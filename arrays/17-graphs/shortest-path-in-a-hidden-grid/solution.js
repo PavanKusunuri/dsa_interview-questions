@@ -20,17 +20,25 @@ function findShortestPath(master) {
   // LeetCode passes a GridMaster; the tests pass the grid (-1 robot, 0 wall, 1 empty, 2 target)
   const robot = Array.isArray(master) ? gridRobot(master) : master;
   const cells = new Map([['0,0', robot.isTarget()]]);
-  const explore = (r, c) => {
-    for (const [d, [dr, dc, back]] of Object.entries(STEPS)) {
-      const key = `${r + dr},${c + dc}`;
-      if (cells.has(key) || !robot.canMove(d)) continue;
-      robot.move(d);
-      cells.set(key, robot.isTarget());
-      explore(r + dr, c + dc);
-      robot.move(back);
+  // depth-first exploration with an explicit stack, as recursion would overflow on large grids
+  const moves = Object.entries(STEPS);
+  const path = [{ r: 0, c: 0, tried: 0, back: null }];
+  while (path.length) {
+    const here = path[path.length - 1];
+    if (here.tried === moves.length) {
+      path.pop();
+      if (here.back) robot.move(here.back);
+      continue;
     }
-  };
-  explore(0, 0);
+    const [d, [dr, dc, back]] = moves[here.tried++];
+    const r = here.r + dr;
+    const c = here.c + dc;
+    const key = `${r},${c}`;
+    if (cells.has(key) || !robot.canMove(d)) continue;
+    robot.move(d);
+    cells.set(key, robot.isTarget());
+    path.push({ r, c, tried: 0, back });
+  }
   const queue = [[0, 0, 0]];
   const seen = new Set(['0,0']);
   for (const [r, c, steps] of queue) {

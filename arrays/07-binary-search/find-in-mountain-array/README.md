@@ -9,7 +9,7 @@ Find the first index of a target in a mountain array, with few reads.
 ## Example
 
 ```text
-input:  [1, 2, 3, 4, 5, 3, 1], 3
+input:  3, [1, 2, 3, 4, 5, 3, 1]
 output: 2
 ```
 
