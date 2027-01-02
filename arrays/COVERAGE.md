@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **525**
+- Solved under `arrays/`: **570**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1508** (1223 free, 285 Premium)
+- Not solved yet: **1463** (1178 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (525 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (570 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -103,54 +103,9 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 1426. [Counting Elements](https://leetcode.com/problems/counting-elements/) (Easy, Premium)
 - [ ] 1428. [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) (Medium, Premium)
 - [ ] 1429. [First Unique Number](https://leetcode.com/problems/first-unique-number/) (Medium, Premium)
-- [ ] 1464. [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) (Easy)
-- [ ] 1465. [Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](https://leetcode.com/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/) (Medium)
-- [ ] 1467. [Probability of a Two Boxes Having The Same Number of Distinct Balls](https://leetcode.com/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/) (Hard)
-- [ ] 1470. [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) (Easy)
-- [ ] 1471. [The k Strongest Values in an Array](https://leetcode.com/problems/the-k-strongest-values-in-an-array/) (Medium)
-- [ ] 1473. [Paint House III](https://leetcode.com/problems/paint-house-iii/) (Hard)
-- [ ] 1475. [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) (Easy)
-- [ ] 1476. [Subrectangle Queries](https://leetcode.com/problems/subrectangle-queries/) (Medium)
-- [ ] 1477. [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) (Medium)
-- [ ] 1478. [Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/) (Hard)
-- [ ] 1481. [Least Number of Unique Integers after K Removals](https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/) (Medium)
-- [ ] 1488. [Avoid Flood in The City](https://leetcode.com/problems/avoid-flood-in-the-city/) (Medium)
-- [ ] 1491. [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) (Easy)
-- [ ] 1493. [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) (Medium)
-- [ ] 1497. [Check If Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) (Medium)
-- [ ] 1498. [Number of Subsequences That Satisfy the Given Sum Condition](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/) (Medium)
-- [ ] 1499. [Max Value of Equation](https://leetcode.com/problems/max-value-of-equation/) (Hard)
-- [ ] 1502. [Can Make Arithmetic Progression From Sequence](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/) (Easy)
-- [ ] 1503. [Last Moment Before All Ants Fall Out of a Plank](https://leetcode.com/problems/last-moment-before-all-ants-fall-out-of-a-plank/) (Medium)
-- [ ] 1504. [Count Submatrices With All Ones](https://leetcode.com/problems/count-submatrices-with-all-ones/) (Medium)
-- [ ] 1508. [Range Sum of Sorted Subarray Sums](https://leetcode.com/problems/range-sum-of-sorted-subarray-sums/) (Medium)
-- [ ] 1509. [Minimum Difference Between Largest and Smallest Value in Three Moves](https://leetcode.com/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/) (Medium)
-- [ ] 1512. [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) (Easy)
-- [ ] 1514. [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) (Medium)
-- [ ] 1515. [Best Position for a Service Centre](https://leetcode.com/problems/best-position-for-a-service-centre/) (Hard)
-- [ ] 1521. [Find a Value of a Mysterious Function Closest to Target](https://leetcode.com/problems/find-a-value-of-a-mysterious-function-closest-to-target/) (Hard)
-- [ ] 1524. [Number of Sub-arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) (Medium)
-- [ ] 1526. [Minimum Number of Increments on Subarrays to Form a Target Array](https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/) (Hard)
 - [ ] 1533. [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) (Medium, Premium)
-- [ ] 1534. [Count Good Triplets](https://leetcode.com/problems/count-good-triplets/) (Easy)
-- [ ] 1535. [Find the Winner of an Array Game](https://leetcode.com/problems/find-the-winner-of-an-array-game/) (Medium)
-- [ ] 1536. [Minimum Swaps to Arrange a Binary Grid](https://leetcode.com/problems/minimum-swaps-to-arrange-a-binary-grid/) (Medium)
-- [ ] 1537. [Get the Maximum Score](https://leetcode.com/problems/get-the-maximum-score/) (Hard)
 - [ ] 1538. [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) (Medium, Premium)
-- [ ] 1539. [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) (Easy)
-- [ ] 1546. [Maximum Number of Non-Overlapping Subarrays With Sum Equals Target](https://leetcode.com/problems/maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/) (Medium)
-- [ ] 1547. [Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) (Hard)
-- [ ] 1550. [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds/) (Easy)
-- [ ] 1558. [Minimum Numbers of Function Calls to Make Target Array](https://leetcode.com/problems/minimum-numbers-of-function-calls-to-make-target-array/) (Medium)
-- [ ] 1559. [Detect Cycles in 2D Grid](https://leetcode.com/problems/detect-cycles-in-2d-grid/) (Medium)
-- [ ] 1560. [Most Visited Sector in  a Circular Track](https://leetcode.com/problems/most-visited-sector-in-a-circular-track/) (Easy)
-- [ ] 1561. [Maximum Number of Coins You Can Get](https://leetcode.com/problems/maximum-number-of-coins-you-can-get/) (Medium)
-- [ ] 1562. [Find Latest Group of Size M](https://leetcode.com/problems/find-latest-group-of-size-m/) (Medium)
-- [ ] 1563. [Stone Game V](https://leetcode.com/problems/stone-game-v/) (Hard)
 - [ ] 1564. [Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/) (Medium, Premium)
-- [ ] 1566. [Detect Pattern of Length M Repeated K or More Times](https://leetcode.com/problems/detect-pattern-of-length-m-repeated-k-or-more-times/) (Easy)
-- [ ] 1567. [Maximum Length of Subarray With Positive Product](https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product/) (Medium)
-- [ ] 1568. [Minimum Number of Days to Disconnect Island](https://leetcode.com/problems/minimum-number-of-days-to-disconnect-island/) (Hard)
 - [ ] 1569. [Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) (Hard)
 - [ ] 1570. [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) (Medium, Premium)
 - [ ] 1572. [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) (Easy)

@@ -1,0 +1,7 @@
+{
+  "fn": "can_make_arithmetic_progression",
+  "cases": [
+    [[[3, 5, 1]], true],
+    [[[1, 2, 4]], false]
+  ]
+}
