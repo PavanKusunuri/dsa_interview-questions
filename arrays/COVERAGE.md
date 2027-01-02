@@ -3,58 +3,18 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1788**
+- Solved under `arrays/`: **1828**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **245** (0 free, 245 Premium)
+- Not solved yet: **205** (0 free, 205 Premium)
 
 ## How far the solutions were checked
 
 - **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
-- **Premium problems (40 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
+- **Premium problems (80 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
 ## Not solved yet
 
-- [ ] 573. [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) (Medium, Premium)
-- [ ] 582. [Kill Process](https://leetcode.com/problems/kill-process/) (Medium, Premium)
-- [ ] 644. [Maximum Average Subarray II](https://leetcode.com/problems/maximum-average-subarray-ii/) (Hard, Premium)
-- [ ] 656. [Coin Path](https://leetcode.com/problems/coin-path/) (Hard, Premium)
-- [ ] 666. [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) (Medium, Premium)
-- [ ] 683. [K Empty Slots](https://leetcode.com/problems/k-empty-slots/) (Hard, Premium)
-- [ ] 694. [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands/) (Medium, Premium)
-- [ ] 702. [Search in a Sorted Array of Unknown Size](https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/) (Medium, Premium)
-- [ ] 711. [Number of Distinct Islands II](https://leetcode.com/problems/number-of-distinct-islands-ii/) (Hard, Premium)
-- [ ] 723. [Candy Crush](https://leetcode.com/problems/candy-crush/) (Medium, Premium)
-- [ ] 750. [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) (Medium, Premium)
-- [ ] 755. [Pour Water](https://leetcode.com/problems/pour-water/) (Medium, Premium)
-- [ ] 759. [Employee Free Time](https://leetcode.com/problems/employee-free-time/) (Hard, Premium)
-- [ ] 760. [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) (Easy, Premium)
-- [ ] 774. [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) (Hard, Premium)
-- [ ] 1057. [Campus Bikes](https://leetcode.com/problems/campus-bikes/) (Medium, Premium)
-- [ ] 1060. [Missing Element in Sorted Array](https://leetcode.com/problems/missing-element-in-sorted-array/) (Medium, Premium)
-- [ ] 1063. [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) (Hard, Premium)
-- [ ] 1064. [Fixed Point](https://leetcode.com/problems/fixed-point/) (Easy, Premium)
-- [ ] 1066. [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) (Medium, Premium)
-- [ ] 1085. [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) (Easy, Premium)
-- [ ] 1086. [High Five](https://leetcode.com/problems/high-five/) (Easy, Premium)
-- [ ] 1099. [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) (Easy, Premium)
-- [ ] 1101. [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) (Medium, Premium)
-- [ ] 1102. [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) (Medium, Premium)
-- [ ] 1121. [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) (Hard, Premium)
-- [ ] 1133. [Largest Unique Number](https://leetcode.com/problems/largest-unique-number/) (Easy, Premium)
-- [ ] 1150. [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) (Easy, Premium)
-- [ ] 1151. [Minimum Swaps to Group All 1's Together](https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/) (Medium, Premium)
-- [ ] 1167. [Minimum Cost to Connect Sticks](https://leetcode.com/problems/minimum-cost-to-connect-sticks/) (Medium, Premium)
-- [ ] 1176. [Diet Plan Performance](https://leetcode.com/problems/diet-plan-performance/) (Easy, Premium)
-- [ ] 1182. [Shortest Distance to Target Color](https://leetcode.com/problems/shortest-distance-to-target-color/) (Medium, Premium)
-- [ ] 1196. [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) (Easy, Premium)
-- [ ] 1198. [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) (Medium, Premium)
-- [ ] 1199. [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) (Hard, Premium)
-- [ ] 1213. [Intersection of Three Sorted Arrays](https://leetcode.com/problems/intersection-of-three-sorted-arrays/) (Easy, Premium)
-- [ ] 1228. [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) (Easy, Premium)
-- [ ] 1229. [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/) (Medium, Premium)
-- [ ] 1230. [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) (Medium, Premium)
-- [ ] 1231. [Divide Chocolate](https://leetcode.com/problems/divide-chocolate/) (Hard, Premium)
 - [ ] 1243. [Array Transformation](https://leetcode.com/problems/array-transformation/) (Easy, Premium)
 - [ ] 1246. [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) (Hard, Premium)
 - [ ] 1272. [Remove Interval](https://leetcode.com/problems/remove-interval/) (Medium, Premium)
