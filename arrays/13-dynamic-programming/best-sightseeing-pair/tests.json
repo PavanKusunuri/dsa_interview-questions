@@ -1,0 +1,7 @@
+{
+  "fn": "max_score_sightseeing_pair",
+  "cases": [
+    [[[8, 1, 5, 2, 6]], 11],
+    [[[1, 2]], 2]
+  ]
+}
