@@ -1,0 +1,7 @@
+{
+  "fn": "get_least_frequent_digit",
+  "cases": [
+    [[1553322], 1],
+    [[723344511], 2]
+  ]
+}

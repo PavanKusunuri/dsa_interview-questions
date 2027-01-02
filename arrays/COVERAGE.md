@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1515**
+- Solved under `arrays/`: **1560**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **518** (233 free, 285 Premium)
+- Not solved yet: **473** (188 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1515 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1560 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -267,60 +267,15 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3641. [Longest Semi-Repeating Subarray](https://leetcode.com/problems/longest-semi-repeating-subarray/) (Medium, Premium)
 - [ ] 3647. [Maximum Weight in Two Bags](https://leetcode.com/problems/maximum-weight-in-two-bags/) (Medium, Premium)
 - [ ] 3656. [Determine if a Simple Graph Exists](https://leetcode.com/problems/determine-if-a-simple-graph-exists/) (Medium, Premium)
-- [ ] 3663. [Find The Least Frequent Digit](https://leetcode.com/problems/find-the-least-frequent-digit/) (Easy)
-- [ ] 3665. [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) (Medium)
 - [ ] 3667. [Sort Array By Absolute Value](https://leetcode.com/problems/sort-array-by-absolute-value/) (Easy, Premium)
-- [ ] 3668. [Restore Finishing Order](https://leetcode.com/problems/restore-finishing-order/) (Easy)
-- [ ] 3670. [Maximum Product of Two Integers With No Common Bits](https://leetcode.com/problems/maximum-product-of-two-integers-with-no-common-bits/) (Medium)
-- [ ] 3671. [Sum of Beautiful Subsequences](https://leetcode.com/problems/sum-of-beautiful-subsequences/) (Hard)
 - [ ] 3672. [Sum of Weighted Modes in Subarrays](https://leetcode.com/problems/sum-of-weighted-modes-in-subarrays/) (Medium, Premium)
-- [ ] 3674. [Minimum Operations to Equalize Array](https://leetcode.com/problems/minimum-operations-to-equalize-array/) (Easy)
-- [ ] 3676. [Count Bowl Subarrays](https://leetcode.com/problems/count-bowl-subarrays/) (Medium)
-- [ ] 3678. [Smallest Absent Positive Greater Than Average](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) (Easy)
-- [ ] 3679. [ Minimum Discards to Balance Inventory](https://leetcode.com/problems/minimum-discards-to-balance-inventory/) (Medium)
-- [ ] 3680. [Generate Schedule](https://leetcode.com/problems/generate-schedule/) (Medium)
-- [ ] 3681. [Maximum XOR of Subsequences](https://leetcode.com/problems/maximum-xor-of-subsequences/) (Hard)
 - [ ] 3682. [Minimum Index Sum of Common Elements](https://leetcode.com/problems/minimum-index-sum-of-common-elements/) (Medium, Premium)
-- [ ] 3683. [Earliest Time to Finish One Task](https://leetcode.com/problems/earliest-time-to-finish-one-task/) (Easy)
-- [ ] 3684. [Maximize Sum of At Most K Distinct Elements](https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements/) (Easy)
-- [ ] 3685. [Subsequence Sum After Capping Elements](https://leetcode.com/problems/subsequence-sum-after-capping-elements/) (Medium)
-- [ ] 3686. [Number of Stable Subsequences](https://leetcode.com/problems/number-of-stable-subsequences/) (Hard)
 - [ ] 3687. [Library Late Fee Calculator](https://leetcode.com/problems/library-late-fee-calculator/) (Easy, Premium)
-- [ ] 3688. [Bitwise OR of Even Numbers in an Array](https://leetcode.com/problems/bitwise-or-of-even-numbers-in-an-array/) (Easy)
-- [ ] 3689. [Maximum Total Subarray Value I](https://leetcode.com/problems/maximum-total-subarray-value-i/) (Medium)
-- [ ] 3690. [Split and Merge Array Transformation](https://leetcode.com/problems/split-and-merge-array-transformation/) (Medium)
-- [ ] 3691. [Maximum Total Subarray Value II](https://leetcode.com/problems/maximum-total-subarray-value-ii/) (Hard)
-- [ ] 3693. [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) (Medium)
-- [ ] 3695. [Maximize Alternating Sum Using Swaps](https://leetcode.com/problems/maximize-alternating-sum-using-swaps/) (Hard)
 - [ ] 3696. [Maximum Distance Between Unequal Words in Array I](https://leetcode.com/problems/maximum-distance-between-unequal-words-in-array-i/) (Easy, Premium)
-- [ ] 3697. [Compute Decimal Representation](https://leetcode.com/problems/compute-decimal-representation/) (Easy)
-- [ ] 3698. [Split Array With Minimum Difference](https://leetcode.com/problems/split-array-with-minimum-difference/) (Medium)
-- [ ] 3701. [Compute Alternating Sum](https://leetcode.com/problems/compute-alternating-sum/) (Easy)
-- [ ] 3702. [Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) (Medium)
 - [ ] 3706. [Maximum Distance Between Unequal Words in Array II](https://leetcode.com/problems/maximum-distance-between-unequal-words-in-array-ii/) (Medium, Premium)
-- [ ] 3708. [Longest Fibonacci Subarray](https://leetcode.com/problems/longest-fibonacci-subarray/) (Medium)
-- [ ] 3709. [Design Exam Scores Tracker](https://leetcode.com/problems/design-exam-scores-tracker/) (Medium)
-- [ ] 3710. [Maximum Partition Factor](https://leetcode.com/problems/maximum-partition-factor/) (Hard)
 - [ ] 3711. [Maximum Transactions Without Negative Balance](https://leetcode.com/problems/maximum-transactions-without-negative-balance/) (Medium, Premium)
-- [ ] 3712. [Sum of Elements With Frequency Divisible by K](https://leetcode.com/problems/sum-of-elements-with-frequency-divisible-by-k/) (Easy)
-- [ ] 3715. [Sum of Perfect Square Ancestors](https://leetcode.com/problems/sum-of-perfect-square-ancestors/) (Hard)
 - [ ] 3717. [Minimum Operations to Make the Array Beautiful](https://leetcode.com/problems/minimum-operations-to-make-the-array-beautiful/) (Medium, Premium)
-- [ ] 3718. [Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k/) (Easy)
-- [ ] 3719. [Longest Balanced Subarray I](https://leetcode.com/problems/longest-balanced-subarray-i/) (Medium)
-- [ ] 3721. [Longest Balanced Subarray II](https://leetcode.com/problems/longest-balanced-subarray-ii/) (Hard)
-- [ ] 3724. [Minimum Operations to Transform Array](https://leetcode.com/problems/minimum-operations-to-transform-array/) (Medium)
-- [ ] 3725. [Count Ways to Choose Coprime Integers from Rows](https://leetcode.com/problems/count-ways-to-choose-coprime-integers-from-rows/) (Hard)
-- [ ] 3727. [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) (Medium)
-- [ ] 3728. [Stable Subarrays With Equal Boundary and Interior Sum](https://leetcode.com/problems/stable-subarrays-with-equal-boundary-and-interior-sum/) (Medium)
-- [ ] 3729. [Count Distinct Subarrays Divisible by K in Sorted Array](https://leetcode.com/problems/count-distinct-subarrays-divisible-by-k-in-sorted-array/) (Hard)
 - [ ] 3730. [Maximum Calories Burnt from Jumps](https://leetcode.com/problems/maximum-calories-burnt-from-jumps/) (Medium, Premium)
-- [ ] 3731. [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) (Easy)
-- [ ] 3732. [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) (Medium)
-- [ ] 3736. [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) (Easy)
-- [ ] 3737. [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i/) (Medium)
-- [ ] 3738. [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) (Medium)
-- [ ] 3739. [Count Subarrays With Majority Element II](https://leetcode.com/problems/count-subarrays-with-majority-element-ii/) (Hard)
-- [ ] 3740. [Minimum Distance Between Three Equal Elements I](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/) (Easy)
 - [ ] 3741. [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/) (Medium)
 - [ ] 3742. [Maximum Path Score in a Grid](https://leetcode.com/problems/maximum-path-score-in-a-grid/) (Medium)
 - [ ] 3743. [Maximize Cyclic Partition Score](https://leetcode.com/problems/maximize-cyclic-partition-score/) (Hard)
