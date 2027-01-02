@@ -14,6 +14,8 @@ Sorted from easy to hard.
 | 6 | [H-Index](h-index/README.md) | Medium | [274](https://leetcode.com/problems/h-index/) | [py](h-index/solution.py) · [js](h-index/solution.js) |
 | 7 | [Wiggle Sort II](wiggle-sort-ii/README.md) | Medium | [324](https://leetcode.com/problems/wiggle-sort-ii/) | [py](wiggle-sort-ii/solution.py) · [js](wiggle-sort-ii/solution.js) |
 | 8 | [Sort an Array](sort-an-array/README.md) | Medium | [912](https://leetcode.com/problems/sort-an-array/) | [py](sort-an-array/solution.py) · [js](sort-an-array/solution.js) |
-| 9 | [Sort the Jumbled Numbers](sort-the-jumbled-numbers/README.md) | Medium | [2191](https://leetcode.com/problems/sort-the-jumbled-numbers/) | [py](sort-the-jumbled-numbers/solution.py) · [js](sort-the-jumbled-numbers/solution.js) |
-| 10 | [Count of Range Sum](count-of-range-sum/README.md) | Hard | [327](https://leetcode.com/problems/count-of-range-sum/) | [py](count-of-range-sum/solution.py) · [js](count-of-range-sum/solution.js) |
-| 11 | [Reverse Pairs](reverse-pairs/README.md) | Hard | [493](https://leetcode.com/problems/reverse-pairs/) | [py](reverse-pairs/solution.py) · [js](reverse-pairs/solution.js) |
+| 9 | [Reveal Cards In Increasing Order](reveal-cards-in-increasing-order/README.md) | Medium | [950](https://leetcode.com/problems/reveal-cards-in-increasing-order/) | [py](reveal-cards-in-increasing-order/solution.py) · [js](reveal-cards-in-increasing-order/solution.js) |
+| 10 | [Pancake Sorting](pancake-sorting/README.md) | Medium | [969](https://leetcode.com/problems/pancake-sorting/) | [py](pancake-sorting/solution.py) · [js](pancake-sorting/solution.js) |
+| 11 | [Sort the Jumbled Numbers](sort-the-jumbled-numbers/README.md) | Medium | [2191](https://leetcode.com/problems/sort-the-jumbled-numbers/) | [py](sort-the-jumbled-numbers/solution.py) · [js](sort-the-jumbled-numbers/solution.js) |
+| 12 | [Count of Range Sum](count-of-range-sum/README.md) | Hard | [327](https://leetcode.com/problems/count-of-range-sum/) | [py](count-of-range-sum/solution.py) · [js](count-of-range-sum/solution.js) |
+| 13 | [Reverse Pairs](reverse-pairs/README.md) | Hard | [493](https://leetcode.com/problems/reverse-pairs/) | [py](reverse-pairs/solution.py) · [js](reverse-pairs/solution.js) |

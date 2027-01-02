@@ -1,0 +1,8 @@
+{
+  "fn": "valid_mountain_array",
+  "cases": [
+    [[[2, 1]], false],
+    [[[3, 5, 5]], false],
+    [[[0, 3, 2, 1]], true]
+  ]
+}

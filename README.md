@@ -2,7 +2,7 @@
 
 ## Arrays
 
-345 array problems solved here in **Python** and **JavaScript**, and 247 more that are both array and string problems are in the strings folder.
+390 array problems solved here in **Python** and **JavaScript**, and 247 more that are both array and string problems are in the strings folder.
 
 | Start here | What it is |
 |---|---|

@@ -12,4 +12,5 @@ Sorted from easy to hard.
 | 4 | [Max Consecutive Ones](max-consecutive-ones/README.md) | Easy | [485](https://leetcode.com/problems/max-consecutive-ones/) | [py](max-consecutive-ones/solution.py) · [js](max-consecutive-ones/solution.js) |
 | 5 | [Teemo Attacking](teemo-attacking/README.md) | Easy | [495](https://leetcode.com/problems/teemo-attacking/) | [py](teemo-attacking/solution.py) · [js](teemo-attacking/solution.js) |
 | 6 | [Largest Number At Least Twice of Others](largest-number-at-least-twice-of-others/README.md) | Easy | [747](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | [py](largest-number-at-least-twice-of-others/solution.py) · [js](largest-number-at-least-twice-of-others/solution.js) |
-| 7 | [Majority Element II](majority-element-ii/README.md) | Medium | [229](https://leetcode.com/problems/majority-element-ii/) | [py](majority-element-ii/solution.py) · [js](majority-element-ii/solution.js) |
+| 7 | [Monotonic Array](monotonic-array/README.md) | Easy | [896](https://leetcode.com/problems/monotonic-array/) | [py](monotonic-array/solution.py) · [js](monotonic-array/solution.js) |
+| 8 | [Majority Element II](majority-element-ii/README.md) | Medium | [229](https://leetcode.com/problems/majority-element-ii/) | [py](majority-element-ii/solution.py) · [js](majority-element-ii/solution.js) |

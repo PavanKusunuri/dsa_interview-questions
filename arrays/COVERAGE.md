@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **345**
+- Solved under `arrays/`: **390**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1688** (1403 free, 285 Premium)
+- Not solved yet: **1643** (1358 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (345 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (390 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -70,51 +70,6 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 759. [Employee Free Time](https://leetcode.com/problems/employee-free-time/) (Hard, Premium)
 - [ ] 760. [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) (Easy, Premium)
 - [ ] 774. [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) (Hard, Premium)
-- [ ] 896. [Monotonic Array](https://leetcode.com/problems/monotonic-array/) (Easy)
-- [ ] 898. [Bitwise ORs of Subarrays](https://leetcode.com/problems/bitwise-ors-of-subarrays/) (Medium)
-- [ ] 900. [RLE Iterator](https://leetcode.com/problems/rle-iterator/) (Medium)
-- [ ] 907. [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) (Medium)
-- [ ] 908. [Smallest Range I](https://leetcode.com/problems/smallest-range-i/) (Easy)
-- [ ] 910. [Smallest Range II](https://leetcode.com/problems/smallest-range-ii/) (Medium)
-- [ ] 911. [Online Election](https://leetcode.com/problems/online-election/) (Medium)
-- [ ] 914. [X of a Kind in a Deck of Cards](https://leetcode.com/problems/x-of-a-kind-in-a-deck-of-cards/) (Easy)
-- [ ] 915. [Partition Array into Disjoint Intervals](https://leetcode.com/problems/partition-array-into-disjoint-intervals/) (Medium)
-- [ ] 918. [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) (Medium)
-- [ ] 923. [3Sum With Multiplicity](https://leetcode.com/problems/3sum-with-multiplicity/) (Medium)
-- [ ] 924. [Minimize Malware Spread](https://leetcode.com/problems/minimize-malware-spread/) (Hard)
-- [ ] 927. [Three Equal Parts](https://leetcode.com/problems/three-equal-parts/) (Hard)
-- [ ] 928. [Minimize Malware Spread II](https://leetcode.com/problems/minimize-malware-spread-ii/) (Hard)
-- [ ] 932. [Beautiful Array](https://leetcode.com/problems/beautiful-array/) (Medium)
-- [ ] 939. [Minimum Area Rectangle](https://leetcode.com/problems/minimum-area-rectangle/) (Medium)
-- [ ] 941. [Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array/) (Easy)
-- [ ] 945. [Minimum Increment to Make Array Unique](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) (Medium)
-- [ ] 946. [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) (Medium)
-- [ ] 948. [Bag of Tokens](https://leetcode.com/problems/bag-of-tokens/) (Medium)
-- [ ] 950. [Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/) (Medium)
-- [ ] 952. [Largest Component Size by Common Factor](https://leetcode.com/problems/largest-component-size-by-common-factor/) (Hard)
-- [ ] 954. [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) (Medium)
-- [ ] 956. [Tallest Billboard](https://leetcode.com/problems/tallest-billboard/) (Hard)
-- [ ] 957. [Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/) (Medium)
-- [ ] 959. [Regions Cut By Slashes](https://leetcode.com/problems/regions-cut-by-slashes/) (Medium)
-- [ ] 961. [N-Repeated Element in Size 2N Array](https://leetcode.com/problems/n-repeated-element-in-size-2n-array/) (Easy)
-- [ ] 962. [Maximum Width Ramp](https://leetcode.com/problems/maximum-width-ramp/) (Medium)
-- [ ] 963. [Minimum Area Rectangle II](https://leetcode.com/problems/minimum-area-rectangle-ii/) (Medium)
-- [ ] 969. [Pancake Sorting](https://leetcode.com/problems/pancake-sorting/) (Medium)
-- [ ] 975. [Odd Even Jump](https://leetcode.com/problems/odd-even-jump/) (Hard)
-- [ ] 978. [Longest Turbulent Subarray](https://leetcode.com/problems/longest-turbulent-subarray/) (Medium)
-- [ ] 980. [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) (Hard)
-- [ ] 982. [Triples with Bitwise AND Equal To Zero](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/) (Hard)
-- [ ] 985. [Sum of Even Numbers After Queries](https://leetcode.com/problems/sum-of-even-numbers-after-queries/) (Medium)
-- [ ] 989. [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) (Easy)
-- [ ] 992. [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) (Hard)
-- [ ] 995. [Minimum Number of K Consecutive Bit Flips](https://leetcode.com/problems/minimum-number-of-k-consecutive-bit-flips/) (Hard)
-- [ ] 996. [Number of Squareful Arrays](https://leetcode.com/problems/number-of-squareful-arrays/) (Hard)
-- [ ] 997. [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) (Easy)
-- [ ] 999. [Available Captures for Rook](https://leetcode.com/problems/available-captures-for-rook/) (Easy)
-- [ ] 1000. [Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) (Hard)
-- [ ] 1001. [Grid Illumination](https://leetcode.com/problems/grid-illumination/) (Hard)
-- [ ] 1005. [Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) (Easy)
-- [ ] 1007. [Minimum Domino Rotations For Equal Row](https://leetcode.com/problems/minimum-domino-rotations-for-equal-row/) (Medium)
 - [ ] 1008. [Construct Binary Search Tree from Preorder Traversal](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/) (Medium)
 - [ ] 1010. [Pairs of Songs With Total Durations Divisible by 60](https://leetcode.com/problems/pairs-of-songs-with-total-durations-divisible-by-60/) (Medium)
 - [ ] 1013. [Partition Array Into Three Parts With Equal Sum](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) (Easy)
