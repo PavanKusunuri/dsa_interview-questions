@@ -3,47 +3,19 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1948**
+- Solved under `arrays/`: **1976**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **85** (0 free, 85 Premium)
+- Not solved yet: **57** (0 free, 57 Premium)
 
 ## How far the solutions were checked
 
 - **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
-- **Premium problems (200 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
+- **Premium problems (228 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
 ## Not solved yet
 
-- [ ] 3073. [Maximum Increasing Triplet Value](https://leetcode.com/problems/maximum-increasing-triplet-value/) (Medium, Premium)
 - [ ] 3078. [Match Alphanumerical Pattern in Matrix I](https://leetcode.com/problems/match-alphanumerical-pattern-in-matrix-i/) (Medium, Premium)
-- [ ] 3109. [Find the Index of Permutation](https://leetcode.com/problems/find-the-index-of-permutation/) (Medium, Premium)
-- [ ] 3141. [Maximum Hamming Distances](https://leetcode.com/problems/maximum-hamming-distances/) (Hard, Premium)
-- [ ] 3155. [Maximum Number of Upgradable Servers](https://leetcode.com/problems/maximum-number-of-upgradable-servers/) (Medium, Premium)
-- [ ] 3173. [Bitwise OR of Adjacent Elements](https://leetcode.com/problems/bitwise-or-of-adjacent-elements/) (Easy, Premium)
-- [ ] 3183. [The Number of Ways to Make the Sum](https://leetcode.com/problems/the-number-of-ways-to-make-the-sum/) (Medium, Premium)
-- [ ] 3189. [Minimum Moves to Get a Peaceful Board](https://leetcode.com/problems/minimum-moves-to-get-a-peaceful-board/) (Medium, Premium)
-- [ ] 3199. [Count Triplets with Even XOR Set Bits I](https://leetcode.com/problems/count-triplets-with-even-xor-set-bits-i/) (Easy, Premium)
-- [ ] 3205. [Maximum Array Hopping Score I](https://leetcode.com/problems/maximum-array-hopping-score-i/) (Medium, Premium)
-- [ ] 3215. [Count Triplets with Even XOR Set Bits II](https://leetcode.com/problems/count-triplets-with-even-xor-set-bits-ii/) (Medium, Premium)
-- [ ] 3221. [Maximum Array Hopping Score II](https://leetcode.com/problems/maximum-array-hopping-score-ii/) (Medium, Premium)
-- [ ] 3231. [Minimum Number of Increasing Subsequence to Be Removed](https://leetcode.com/problems/minimum-number-of-increasing-subsequence-to-be-removed/) (Hard, Premium)
-- [ ] 3237. [Alt and Tab Simulation](https://leetcode.com/problems/alt-and-tab-simulation/) (Medium, Premium)
-- [ ] 3247. [Number of Subsequences with Odd Sum](https://leetcode.com/problems/number-of-subsequences-with-odd-sum/) (Medium, Premium)
-- [ ] 3263. [Convert Doubly Linked List to Array I](https://leetcode.com/problems/convert-doubly-linked-list-to-array-i/) (Easy, Premium)
-- [ ] 3269. [Constructing Two Increasing Arrays](https://leetcode.com/problems/constructing-two-increasing-arrays/) (Hard, Premium)
-- [ ] 3284. [Sum of Consecutive Subarrays](https://leetcode.com/problems/sum-of-consecutive-subarrays/) (Medium, Premium)
-- [ ] 3294. [Convert Doubly Linked List to Array II](https://leetcode.com/problems/convert-doubly-linked-list-to-array-ii/) (Medium, Premium)
-- [ ] 3299. [Sum of Consecutive Subsequences](https://leetcode.com/problems/sum-of-consecutive-subsequences/) (Hard, Premium)
-- [ ] 3323. [Minimize Connected Groups by Inserting Interval](https://leetcode.com/problems/minimize-connected-groups-by-inserting-interval/) (Medium, Premium)
-- [ ] 3353. [Minimum Total Operations](https://leetcode.com/problems/minimum-total-operations/) (Easy, Premium)
-- [ ] 3359. [Find Sorted Submatrices With Maximum Element at Most K](https://leetcode.com/problems/find-sorted-submatrices-with-maximum-element-at-most-k/) (Hard, Premium)
-- [ ] 3383. [Minimum Runes to Add to Cast Spell](https://leetcode.com/problems/minimum-runes-to-add-to-cast-spell/) (Hard, Premium)
-- [ ] 3385. [Minimum Time to Break Locks II](https://leetcode.com/problems/minimum-time-to-break-locks-ii/) (Hard, Premium)
-- [ ] 3391. [Design a 3D Binary Matrix with Efficient Layer Tracking](https://leetcode.com/problems/design-a-3d-binary-matrix-with-efficient-layer-tracking/) (Medium, Premium)
-- [ ] 3400. [Maximum Number of Matching Indices After Right Shifts](https://leetcode.com/problems/maximum-number-of-matching-indices-after-right-shifts/) (Medium, Premium)
-- [ ] 3416. [Subsequences with a Unique Middle Mode II](https://leetcode.com/problems/subsequences-with-a-unique-middle-mode-ii/) (Hard, Premium)
-- [ ] 3422. [Minimum Operations to Make Subarray Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-subarray-elements-equal/) (Medium, Premium)
 - [ ] 3431. [Minimum Unlocked Indices to Sort Nums](https://leetcode.com/problems/minimum-unlocked-indices-to-sort-nums/) (Medium, Premium)
 - [ ] 3437. [Permutations III](https://leetcode.com/problems/permutations-iii/) (Medium, Premium)
 - [ ] 3450. [Maximum Students on a Single Bench](https://leetcode.com/problems/maximum-students-on-a-single-bench/) (Easy, Premium)

@@ -1,0 +1,7 @@
+{
+  "design": true,
+  "cases": [
+    [[["Matrix3D", "set_cell", "largest_matrix", "set_cell", "largest_matrix", "set_cell", "largest_matrix"], [[3], [0, 0, 0], [], [1, 1, 2], [], [0, 0, 1], []]], [null, null, 0, null, 1, null, 0]],
+    [[["Matrix3D", "set_cell", "largest_matrix", "unset_cell", "largest_matrix"], [[4], [2, 1, 1], [], [2, 1, 1], []]], [null, null, 2, null, 3]]
+  ]
+}
