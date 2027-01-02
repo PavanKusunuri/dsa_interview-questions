@@ -1,0 +1,7 @@
+{
+  "fn": "last_non_empty_string",
+  "cases": [
+    [["aabcbbca"], "ba"],
+    [["abcd"], "abcd"]
+  ]
+}

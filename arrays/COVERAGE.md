@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1200**
+- Solved under `arrays/`: **1245**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **833** (548 free, 285 Premium)
+- Not solved yet: **788** (503 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1200 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1245 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -214,55 +214,10 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3009. [Maximum Number of Intersections on the Chart](https://leetcode.com/problems/maximum-number-of-intersections-on-the-chart/) (Hard, Premium)
 - [ ] 3018. [Maximum Number of Removal Queries That Can Be Processed I](https://leetcode.com/problems/maximum-number-of-removal-queries-that-can-be-processed-i/) (Hard, Premium)
 - [ ] 3023. [Find Pattern in Infinite Stream I](https://leetcode.com/problems/find-pattern-in-infinite-stream-i/) (Medium, Premium)
-- [ ] 3036. [Number of Subarrays That Match a Pattern II](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii/) (Hard)
 - [ ] 3037. [Find Pattern in Infinite Stream II](https://leetcode.com/problems/find-pattern-in-infinite-stream-ii/) (Hard, Premium)
-- [ ] 3038. [Maximum Number of Operations With the Same Score I](https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-i/) (Easy)
-- [ ] 3039. [Apply Operations to Make String Empty](https://leetcode.com/problems/apply-operations-to-make-string-empty/) (Medium)
-- [ ] 3040. [Maximum Number of Operations With the Same Score II](https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-ii/) (Medium)
-- [ ] 3041. [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) (Hard)
-- [ ] 3044. [Most Frequent Prime](https://leetcode.com/problems/most-frequent-prime/) (Medium)
-- [ ] 3046. [Split the Array](https://leetcode.com/problems/split-the-array/) (Easy)
-- [ ] 3047. [Find the Largest Area of Square Inside Two Rectangles](https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles/) (Medium)
-- [ ] 3048. [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) (Medium)
-- [ ] 3049. [Earliest Second to Mark Indices II](https://leetcode.com/problems/earliest-second-to-mark-indices-ii/) (Hard)
-- [ ] 3065. [Minimum Operations to Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/) (Easy)
-- [ ] 3066. [Minimum Operations to Exceed Threshold Value II](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-ii/) (Medium)
-- [ ] 3067. [Count Pairs of Connectable Servers in a Weighted Tree Network](https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network/) (Medium)
-- [ ] 3068. [Find the Maximum Sum of Node Values](https://leetcode.com/problems/find-the-maximum-sum-of-node-values/) (Hard)
-- [ ] 3069. [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) (Easy)
-- [ ] 3070. [Count Submatrices with Top-Left Element and Sum Less Than k](https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k/) (Medium)
-- [ ] 3071. [Minimum Operations to Write the Letter Y on a Grid](https://leetcode.com/problems/minimum-operations-to-write-the-letter-y-on-a-grid/) (Medium)
-- [ ] 3072. [Distribute Elements Into Two Arrays II](https://leetcode.com/problems/distribute-elements-into-two-arrays-ii/) (Hard)
 - [ ] 3073. [Maximum Increasing Triplet Value](https://leetcode.com/problems/maximum-increasing-triplet-value/) (Medium, Premium)
-- [ ] 3074. [Apple Redistribution into Boxes](https://leetcode.com/problems/apple-redistribution-into-boxes/) (Easy)
-- [ ] 3075. [Maximize Happiness of Selected Children](https://leetcode.com/problems/maximize-happiness-of-selected-children/) (Medium)
-- [ ] 3077. [Maximum Strength of K Disjoint Subarrays](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) (Hard)
 - [ ] 3078. [Match Alphanumerical Pattern in Matrix I](https://leetcode.com/problems/match-alphanumerical-pattern-in-matrix-i/) (Medium, Premium)
-- [ ] 3079. [Find the Sum of Encrypted Integers](https://leetcode.com/problems/find-the-sum-of-encrypted-integers/) (Easy)
-- [ ] 3080. [Mark Elements on Array by Performing Queries](https://leetcode.com/problems/mark-elements-on-array-by-performing-queries/) (Medium)
-- [ ] 3082. [Find the Sum of the Power of All Subsequences](https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences/) (Hard)
-- [ ] 3086. [Minimum Moves to Pick K Ones](https://leetcode.com/problems/minimum-moves-to-pick-k-ones/) (Hard)
-- [ ] 3092. [Most Frequent IDs](https://leetcode.com/problems/most-frequent-ids/) (Medium)
-- [ ] 3095. [Shortest Subarray With OR at Least K I](https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-i/) (Easy)
-- [ ] 3096. [Minimum Levels to Gain More Points](https://leetcode.com/problems/minimum-levels-to-gain-more-points/) (Medium)
-- [ ] 3097. [Shortest Subarray With OR at Least K II](https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-ii/) (Medium)
-- [ ] 3098. [Find the Sum of Subsequence Powers](https://leetcode.com/problems/find-the-sum-of-subsequence-powers/) (Hard)
-- [ ] 3101. [Count Alternating Subarrays](https://leetcode.com/problems/count-alternating-subarrays/) (Medium)
-- [ ] 3102. [Minimize Manhattan Distances](https://leetcode.com/problems/minimize-manhattan-distances/) (Hard)
-- [ ] 3105. [Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) (Easy)
-- [ ] 3107. [Minimum Operations to Make Median of Array Equal to K](https://leetcode.com/problems/minimum-operations-to-make-median-of-array-equal-to-k/) (Medium)
-- [ ] 3108. [Minimum Cost Walk in Weighted Graph](https://leetcode.com/problems/minimum-cost-walk-in-weighted-graph/) (Hard)
 - [ ] 3109. [Find the Index of Permutation](https://leetcode.com/problems/find-the-index-of-permutation/) (Medium, Premium)
-- [ ] 3111. [Minimum Rectangles to Cover Points](https://leetcode.com/problems/minimum-rectangles-to-cover-points/) (Medium)
-- [ ] 3112. [Minimum Time to Visit Disappearing Nodes](https://leetcode.com/problems/minimum-time-to-visit-disappearing-nodes/) (Medium)
-- [ ] 3113. [Find the Number of Subarrays Where Boundary Elements Are Maximum](https://leetcode.com/problems/find-the-number-of-subarrays-where-boundary-elements-are-maximum/) (Hard)
-- [ ] 3115. [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) (Medium)
-- [ ] 3116. [Kth Smallest Amount With Single Denomination Combination](https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/) (Hard)
-- [ ] 3117. [Minimum Sum of Values by Dividing Array](https://leetcode.com/problems/minimum-sum-of-values-by-dividing-array/) (Hard)
-- [ ] 3122. [Minimum Number of Operations to Satisfy Conditions](https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions/) (Medium)
-- [ ] 3127. [Make a Square with the Same Color](https://leetcode.com/problems/make-a-square-with-the-same-color/) (Easy)
-- [ ] 3128. [Right Triangles](https://leetcode.com/problems/right-triangles/) (Medium)
-- [ ] 3131. [Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) (Easy)
 - [ ] 3132. [Find the Integer Added to Array II](https://leetcode.com/problems/find-the-integer-added-to-array-ii/) (Medium)
 - [ ] 3134. [Find the Median of the Uniqueness Array](https://leetcode.com/problems/find-the-median-of-the-uniqueness-array/) (Hard)
 - [ ] 3139. [Minimum Cost to Equalize Array](https://leetcode.com/problems/minimum-cost-to-equalize-array/) (Hard)
