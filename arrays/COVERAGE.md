@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1380**
+- Solved under `arrays/`: **1425**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **653** (368 free, 285 Premium)
+- Not solved yet: **608** (323 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1380 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1425 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -242,58 +242,13 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3385. [Minimum Time to Break Locks II](https://leetcode.com/problems/minimum-time-to-break-locks-ii/) (Hard, Premium)
 - [ ] 3391. [Design a 3D Binary Matrix with Efficient Layer Tracking](https://leetcode.com/problems/design-a-3d-binary-matrix-with-efficient-layer-tracking/) (Medium, Premium)
 - [ ] 3400. [Maximum Number of Matching Indices After Right Shifts](https://leetcode.com/problems/maximum-number-of-matching-indices-after-right-shifts/) (Medium, Premium)
-- [ ] 3410. [Maximize Subarray Sum After Removing All Occurrences of One Element](https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element/) (Hard)
-- [ ] 3411. [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) (Easy)
-- [ ] 3413. [Maximum Coins From K Consecutive Bags](https://leetcode.com/problems/maximum-coins-from-k-consecutive-bags/) (Medium)
-- [ ] 3414. [Maximum Score of Non-overlapping Intervals](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) (Hard)
 - [ ] 3416. [Subsequences with a Unique Middle Mode II](https://leetcode.com/problems/subsequences-with-a-unique-middle-mode-ii/) (Hard, Premium)
-- [ ] 3417. [Zigzag Grid Traversal With Skip](https://leetcode.com/problems/zigzag-grid-traversal-with-skip/) (Easy)
-- [ ] 3418. [Maximum Amount of Money Robot Can Earn](https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn/) (Medium)
-- [ ] 3420. [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) (Hard)
 - [ ] 3422. [Minimum Operations to Make Subarray Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-subarray-elements-equal/) (Medium, Premium)
-- [ ] 3423. [Maximum Difference Between Adjacent Elements in a Circular Array](https://leetcode.com/problems/maximum-difference-between-adjacent-elements-in-a-circular-array/) (Easy)
-- [ ] 3424. [Minimum Cost to Make Arrays Identical](https://leetcode.com/problems/minimum-cost-to-make-arrays-identical/) (Medium)
-- [ ] 3425. [Longest Special Path](https://leetcode.com/problems/longest-special-path/) (Hard)
-- [ ] 3427. [Sum of Variable Length Subarrays](https://leetcode.com/problems/sum-of-variable-length-subarrays/) (Easy)
-- [ ] 3428. [Maximum and Minimum Sums of at Most Size K Subsequences](https://leetcode.com/problems/maximum-and-minimum-sums-of-at-most-size-k-subsequences/) (Medium)
-- [ ] 3429. [Paint House IV](https://leetcode.com/problems/paint-house-iv/) (Medium)
-- [ ] 3430. [Maximum and Minimum Sums of at Most Size K Subarrays](https://leetcode.com/problems/maximum-and-minimum-sums-of-at-most-size-k-subarrays/) (Hard)
 - [ ] 3431. [Minimum Unlocked Indices to Sort Nums](https://leetcode.com/problems/minimum-unlocked-indices-to-sort-nums/) (Medium, Premium)
-- [ ] 3432. [Count Partitions with Even Sum Difference](https://leetcode.com/problems/count-partitions-with-even-sum-difference/) (Easy)
-- [ ] 3433. [Count Mentions Per User](https://leetcode.com/problems/count-mentions-per-user/) (Medium)
-- [ ] 3434. [Maximum Frequency After Subarray Operation](https://leetcode.com/problems/maximum-frequency-after-subarray-operation/) (Medium)
 - [ ] 3437. [Permutations III](https://leetcode.com/problems/permutations-iii/) (Medium, Premium)
-- [ ] 3439. [Reschedule Meetings for Maximum Free Time I](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-i/) (Medium)
-- [ ] 3440. [Reschedule Meetings for Maximum Free Time II](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/) (Medium)
-- [ ] 3444. [Minimum Increments for Target Multiples in an Array](https://leetcode.com/problems/minimum-increments-for-target-multiples-in-an-array/) (Hard)
-- [ ] 3446. [Sort Matrix by Diagonals](https://leetcode.com/problems/sort-matrix-by-diagonals/) (Medium)
-- [ ] 3447. [Assign Elements to Groups with Constraints](https://leetcode.com/problems/assign-elements-to-groups-with-constraints/) (Medium)
-- [ ] 3449. [Maximize the Minimum Game Score](https://leetcode.com/problems/maximize-the-minimum-game-score/) (Hard)
 - [ ] 3450. [Maximum Students on a Single Bench](https://leetcode.com/problems/maximum-students-on-a-single-bench/) (Easy, Premium)
-- [ ] 3452. [Sum of Good Numbers](https://leetcode.com/problems/sum-of-good-numbers/) (Easy)
-- [ ] 3453. [Separate Squares I](https://leetcode.com/problems/separate-squares-i/) (Medium)
-- [ ] 3454. [Separate Squares II](https://leetcode.com/problems/separate-squares-ii/) (Hard)
-- [ ] 3457. [Eat Pizzas!](https://leetcode.com/problems/eat-pizzas/) (Medium)
-- [ ] 3459. [Length of Longest V-Shaped Diagonal Segment](https://leetcode.com/problems/length-of-longest-v-shaped-diagonal-segment/) (Hard)
-- [ ] 3462. [Maximum Sum With at Most K Elements](https://leetcode.com/problems/maximum-sum-with-at-most-k-elements/) (Medium)
-- [ ] 3464. [Maximize the Distance Between Points on a Square](https://leetcode.com/problems/maximize-the-distance-between-points-on-a-square/) (Hard)
 - [ ] 3466. [Maximum Coin Collection ](https://leetcode.com/problems/maximum-coin-collection/) (Medium, Premium)
-- [ ] 3467. [Transform Array by Parity](https://leetcode.com/problems/transform-array-by-parity/) (Easy)
-- [ ] 3468. [Find the Number of Copy Arrays](https://leetcode.com/problems/find-the-number-of-copy-arrays/) (Medium)
-- [ ] 3469. [Find Minimum Cost to Remove Array Elements](https://leetcode.com/problems/find-minimum-cost-to-remove-array-elements/) (Medium)
-- [ ] 3470. [Permutations IV](https://leetcode.com/problems/permutations-iv/) (Hard)
-- [ ] 3471. [Find the Largest Almost Missing Integer](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) (Easy)
-- [ ] 3473. [Sum of K Subarrays With Length at Least M](https://leetcode.com/problems/sum-of-k-subarrays-with-length-at-least-m/) (Medium)
 - [ ] 3476. [Maximize Profit from Task Assignment](https://leetcode.com/problems/maximize-profit-from-task-assignment/) (Medium, Premium)
-- [ ] 3477. [Fruits Into Baskets II](https://leetcode.com/problems/fruits-into-baskets-ii/) (Easy)
-- [ ] 3478. [Choose K Elements With Maximum Sum](https://leetcode.com/problems/choose-k-elements-with-maximum-sum/) (Medium)
-- [ ] 3479. [Fruits Into Baskets III](https://leetcode.com/problems/fruits-into-baskets-iii/) (Medium)
-- [ ] 3480. [Maximize Subarrays After Removing One Conflicting Pair](https://leetcode.com/problems/maximize-subarrays-after-removing-one-conflicting-pair/) (Hard)
-- [ ] 3483. [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) (Easy)
-- [ ] 3486. [Longest Special Path II](https://leetcode.com/problems/longest-special-path-ii/) (Hard)
-- [ ] 3487. [Maximum Unique Subarray Sum After Deletion](https://leetcode.com/problems/maximum-unique-subarray-sum-after-deletion/) (Easy)
-- [ ] 3488. [Closest Equal Element Queries](https://leetcode.com/problems/closest-equal-element-queries/) (Medium)
-- [ ] 3489. [Zero Array Transformation IV](https://leetcode.com/problems/zero-array-transformation-iv/) (Medium)
 - [ ] 3493. [Properties Graph](https://leetcode.com/problems/properties-graph/) (Medium)
 - [ ] 3494. [Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) (Medium)
 - [ ] 3495. [Minimum Operations to Make Array Elements Zero](https://leetcode.com/problems/minimum-operations-to-make-array-elements-zero/) (Hard)
