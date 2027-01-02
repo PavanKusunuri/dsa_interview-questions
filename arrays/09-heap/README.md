@@ -1,0 +1,21 @@
+# Heaps and priority queues
+
+Always take the smallest or largest item next.
+
+Sorted from easy to hard.
+
+| # | Problem | Difficulty | LeetCode | Code |
+|---|---------|------------|----------|------|
+| 1 | [Last Stone Weight](last-stone-weight/README.md) | Easy | [1046](https://leetcode.com/problems/last-stone-weight/) | [py](last-stone-weight/solution.py) · [js](last-stone-weight/solution.js) |
+| 2 | [Kth Largest Element in an Array](kth-largest-element-in-an-array/README.md) | Medium | [215](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [py](kth-largest-element-in-an-array/solution.py) · [js](kth-largest-element-in-an-array/solution.js) |
+| 3 | [Find K Pairs with Smallest Sums](find-k-pairs-with-smallest-sums/README.md) | Medium | [373](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | [py](find-k-pairs-with-smallest-sums/solution.py) · [js](find-k-pairs-with-smallest-sums/solution.js) |
+| 4 | [K Closest Points to Origin](k-closest-points-to-origin/README.md) | Medium | [973](https://leetcode.com/problems/k-closest-points-to-origin/) | [py](k-closest-points-to-origin/solution.py) · [js](k-closest-points-to-origin/solution.js) |
+| 5 | [Maximum Number of Events That Can Be Attended](maximum-number-of-events-that-can-be-attended/README.md) | Medium | [1353](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/) | [py](maximum-number-of-events-that-can-be-attended/solution.py) · [js](maximum-number-of-events-that-can-be-attended/solution.js) |
+| 6 | [Furthest Building You Can Reach](furthest-building-you-can-reach/README.md) | Medium | [1642](https://leetcode.com/problems/furthest-building-you-can-reach/) | [py](furthest-building-you-can-reach/solution.py) · [js](furthest-building-you-can-reach/solution.js) |
+| 7 | [Single-Threaded CPU](single-threaded-cpu/README.md) | Medium | [1834](https://leetcode.com/problems/single-threaded-cpu/) | [py](single-threaded-cpu/solution.py) · [js](single-threaded-cpu/solution.js) |
+| 8 | [The Skyline Problem](the-skyline-problem/README.md) | Hard | [218](https://leetcode.com/problems/the-skyline-problem/) | [py](the-skyline-problem/solution.py) · [js](the-skyline-problem/solution.js) |
+| 9 | [IPO](ipo/README.md) | Hard | [502](https://leetcode.com/problems/ipo/) | [py](ipo/solution.py) · [js](ipo/solution.js) |
+| 10 | [Smallest Range Covering Elements from K Lists](smallest-range-covering-elements-from-k-lists/README.md) | Hard | [632](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/) | [py](smallest-range-covering-elements-from-k-lists/solution.py) · [js](smallest-range-covering-elements-from-k-lists/solution.js) |
+| 11 | [Minimum Cost to Hire K Workers](minimum-cost-to-hire-k-workers/README.md) | Hard | [857](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [py](minimum-cost-to-hire-k-workers/solution.py) · [js](minimum-cost-to-hire-k-workers/solution.js) |
+| 12 | [Minimum Number of Refueling Stops](minimum-number-of-refueling-stops/README.md) | Hard | [871](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | [py](minimum-number-of-refueling-stops/solution.py) · [js](minimum-number-of-refueling-stops/solution.js) |
+| 13 | [Minimum Interval to Include Each Query](minimum-interval-to-include-each-query/README.md) | Hard | [1851](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | [py](minimum-interval-to-include-each-query/solution.py) · [js](minimum-interval-to-include-each-query/solution.js) |

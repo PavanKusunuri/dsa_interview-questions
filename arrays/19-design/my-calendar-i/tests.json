@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["MyCalendar", "book", "book", "book"], [[], [10, 20], [15, 25], [20, 30]]], [null, true, false, true]]
+  ]
+}

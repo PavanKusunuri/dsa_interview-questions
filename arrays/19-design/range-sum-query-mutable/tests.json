@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["NumArray", "sum_range", "update", "sum_range"], [[[1, 3, 5]], [0, 2], [1, 2], [0, 2]]], [null, 9, null, 8]]
+  ]
+}

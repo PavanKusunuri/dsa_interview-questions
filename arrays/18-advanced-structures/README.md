@@ -1,0 +1,11 @@
+# Segment trees, Fenwick trees and ordered sets
+
+Fast updates and range queries.
+
+Sorted from easy to hard.
+
+| # | Problem | Difficulty | LeetCode | Code |
+|---|---------|------------|----------|------|
+| 1 | [Count of Smaller Numbers After Self](count-of-smaller-numbers-after-self/README.md) | Hard | [315](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | [py](count-of-smaller-numbers-after-self/solution.py) · [js](count-of-smaller-numbers-after-self/solution.js) |
+| 2 | [Create Sorted Array through Instructions](create-sorted-array-through-instructions/README.md) | Hard | [1649](https://leetcode.com/problems/create-sorted-array-through-instructions/) | [py](create-sorted-array-through-instructions/solution.py) · [js](create-sorted-array-through-instructions/solution.js) |
+| 3 | [Longest Increasing Subsequence II](longest-increasing-subsequence-ii/README.md) | Hard | [2407](https://leetcode.com/problems/longest-increasing-subsequence-ii/) | [py](longest-increasing-subsequence-ii/solution.py) · [js](longest-increasing-subsequence-ii/solution.js) |
