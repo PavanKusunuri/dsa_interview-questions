@@ -1,0 +1,7 @@
+{
+  "fn": "number_of_good_subarray_splits",
+  "cases": [
+    [[[0, 1, 0, 0, 1]], 3],
+    [[[0, 1, 0]], 1]
+  ]
+}

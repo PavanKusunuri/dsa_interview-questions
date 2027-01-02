@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1065**
+- Solved under `arrays/`: **1110**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **968** (683 free, 285 Premium)
+- Not solved yet: **923** (638 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1065 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1110 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -193,55 +193,10 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2655. [Find Maximal Uncovered Ranges](https://leetcode.com/problems/find-maximal-uncovered-ranges/) (Medium, Premium)
 - [ ] 2664. [The Knight’s Tour](https://leetcode.com/problems/the-knights-tour/) (Medium, Premium)
 - [ ] 2702. [Minimum Operations to Make Numbers Non-positive](https://leetcode.com/problems/minimum-operations-to-make-numbers-non-positive/) (Hard, Premium)
-- [ ] 2713. [Maximum Strictly Increasing Cells in a Matrix](https://leetcode.com/problems/maximum-strictly-increasing-cells-in-a-matrix/) (Hard)
-- [ ] 2717. [Semi-Ordered Permutation](https://leetcode.com/problems/semi-ordered-permutation/) (Easy)
-- [ ] 2718. [Sum of Matrix After Queries](https://leetcode.com/problems/sum-of-matrix-after-queries/) (Medium)
 - [ ] 2728. [Count Houses in a Circular Street](https://leetcode.com/problems/count-houses-in-a-circular-street/) (Easy, Premium)
-- [ ] 2731. [Movement of Robots](https://leetcode.com/problems/movement-of-robots/) (Medium)
-- [ ] 2732. [Find a Good Subset of the Matrix](https://leetcode.com/problems/find-a-good-subset-of-the-matrix/) (Hard)
-- [ ] 2733. [Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) (Easy)
-- [ ] 2735. [Collecting Chocolates](https://leetcode.com/problems/collecting-chocolates/) (Medium)
-- [ ] 2736. [Maximum Sum Queries](https://leetcode.com/problems/maximum-sum-queries/) (Hard)
 - [ ] 2737. [Find the Closest Marked Node](https://leetcode.com/problems/find-the-closest-marked-node/) (Medium, Premium)
-- [ ] 2740. [Find the Value of the Partition](https://leetcode.com/problems/find-the-value-of-the-partition/) (Medium)
-- [ ] 2741. [Special Permutations](https://leetcode.com/problems/special-permutations/) (Medium)
-- [ ] 2742. [Painting the Walls](https://leetcode.com/problems/painting-the-walls/) (Hard)
-- [ ] 2747. [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) (Medium)
-- [ ] 2748. [Number of Beautiful Pairs](https://leetcode.com/problems/number-of-beautiful-pairs/) (Easy)
-- [ ] 2750. [Ways to Split Array Into Good Subarrays](https://leetcode.com/problems/ways-to-split-array-into-good-subarrays/) (Medium)
-- [ ] 2751. [Robot Collisions](https://leetcode.com/problems/robot-collisions/) (Hard)
-- [ ] 2760. [Longest Even Odd Subarray With Threshold](https://leetcode.com/problems/longest-even-odd-subarray-with-threshold/) (Easy)
-- [ ] 2761. [Prime Pairs With Target Sum](https://leetcode.com/problems/prime-pairs-with-target-sum/) (Medium)
-- [ ] 2762. [Continuous Subarrays](https://leetcode.com/problems/continuous-subarrays/) (Medium)
-- [ ] 2763. [Sum of Imbalance Numbers of All Subarrays](https://leetcode.com/problems/sum-of-imbalance-numbers-of-all-subarrays/) (Hard)
-- [ ] 2765. [Longest Alternating Subarray](https://leetcode.com/problems/longest-alternating-subarray/) (Easy)
-- [ ] 2766. [Relocate Marbles](https://leetcode.com/problems/relocate-marbles/) (Medium)
-- [ ] 2768. [Number of Black Blocks](https://leetcode.com/problems/number-of-black-blocks/) (Medium)
-- [ ] 2770. [Maximum Number of Jumps to Reach the Last Index](https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/) (Medium)
-- [ ] 2771. [Longest Non-decreasing Subarray From Two Arrays](https://leetcode.com/problems/longest-non-decreasing-subarray-from-two-arrays/) (Medium)
-- [ ] 2772. [Apply Operations to Make All Array Elements Equal to Zero](https://leetcode.com/problems/apply-operations-to-make-all-array-elements-equal-to-zero/) (Medium)
-- [ ] 2778. [Sum of Squares of Special Elements ](https://leetcode.com/problems/sum-of-squares-of-special-elements/) (Easy)
-- [ ] 2779. [Maximum Beauty of an Array After Applying Operation](https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/) (Medium)
-- [ ] 2780. [Minimum Index of a Valid Split](https://leetcode.com/problems/minimum-index-of-a-valid-split/) (Medium)
-- [ ] 2784. [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) (Easy)
-- [ ] 2786. [Visit Array Positions to Maximize Score](https://leetcode.com/problems/visit-array-positions-to-maximize-score/) (Medium)
-- [ ] 2789. [Largest Element in an Array after Merge Operations](https://leetcode.com/problems/largest-element-in-an-array-after-merge-operations/) (Medium)
-- [ ] 2790. [Maximum Number of Groups With Increasing Length](https://leetcode.com/problems/maximum-number-of-groups-with-increasing-length/) (Hard)
-- [ ] 2798. [Number of Employees Who Met the Target](https://leetcode.com/problems/number-of-employees-who-met-the-target/) (Easy)
-- [ ] 2799. [Count Complete Subarrays in an Array](https://leetcode.com/problems/count-complete-subarrays-in-an-array/) (Medium)
-- [ ] 2808. [Minimum Seconds to Equalize a Circular Array](https://leetcode.com/problems/minimum-seconds-to-equalize-a-circular-array/) (Medium)
-- [ ] 2809. [Minimum Time to Make Array Sum At Most x](https://leetcode.com/problems/minimum-time-to-make-array-sum-at-most-x/) (Hard)
-- [ ] 2811. [Check if it is Possible to Split Array](https://leetcode.com/problems/check-if-it-is-possible-to-split-array/) (Medium)
-- [ ] 2812. [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) (Medium)
-- [ ] 2813. [Maximum Elegance of a K-Length Subsequence](https://leetcode.com/problems/maximum-elegance-of-a-k-length-subsequence/) (Hard)
 - [ ] 2814. [Minimum Time Takes to Reach Destination Without Drowning](https://leetcode.com/problems/minimum-time-takes-to-reach-destination-without-drowning/) (Hard, Premium)
-- [ ] 2815. [Max Pair Sum in an Array](https://leetcode.com/problems/max-pair-sum-in-an-array/) (Easy)
-- [ ] 2817. [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) (Medium)
-- [ ] 2818. [Apply Operations to Maximize Score](https://leetcode.com/problems/apply-operations-to-maximize-score/) (Hard)
 - [ ] 2819. [Minimum Relative Loss After Buying Chocolates](https://leetcode.com/problems/minimum-relative-loss-after-buying-chocolates/) (Hard, Premium)
-- [ ] 2824. [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) (Easy)
-- [ ] 2826. [Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups/) (Medium)
-- [ ] 2830. [Maximize the Profit as the Salesman](https://leetcode.com/problems/maximize-the-profit-as-the-salesman/) (Medium)
 - [ ] 2831. [Find the Longest Equal Subarray](https://leetcode.com/problems/find-the-longest-equal-subarray/) (Medium)
 - [ ] 2832. [Maximal Range That Each Element Is Maximum in It](https://leetcode.com/problems/maximal-range-that-each-element-is-maximum-in-it/) (Medium, Premium)
 - [ ] 2835. [Minimum Operations to Form Subsequence With Target Sum](https://leetcode.com/problems/minimum-operations-to-form-subsequence-with-target-sum/) (Hard)
