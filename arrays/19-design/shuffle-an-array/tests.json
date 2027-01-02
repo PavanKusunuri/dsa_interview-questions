@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["Solution", "reset", "shuffle", "reset"], [[[7]], [], [], []]], [null, [7], [7], [7]]]
+  ]
+}

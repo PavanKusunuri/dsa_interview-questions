@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["Solution", "pick_index", "pick_index"], [[[5]], [], []]], [null, 0, 0]]
+  ]
+}

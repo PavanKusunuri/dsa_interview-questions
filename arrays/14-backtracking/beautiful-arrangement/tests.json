@@ -1,0 +1,7 @@
+{
+  "fn": "count_arrangement",
+  "cases": [
+    [[2], 2],
+    [[1], 1]
+  ]
+}

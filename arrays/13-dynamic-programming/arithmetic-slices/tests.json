@@ -1,0 +1,7 @@
+{
+  "fn": "number_of_arithmetic_slices",
+  "cases": [
+    [[[1, 2, 3, 4]], 3],
+    [[[1]], 0]
+  ]
+}

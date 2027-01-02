@@ -1,0 +1,7 @@
+{
+  "fn": "predict_the_winner",
+  "cases": [
+    [[[1, 5, 2]], false],
+    [[[1, 5, 233, 7]], true]
+  ]
+}
