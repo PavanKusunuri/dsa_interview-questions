@@ -1,0 +1,7 @@
+{
+  "fn": "check_possibility",
+  "cases": [
+    [[[4, 2, 3]], true],
+    [[[4, 2, 1]], false]
+  ]
+}

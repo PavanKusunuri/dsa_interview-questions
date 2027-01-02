@@ -1,0 +1,7 @@
+{
+  "fn": "is_one_bit_character",
+  "cases": [
+    [[[1, 0, 0]], true],
+    [[[1, 1, 1, 0]], false]
+  ]
+}

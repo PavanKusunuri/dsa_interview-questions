@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["MyCircularQueue", "en_queue", "en_queue", "en_queue", "en_queue", "rear", "is_full", "de_queue", "en_queue", "rear"], [[3], [1], [2], [3], [4], [], [], [], [4], []]], [null, true, true, true, false, 3, true, true, true, 4]]
+  ]
+}

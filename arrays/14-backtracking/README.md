@@ -19,6 +19,8 @@ Sorted from easy to hard.
 | 11 | [Matchsticks to Square](matchsticks-to-square/README.md) | Medium | [473](https://leetcode.com/problems/matchsticks-to-square/) | [py](matchsticks-to-square/solution.py) · [js](matchsticks-to-square/solution.js) |
 | 12 | [Non-decreasing Subsequences](non-decreasing-subsequences/README.md) | Medium | [491](https://leetcode.com/problems/non-decreasing-subsequences/) | [py](non-decreasing-subsequences/solution.py) · [js](non-decreasing-subsequences/solution.js) |
 | 13 | [Beautiful Arrangement](beautiful-arrangement/README.md) | Medium | [526](https://leetcode.com/problems/beautiful-arrangement/) | [py](beautiful-arrangement/solution.py) · [js](beautiful-arrangement/solution.js) |
-| 14 | [Partition to K Equal Sum Subsets](partition-to-k-equal-sum-subsets/README.md) | Medium | [698](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | [py](partition-to-k-equal-sum-subsets/solution.py) · [js](partition-to-k-equal-sum-subsets/solution.js) |
-| 15 | [Sudoku Solver](sudoku-solver/README.md) | Hard | [37](https://leetcode.com/problems/sudoku-solver/) | [py](sudoku-solver/solution.py) · [js](sudoku-solver/solution.js) |
-| 16 | [N-Queens](n-queens/README.md) | Hard | [51](https://leetcode.com/problems/n-queens/) | [py](n-queens/solution.py) · [js](n-queens/solution.js) |
+| 14 | [Shopping Offers](shopping-offers/README.md) | Medium | [638](https://leetcode.com/problems/shopping-offers/) | [py](shopping-offers/solution.py) · [js](shopping-offers/solution.js) |
+| 15 | [Partition to K Equal Sum Subsets](partition-to-k-equal-sum-subsets/README.md) | Medium | [698](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | [py](partition-to-k-equal-sum-subsets/solution.py) · [js](partition-to-k-equal-sum-subsets/solution.js) |
+| 16 | [Sudoku Solver](sudoku-solver/README.md) | Hard | [37](https://leetcode.com/problems/sudoku-solver/) | [py](sudoku-solver/solution.py) · [js](sudoku-solver/solution.js) |
+| 17 | [N-Queens](n-queens/README.md) | Hard | [51](https://leetcode.com/problems/n-queens/) | [py](n-queens/solution.py) · [js](n-queens/solution.js) |
+| 18 | [24 Game](24-game/README.md) | Hard | [679](https://leetcode.com/problems/24-game/) | [py](24-game/solution.py) · [js](24-game/solution.js) |
