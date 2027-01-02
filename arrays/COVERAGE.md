@@ -3,58 +3,18 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1828**
+- Solved under `arrays/`: **1868**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **205** (0 free, 205 Premium)
+- Not solved yet: **165** (0 free, 165 Premium)
 
 ## How far the solutions were checked
 
 - **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
-- **Premium problems (80 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
+- **Premium problems (120 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
 ## Not solved yet
 
-- [ ] 1243. [Array Transformation](https://leetcode.com/problems/array-transformation/) (Easy, Premium)
-- [ ] 1246. [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) (Hard, Premium)
-- [ ] 1272. [Remove Interval](https://leetcode.com/problems/remove-interval/) (Medium, Premium)
-- [ ] 1273. [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) (Medium, Premium)
-- [ ] 1274. [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) (Hard, Premium)
-- [ ] 1426. [Counting Elements](https://leetcode.com/problems/counting-elements/) (Easy, Premium)
-- [ ] 1428. [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) (Medium, Premium)
-- [ ] 1429. [First Unique Number](https://leetcode.com/problems/first-unique-number/) (Medium, Premium)
-- [ ] 1533. [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) (Medium, Premium)
-- [ ] 1538. [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) (Medium, Premium)
-- [ ] 1564. [Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/) (Medium, Premium)
-- [ ] 1570. [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) (Medium, Premium)
-- [ ] 1580. [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) (Medium, Premium)
-- [ ] 1628. [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) (Medium, Premium)
-- [ ] 1708. [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) (Easy, Premium)
-- [ ] 1714. [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) (Hard, Premium)
-- [ ] 1730. [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) (Medium, Premium)
-- [ ] 1746. [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) (Medium, Premium)
-- [ ] 1756. [Design Most Recently Used Queue](https://leetcode.com/problems/design-most-recently-used-queue/) (Medium, Premium)
-- [ ] 1762. [Buildings With an Ocean View](https://leetcode.com/problems/buildings-with-an-ocean-view/) (Medium, Premium)
-- [ ] 1778. [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) (Medium, Premium)
-- [ ] 1788. [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) (Hard, Premium)
-- [ ] 1810. [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) (Medium, Premium)
-- [ ] 1820. [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) (Medium, Premium)
-- [ ] 1826. [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) (Easy, Premium)
-- [ ] 1852. [Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/) (Medium, Premium)
-- [ ] 1868. [Product of Two Run-Length Encoded Arrays](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) (Medium, Premium)
-- [ ] 1874. [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) (Medium, Premium)
-- [ ] 1885. [Count Pairs in Two Arrays](https://leetcode.com/problems/count-pairs-in-two-arrays/) (Medium, Premium)
-- [ ] 1891. [Cutting Ribbons](https://leetcode.com/problems/cutting-ribbons/) (Medium, Premium)
-- [ ] 1902. [Depth of BST Given Insertion Order](https://leetcode.com/problems/depth-of-bst-given-insertion-order/) (Medium, Premium)
-- [ ] 1908. [Game of Nim](https://leetcode.com/problems/game-of-nim/) (Medium, Premium)
-- [ ] 1918. [Kth Smallest Subarray Sum](https://leetcode.com/problems/kth-smallest-subarray-sum/) (Medium, Premium)
-- [ ] 1924. [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) (Hard, Premium)
-- [ ] 1940. [Longest Common Subsequence Between Sorted Arrays](https://leetcode.com/problems/longest-common-subsequence-between-sorted-arrays/) (Medium, Premium)
-- [ ] 1950. [Maximum of Minimum Values in All Subarrays](https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/) (Medium, Premium)
-- [ ] 1956. [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) (Hard, Premium)
-- [ ] 1966. [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) (Medium, Premium)
-- [ ] 1983. [Widest Pair of Indices With Equal Range Sum](https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/) (Medium, Premium)
-- [ ] 1989. [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) (Medium, Premium)
 - [ ] 2015. [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) (Medium, Premium)
 - [ ] 2021. [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) (Medium, Premium)
 - [ ] 2031. [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) (Medium, Premium)

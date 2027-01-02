@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["MRUQueue", "fetch", "fetch", "fetch", "fetch"], [[8], [3], [5], [2], [8]]], [null, 3, 6, 2, 2]]
+  ]
+}
