@@ -1,6 +1,6 @@
 from math import inf
 
-def minimum_x_o_r_sum(nums1: list[int], nums2: list[int]) -> int:
+def minimum_xor_sum(nums1: list[int], nums2: list[int]) -> int:
     n = len(nums1)
     best = [0] + [inf] * ((1 << n) - 1)
     for mask in range(1 << n):

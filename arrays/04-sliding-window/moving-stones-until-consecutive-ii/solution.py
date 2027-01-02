@@ -1,4 +1,4 @@
-def num_moves_stones_i_i(stones: list[int]) -> list[int]:
+def num_moves_stones_ii(stones: list[int]) -> list[int]:
     s = sorted(stones)
     n = len(s)
     most = max(s[-1] - s[1], s[-2] - s[0]) - n + 2

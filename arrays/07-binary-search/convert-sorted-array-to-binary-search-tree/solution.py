@@ -9,5 +9,5 @@ def construct(nums, low, high):
     return TreeNode(nums[mid], construct(nums, low, mid - 1), construct(nums, mid + 1, high))
 
 
-def sorted_array_to_b_s_t(nums: list[int]):
+def sorted_array_to_bst(nums: list[int]):
     return construct(nums, 0, len(nums) - 1)

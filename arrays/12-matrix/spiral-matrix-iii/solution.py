@@ -1,4 +1,4 @@
-def spiral_matrix_i_i_i(rows: int, cols: int, r_start: int, c_start: int) -> list[list[int]]:
+def spiral_matrix_iii(rows: int, cols: int, r_start: int, c_start: int) -> list[list[int]]:
     result = [[r_start, c_start]]
     r, c, dr, dc, side = r_start, c_start, 0, 1, 0
     while len(result) < rows * cols:

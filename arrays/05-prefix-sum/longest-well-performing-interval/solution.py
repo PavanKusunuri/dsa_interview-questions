@@ -1,4 +1,4 @@
-def longest_w_p_i(hours: list[int]) -> int:
+def longest_wpi(hours: list[int]) -> int:
     first = {}
     score = best = 0
     for i, h in enumerate(hours):

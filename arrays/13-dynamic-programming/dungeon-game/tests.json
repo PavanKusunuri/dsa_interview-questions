@@ -1,5 +1,6 @@
 {
-  "fn": "calculate_minimum_h_p",
+  "fn": "calculate_minimum_hp",
+  "js": "calculateMinimumHP",
   "cases": [
     [[[[-2, -3, 3], [-5, -10, 1], [10, 30, -5]]], 7],
     [[[[0]]], 1]

@@ -1,4 +1,4 @@
-def unique_paths_i_i_i(grid: list[list[int]]) -> int:
+def unique_paths_iii(grid: list[list[int]]) -> int:
     rows, cols = len(grid), len(grid[0])
     cells = [(r, c) for r in range(rows) for c in range(cols)]
     start = next((r, c) for r, c in cells if grid[r][c] == 1)

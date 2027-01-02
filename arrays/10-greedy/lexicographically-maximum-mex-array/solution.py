@@ -1,4 +1,4 @@
-def maximum_m_e_x(nums: list[int]) -> list[int]:
+def maximum_mex(nums: list[int]) -> list[int]:
     n = len(nums)
     rest = [0] * n
     present = [False] * (n + 2)

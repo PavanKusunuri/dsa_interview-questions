@@ -1,5 +1,6 @@
 {
-  "fn": "subarray_g_c_d",
+  "fn": "subarray_gcd",
+  "js": "subarrayGCD",
   "cases": [
     [[[9, 3, 1, 2, 6, 3], 3], 4],
     [[[4], 7], 0]

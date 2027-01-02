@@ -13,4 +13,4 @@ function GetImportance(employees, id) {
   return total;
 }
 
-module.exports = { getImportance:GetImportance };
+module.exports = { GetImportance };

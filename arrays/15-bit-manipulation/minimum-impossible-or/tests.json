@@ -1,5 +1,6 @@
 {
-  "fn": "min_impossible_o_r",
+  "fn": "min_impossible_or",
+  "js": "minImpossibleOR",
   "cases": [
     [[[2, 1]], 4],
     [[[5, 3, 2]], 1]

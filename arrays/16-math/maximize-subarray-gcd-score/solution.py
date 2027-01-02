@@ -1,6 +1,6 @@
 from math import gcd, inf
 
-def max_g_c_d_score(nums: list[int], k: int) -> int:
+def max_gcd_score(nums: list[int], k: int) -> int:
     twos = [(x & -x).bit_length() for x in nums]
     best = 0
     for i in range(len(nums)):

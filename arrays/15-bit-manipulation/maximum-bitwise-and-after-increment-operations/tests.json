@@ -1,5 +1,6 @@
 {
-  "fn": "maximum_a_n_d",
+  "fn": "maximum_and",
+  "js": "maximumAND",
   "cases": [
     [[[3, 1, 2], 8, 2], 6],
     [[[1, 2, 8, 4], 7, 3], 4],

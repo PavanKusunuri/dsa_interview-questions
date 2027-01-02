@@ -1,7 +1,7 @@
 from functools import lru_cache
 from itertools import accumulate
 
-def stone_game_i_i(piles: list[int]) -> int:
+def stone_game_ii(piles: list[int]) -> int:
     suffix = [0, *accumulate(reversed(piles))][::-1]
 
     @lru_cache(None)

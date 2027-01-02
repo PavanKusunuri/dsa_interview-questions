@@ -1,5 +1,6 @@
 {
-  "fn": "num_moves_stones_i_i",
+  "fn": "num_moves_stones_ii",
+  "js": "numMovesStonesII",
   "cases": [
     [[[7, 4, 9]], [1, 2]],
     [[[6, 5, 4, 3, 10]], [2, 3]]

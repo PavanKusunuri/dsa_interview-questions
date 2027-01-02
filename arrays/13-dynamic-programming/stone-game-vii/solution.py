@@ -1,6 +1,6 @@
 from itertools import accumulate
 
-def stone_game_v_i_i(stones: list[int]) -> int:
+def stone_game_vii(stones: list[int]) -> int:
     n = len(stones)
     prefix = [0, *accumulate(stones)]
     best = [0] * n

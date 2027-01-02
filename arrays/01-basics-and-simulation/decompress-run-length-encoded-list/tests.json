@@ -1,5 +1,6 @@
 {
-  "fn": "decompress_r_l_elist",
+  "fn": "decompress_rle_list",
+  "js": "decompressRLElist",
   "cases": [
     [[[1, 2, 3, 4]], [2, 4, 4, 4]],
     [[[1, 1, 2, 3]], [1, 3, 3]]

@@ -1,6 +1,6 @@
 from math import inf
 
-def calculate_minimum_h_p(dungeon: list[list[int]]) -> int:
+def calculate_minimum_hp(dungeon: list[list[int]]) -> int:
     n = len(dungeon[0])
     need = [inf] * (n + 1)
     need[n - 1] = 1

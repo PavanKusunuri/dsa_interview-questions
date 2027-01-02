@@ -1,4 +1,4 @@
-def find_number_of_l_i_s(nums: list[int]) -> int:
+def find_number_of_lis(nums: list[int]) -> int:
     n = len(nums)
     length, ways = [1] * n, [1] * n
     for i in range(n):

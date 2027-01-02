@@ -1,5 +1,6 @@
 {
-  "fn": "longest_w_p_i",
+  "fn": "longest_wpi",
+  "js": "longestWPI",
   "cases": [
     [[[9, 9, 6, 0, 6, 6, 9]], 3],
     [[[6, 6, 6]], 0]

@@ -6,7 +6,7 @@
 
 ## Problem
 
-Implement reading `n` characters from a file using only `read4`, which copies up to 4 characters per call. Return the characters read. (LeetCode's version writes them into a buffer and returns how many.)
+Implement reading `n` characters from a file using only `read4`, which copies up to 4 characters per call. As on LeetCode, write them into `buf` and return how many were read.
 
 ## Example
 

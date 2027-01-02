@@ -13,7 +13,7 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - **Premium problems (260 here):** written from knowledge of each problem, because the statements are visible to subscribers only, and marked in each README. Each was compared with a brute-force solution on random inputs. The brute force follows the same understanding of the problem, so it catches coding mistakes but **not a misremembered rule or signature**.
 - Where a problem accepts several answers, the tests accept the listed alternatives or any order.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
-- Python solutions use `snake_case` names; rename to LeetCode's `camelCase` before submitting there.
+- Python solutions are plain functions with `snake_case` names. To submit one to LeetCode, put it in `class Solution`, add `self`, and use LeetCode's `camelCase` name. JavaScript names are LeetCode's own.
 
 ## Not solved yet
 

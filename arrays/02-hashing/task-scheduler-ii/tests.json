@@ -1,5 +1,6 @@
 {
-  "fn": "task_scheduler_i_i",
+  "fn": "task_scheduler_ii",
+  "js": "taskSchedulerII",
   "cases": [
     [[[1, 2, 1, 2, 3, 1], 3], 9],
     [[[5, 8, 8, 5], 2], 6]

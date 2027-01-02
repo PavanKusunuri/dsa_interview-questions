@@ -1,6 +1,6 @@
 from math import gcd
 
-def count_different_subsequence_g_c_ds(nums: list[int]) -> int:
+def count_different_subsequence_gcds(nums: list[int]) -> int:
     present = set(nums)
     top = max(nums)
     count = 0

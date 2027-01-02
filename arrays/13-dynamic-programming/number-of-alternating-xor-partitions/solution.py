@@ -1,6 +1,6 @@
 from collections import Counter
 
-def alternating_x_o_r(nums: list[int], target1: int, target2: int) -> int:
+def alternating_xor(nums: list[int], target1: int, target2: int) -> int:
     MOD = 10**9 + 7
     odd, even = Counter(), Counter({0: 1})
     x = 0

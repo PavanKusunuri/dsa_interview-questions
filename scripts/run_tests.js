@@ -75,7 +75,8 @@ function runCase(solution, spec, rawArgs) {
     const obj = new solution[ops[0]](...opArgs[0]);
     return [null, ...ops.slice(1).map((op, i) => obj[toCamel(op)](...opArgs[i + 1]))];
   }
-  const result = solution[toCamel(spec.fn)](...args);
+  // `js` is given when LeetCode's name is not the camelCase form of the Python one
+  const result = solution[spec.js || toCamel(spec.fn)](...args);
   if ('mutates' in spec) return args[spec.mutates]; // edits an argument in place
   if ('prefix' in spec) return [result, args[spec.prefix].slice(0, result)]; // returns k
   if ('returns' in spec) return RETURNS[spec.returns](result);

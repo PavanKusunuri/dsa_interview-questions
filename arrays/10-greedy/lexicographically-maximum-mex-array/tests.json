@@ -1,5 +1,6 @@
 {
-  "fn": "maximum_m_e_x",
+  "fn": "maximum_mex",
+  "js": "maximumMEX",
   "cases": [
     [[[0, 1, 0]], [2, 1]],
     [[[1, 0, 2]], [3]],

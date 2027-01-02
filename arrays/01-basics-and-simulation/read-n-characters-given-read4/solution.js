@@ -1,23 +1,30 @@
-function readNCharacters(file, n) {
-  // LeetCode supplies read4(buf4); the tests pass the file contents, so build read4 from them
-  let position = 0;
-  const read4 =
-    typeof file === 'function'
-      ? file
-      : (buf4) => {
-          const chunk = file.slice(position, position + 4);
-          [...chunk].forEach((ch, i) => (buf4[i] = ch));
-          position += chunk.length;
-          return chunk.length;
-        };
-  const result = [];
-  const buf4 = new Array(4);
-  while (result.length < n) {
-    const got = read4(buf4);
-    result.push(...buf4.slice(0, got));
-    if (got < 4) break;
-  }
-  return result.slice(0, n).join('');
+// LeetCode's shape: it passes read4 and expects read(buf, n) back
+function solution(read4) {
+  return (buf, n) => {
+    const buf4 = new Array(4);
+    let total = 0;
+    while (total < n) {
+      const got = read4(buf4);
+      const take = Math.min(got, n - total);
+      for (let i = 0; i < take; i++) buf[total++] = buf4[i];
+      if (got < 4) break;
+    }
+    return total;
+  };
 }
 
-module.exports = { readNCharacters };
+// Used by the tests: build read4 over the file contents and return the text read
+function readNCharacters(content, n) {
+  let position = 0;
+  const read4 = (buf4) => {
+    const chunk = content.slice(position, position + 4);
+    for (let i = 0; i < chunk.length; i++) buf4[i] = chunk[i];
+    position += chunk.length;
+    return chunk.length;
+  };
+  const buf = [];
+  const total = solution(read4)(buf, n);
+  return buf.slice(0, total).join('');
+}
+
+module.exports = { readNCharacters, solution };

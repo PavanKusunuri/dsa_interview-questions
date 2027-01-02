@@ -1,6 +1,6 @@
 from math import lcm
 
-def subarray_l_c_m(nums: list[int], k: int) -> int:
+def subarray_lcm(nums: list[int], k: int) -> int:
     total = 0
     for i in range(len(nums)):
         multiple = 1

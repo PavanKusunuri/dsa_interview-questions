@@ -1,5 +1,6 @@
 {
-  "fn": "stone_game_i_i",
+  "fn": "stone_game_ii",
+  "js": "stoneGameII",
   "cases": [
     [[[2, 7, 9, 4, 4]], 10],
     [[[1, 2, 3, 4, 5, 100]], 104]

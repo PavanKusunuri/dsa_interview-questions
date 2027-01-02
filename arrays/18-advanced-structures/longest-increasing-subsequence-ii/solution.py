@@ -1,4 +1,4 @@
-def length_of_l_i_s(nums: list[int], k: int) -> int:
+def length_of_lis(nums: list[int], k: int) -> int:
     size = 1 << max(nums).bit_length()
     tree = [0] * (2 * size)
     best = 0

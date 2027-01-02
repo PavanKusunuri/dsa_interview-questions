@@ -1,4 +1,4 @@
-def maximum_a_n_d(nums: list[int], k: int, m: int) -> int:
+def maximum_and(nums: list[int], k: int, m: int) -> int:
     best = 0
     for bit in range(30, -1, -1):
         want = best | 1 << bit

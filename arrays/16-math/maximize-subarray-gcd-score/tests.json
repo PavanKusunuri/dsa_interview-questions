@@ -1,5 +1,6 @@
 {
-  "fn": "max_g_c_d_score",
+  "fn": "max_gcd_score",
+  "js": "maxGCDScore",
   "cases": [
     [[[2, 4], 1], 8],
     [[[3, 5, 7], 2], 14],

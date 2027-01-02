@@ -1,5 +1,6 @@
 {
-  "fn": "subset_x_o_r_sum",
+  "fn": "subset_xor_sum",
+  "js": "subsetXORSum",
   "cases": [
     [[[1, 3]], 6],
     [[[5, 1, 6]], 28],

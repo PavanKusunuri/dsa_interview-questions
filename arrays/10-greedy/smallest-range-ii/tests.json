@@ -1,5 +1,6 @@
 {
-  "fn": "smallest_range_i_i",
+  "fn": "smallest_range_ii",
+  "js": "smallestRangeII",
   "cases": [
     [[[1], 0], 0],
     [[[0, 10], 2], 6],

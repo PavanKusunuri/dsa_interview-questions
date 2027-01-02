@@ -1,5 +1,6 @@
 {
-  "fn": "get_x_o_r_sum",
+  "fn": "get_xor_sum",
+  "js": "getXORSum",
   "cases": [
     [[[1, 2, 3], [6, 5]], 0],
     [[[12], [4]], 4]

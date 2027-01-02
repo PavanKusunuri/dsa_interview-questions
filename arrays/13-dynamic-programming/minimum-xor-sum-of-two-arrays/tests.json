@@ -1,5 +1,6 @@
 {
-  "fn": "minimum_x_o_r_sum",
+  "fn": "minimum_xor_sum",
+  "js": "minimumXORSum",
   "cases": [
     [[[1, 2], [2, 3]], 2],
     [[[1, 0, 3], [5, 3, 4]], 8]

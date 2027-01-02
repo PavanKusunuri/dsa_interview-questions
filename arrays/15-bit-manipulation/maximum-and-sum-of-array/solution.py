@@ -1,6 +1,6 @@
 from functools import lru_cache
 
-def maximum_a_n_d_sum(nums: list[int], num_slots: int) -> int:
+def maximum_and_sum(nums: list[int], num_slots: int) -> int:
     @lru_cache(None)
     def best(i, state):
         if i == len(nums):

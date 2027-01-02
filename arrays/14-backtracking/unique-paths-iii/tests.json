@@ -1,5 +1,6 @@
 {
-  "fn": "unique_paths_i_i_i",
+  "fn": "unique_paths_iii",
+  "js": "uniquePathsIII",
   "cases": [
     [[[[1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 2, -1]]], 2],
     [[[[1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]]], 4],
