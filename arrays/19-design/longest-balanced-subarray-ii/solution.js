@@ -20,6 +20,7 @@ function longestBalanced(nums) {
     high[node] = Math.max(high[2 * node], high[2 * node + 1]) + added[node];
   };
   const firstZero = () => {
+    if (!(low[1] <= 0 && 0 <= high[1])) return size;
     let node = 1;
     let pending = 0;
     while (node < size) {

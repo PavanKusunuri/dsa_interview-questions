@@ -24,6 +24,8 @@ def longest_balanced(nums: list[int]) -> int:
         high[node] = (high[a] if high[a] > high[b] else high[b]) + extra
 
     def first_zero():
+        if not low[1] <= 0 <= high[1]:
+            return size
         node, pending = 1, 0
         while node < size:
             pending += added[node]
