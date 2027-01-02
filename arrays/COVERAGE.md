@@ -3,58 +3,18 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1748**
+- Solved under `arrays/`: **1788**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **285** (0 free, 285 Premium)
+- Not solved yet: **245** (0 free, 245 Premium)
 
 ## How far the solutions were checked
 
 - **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
-- **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
+- **Premium problems (40 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
 ## Not solved yet
 
-- [ ] 157. [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) (Easy, Premium)
-- [ ] 163. [Missing Ranges](https://leetcode.com/problems/missing-ranges/) (Easy, Premium)
-- [ ] 170. [Two Sum III - Data structure design](https://leetcode.com/problems/two-sum-iii-data-structure-design/) (Easy, Premium)
-- [ ] 251. [Flatten 2D Vector](https://leetcode.com/problems/flatten-2d-vector/) (Medium, Premium)
-- [ ] 252. [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (Easy, Premium)
-- [ ] 253. [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (Medium, Premium)
-- [ ] 255. [Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/) (Medium, Premium)
-- [ ] 256. [Paint House](https://leetcode.com/problems/paint-house/) (Medium, Premium)
-- [ ] 259. [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) (Medium, Premium)
-- [ ] 265. [Paint House II](https://leetcode.com/problems/paint-house-ii/) (Hard, Premium)
-- [ ] 280. [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) (Medium, Premium)
-- [ ] 281. [Zigzag Iterator](https://leetcode.com/problems/zigzag-iterator/) (Medium, Premium)
-- [ ] 286. [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) (Medium, Premium)
-- [ ] 296. [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) (Hard, Premium)
-- [ ] 302. [Smallest Rectangle Enclosing Black Pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) (Hard, Premium)
-- [ ] 305. [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) (Hard, Premium)
-- [ ] 308. [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) (Medium, Premium)
-- [ ] 311. [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) (Medium, Premium)
-- [ ] 317. [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) (Hard, Premium)
-- [ ] 325. [Maximum Size Subarray Sum Equals k](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/) (Medium, Premium)
-- [ ] 346. [Moving Average from Data Stream](https://leetcode.com/problems/moving-average-from-data-stream/) (Easy, Premium)
-- [ ] 348. [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) (Medium, Premium)
-- [ ] 353. [Design Snake Game](https://leetcode.com/problems/design-snake-game/) (Medium, Premium)
-- [ ] 356. [Line Reflection](https://leetcode.com/problems/line-reflection/) (Medium, Premium)
-- [ ] 360. [Sort Transformed Array](https://leetcode.com/problems/sort-transformed-array/) (Medium, Premium)
-- [ ] 361. [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) (Medium, Premium)
-- [ ] 362. [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) (Medium, Premium)
-- [ ] 370. [Range Addition](https://leetcode.com/problems/range-addition/) (Medium, Premium)
-- [ ] 379. [Design Phone Directory](https://leetcode.com/problems/design-phone-directory/) (Medium, Premium)
-- [ ] 444. [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) (Medium, Premium)
-- [ ] 465. [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) (Hard, Premium)
-- [ ] 469. [Convex Polygon](https://leetcode.com/problems/convex-polygon/) (Medium, Premium)
-- [ ] 487. [Max Consecutive Ones II](https://leetcode.com/problems/max-consecutive-ones-ii/) (Medium, Premium)
-- [ ] 490. [The Maze](https://leetcode.com/problems/the-maze/) (Medium, Premium)
-- [ ] 505. [The Maze II](https://leetcode.com/problems/the-maze-ii/) (Medium, Premium)
-- [ ] 531. [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) (Medium, Premium)
-- [ ] 533. [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) (Medium, Premium)
-- [ ] 548. [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) (Hard, Premium)
-- [ ] 562. [Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/) (Medium, Premium)
-- [ ] 568. [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) (Hard, Premium)
 - [ ] 573. [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) (Medium, Premium)
 - [ ] 582. [Kill Process](https://leetcode.com/problems/kill-process/) (Medium, Premium)
 - [ ] 644. [Maximum Average Subarray II](https://leetcode.com/problems/maximum-average-subarray-ii/) (Hard, Premium)

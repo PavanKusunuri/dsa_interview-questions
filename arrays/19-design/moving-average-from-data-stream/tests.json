@@ -1,0 +1,7 @@
+{
+  "design": true,
+  "compare": "float",
+  "cases": [
+    [[["MovingAverage", "next", "next", "next", "next"], [[3], [1], [10], [3], [5]]], [null, 1.0, 5.5, 4.666666667, 6.0]]
+  ]
+}

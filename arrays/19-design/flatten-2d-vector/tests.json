@@ -1,0 +1,7 @@
+{
+  "design": true,
+  "cases": [
+    [[["Vector2D", "next", "next", "next", "has_next", "next", "has_next"], [[[[1, 2], [3], [4]]], [], [], [], [], [], []]], [null, 1, 2, 3, true, 4, false]],
+    [[["Vector2D", "has_next"], [[[[], []]], []]], [null, false]]
+  ]
+}

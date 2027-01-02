@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["PhoneDirectory", "get", "check", "get", "release", "release", "check", "get", "get"], [[1], [], [0], [], [0], [0], [0], [], []]], [null, 0, false, -1, null, null, true, 0, -1]]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "fn": "read_n_characters",
+  "cases": [
+    [["abc", 4], "abc"],
+    [["abcde", 5], "abcde"],
+    [["abcdABCD1234", 12], "abcdABCD1234"],
+    [["leetcode", 5], "leetc"],
+    [["", 3], ""]
+  ]
+}
