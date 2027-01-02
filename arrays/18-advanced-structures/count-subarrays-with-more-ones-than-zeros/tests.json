@@ -1,0 +1,8 @@
+{
+  "fn": "subarrays_with_more_ones_than_zeros",
+  "cases": [
+    [[[0, 1, 1, 0, 1]], 9],
+    [[[0]], 0],
+    [[[1]], 1]
+  ]
+}

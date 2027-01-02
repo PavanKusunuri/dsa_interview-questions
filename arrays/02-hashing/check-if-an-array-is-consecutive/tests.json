@@ -1,0 +1,8 @@
+{
+  "fn": "is_consecutive",
+  "cases": [
+    [[[1, 3, 4, 2]], true],
+    [[[1, 3]], false],
+    [[[3, 5, 4, 4]], false]
+  ]
+}

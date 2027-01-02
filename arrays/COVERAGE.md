@@ -3,58 +3,18 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1868**
+- Solved under `arrays/`: **1908**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **165** (0 free, 165 Premium)
+- Not solved yet: **125** (0 free, 125 Premium)
 
 ## How far the solutions were checked
 
 - **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
-- **Premium problems (120 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
+- **Premium problems (160 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
 ## Not solved yet
 
-- [ ] 2015. [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) (Medium, Premium)
-- [ ] 2021. [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) (Medium, Premium)
-- [ ] 2031. [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) (Medium, Premium)
-- [ ] 2036. [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) (Medium, Premium)
-- [ ] 2061. [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) (Medium, Premium)
-- [ ] 2098. [Subsequence of Size K With the Largest Even Sum](https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/) (Medium, Premium)
-- [ ] 2107. [Number of Unique Flavors After Sharing K Candies](https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/) (Medium, Premium)
-- [ ] 2113. [Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/) (Medium, Premium)
-- [ ] 2123. [Minimum Operations to Remove Adjacent Ones in Matrix](https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/) (Hard, Premium)
-- [ ] 2128. [Remove All Ones With Row and Column Flips](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/) (Medium, Premium)
-- [ ] 2137. [Pour Water Between Buckets to Make Water Levels Equal](https://leetcode.com/problems/pour-water-between-buckets-to-make-water-levels-equal/) (Medium, Premium)
-- [ ] 2143. [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) (Hard, Premium)
-- [ ] 2152. [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) (Medium, Premium)
-- [ ] 2158. [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) (Hard, Premium)
-- [ ] 2174. [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) (Medium, Premium)
-- [ ] 2184. [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) (Medium, Premium)
-- [ ] 2198. [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) (Medium, Premium)
-- [ ] 2214. [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) (Medium, Premium)
-- [ ] 2219. [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) (Medium, Premium)
-- [ ] 2229. [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) (Easy, Premium)
-- [ ] 2237. [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) (Medium, Premium)
-- [ ] 2263. [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) (Hard, Premium)
-- [ ] 2277. [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) (Hard, Premium)
-- [ ] 2282. [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) (Medium, Premium)
-- [ ] 2291. [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) (Medium, Premium)
-- [ ] 2297. [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) (Medium, Premium)
-- [ ] 2323. [Find Minimum Time to Finish All Jobs II](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs-ii/) (Medium, Premium)
-- [ ] 2340. [Minimum Adjacent Swaps to Make a Valid Array](https://leetcode.com/problems/minimum-adjacent-swaps-to-make-a-valid-array/) (Medium, Premium)
-- [ ] 2345. [Finding the Number of Visible Mountains](https://leetcode.com/problems/finding-the-number-of-visible-mountains/) (Medium, Premium)
-- [ ] 2355. [Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/) (Hard, Premium)
-- [ ] 2361. [Minimum Costs Using the Train Line](https://leetcode.com/problems/minimum-costs-using-the-train-line/) (Hard, Premium)
-- [ ] 2371. [Minimize Maximum Value in a Grid](https://leetcode.com/problems/minimize-maximum-value-in-a-grid/) (Hard, Premium)
-- [ ] 2387. [Median of a Row Wise Sorted Matrix](https://leetcode.com/problems/median-of-a-row-wise-sorted-matrix/) (Medium, Premium)
-- [ ] 2393. [Count Strictly Increasing Subarrays](https://leetcode.com/problems/count-strictly-increasing-subarrays/) (Medium, Premium)
-- [ ] 2403. [Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/) (Hard, Premium)
-- [ ] 2422. [Merge Operations to Turn Array Into a Palindrome](https://leetcode.com/problems/merge-operations-to-turn-array-into-a-palindrome/) (Medium, Premium)
-- [ ] 2431. [Maximize Total Tastiness of Purchased Fruits](https://leetcode.com/problems/maximize-total-tastiness-of-purchased-fruits/) (Medium, Premium)
-- [ ] 2436. [Minimum Split Into Subarrays With GCD Greater Than One](https://leetcode.com/problems/minimum-split-into-subarrays-with-gcd-greater-than-one/) (Medium, Premium)
-- [ ] 2445. [Number of Nodes With Value One](https://leetcode.com/problems/number-of-nodes-with-value-one/) (Medium, Premium)
-- [ ] 2459. [Sort Array by Moving Items to Empty Space](https://leetcode.com/problems/sort-array-by-moving-items-to-empty-space/) (Hard, Premium)
 - [ ] 2464. [Minimum Subarrays in a Valid Split](https://leetcode.com/problems/minimum-subarrays-in-a-valid-split/) (Medium, Premium)
 - [ ] 2473. [Minimum Cost to Buy Apples](https://leetcode.com/problems/minimum-cost-to-buy-apples/) (Medium, Premium)
 - [ ] 2495. [Number of Subarrays Having Even Product](https://leetcode.com/problems/number-of-subarrays-having-even-product/) (Medium, Premium)
