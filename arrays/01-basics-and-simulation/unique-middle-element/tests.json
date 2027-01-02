@@ -1,0 +1,7 @@
+{
+  "fn": "is_middle_element_unique",
+  "cases": [
+    [[[1, 2, 3]], true],
+    [[[1, 2, 2]], false]
+  ]
+}
