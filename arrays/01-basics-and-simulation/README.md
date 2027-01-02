@@ -8,4 +8,5 @@ Sorted from easy to hard.
 |---|---------|------------|----------|------|
 | 1 | [Majority Element](majority-element/README.md) | Easy | [169](https://leetcode.com/problems/majority-element/) | [py](majority-element/solution.py) · [js](majority-element/solution.js) |
 | 2 | [Summary Ranges](summary-ranges/README.md) | Easy | [228](https://leetcode.com/problems/summary-ranges/) | [py](summary-ranges/solution.py) · [js](summary-ranges/solution.js) |
-| 3 | [Majority Element II](majority-element-ii/README.md) | Medium | [229](https://leetcode.com/problems/majority-element-ii/) | [py](majority-element-ii/solution.py) · [js](majority-element-ii/solution.js) |
+| 3 | [Max Consecutive Ones](max-consecutive-ones/README.md) | Easy | [485](https://leetcode.com/problems/max-consecutive-ones/) | [py](max-consecutive-ones/solution.py) · [js](max-consecutive-ones/solution.js) |
+| 4 | [Majority Element II](majority-element-ii/README.md) | Medium | [229](https://leetcode.com/problems/majority-element-ii/) | [py](majority-element-ii/solution.py) · [js](majority-element-ii/solution.js) |

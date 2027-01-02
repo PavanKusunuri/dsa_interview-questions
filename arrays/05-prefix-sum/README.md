@@ -6,4 +6,15 @@ Sorted from easy to hard.
 
 | # | Problem | Difficulty | LeetCode | Code |
 |---|---------|------------|----------|------|
-| 1 | [Product of Array Except Self](product-of-array-except-self/README.md) | Medium | [238](https://leetcode.com/problems/product-of-array-except-self/) | [py](product-of-array-except-self/solution.py) · [js](product-of-array-except-self/solution.js) |
+| 1 | [Find Pivot Index](find-pivot-index/README.md) | Easy | [724](https://leetcode.com/problems/find-pivot-index/) | [py](find-pivot-index/solution.py) · [js](find-pivot-index/solution.js) |
+| 2 | [Running Sum of 1d Array](running-sum-of-1d-array/README.md) | Easy | [1480](https://leetcode.com/problems/running-sum-of-1d-array/) | [py](running-sum-of-1d-array/solution.py) · [js](running-sum-of-1d-array/solution.js) |
+| 3 | [Find the Highest Altitude](find-the-highest-altitude/README.md) | Easy | [1732](https://leetcode.com/problems/find-the-highest-altitude/) | [py](find-the-highest-altitude/solution.py) · [js](find-the-highest-altitude/solution.js) |
+| 4 | [Product of Array Except Self](product-of-array-except-self/README.md) | Medium | [238](https://leetcode.com/problems/product-of-array-except-self/) | [py](product-of-array-except-self/solution.py) · [js](product-of-array-except-self/solution.js) |
+| 5 | [Continuous Subarray Sum](continuous-subarray-sum/README.md) | Medium | [523](https://leetcode.com/problems/continuous-subarray-sum/) | [py](continuous-subarray-sum/solution.py) · [js](continuous-subarray-sum/solution.js) |
+| 6 | [Contiguous Array](contiguous-array/README.md) | Medium | [525](https://leetcode.com/problems/contiguous-array/) | [py](contiguous-array/solution.py) · [js](contiguous-array/solution.js) |
+| 7 | [Subarray Sum Equals K](subarray-sum-equals-k/README.md) | Medium | [560](https://leetcode.com/problems/subarray-sum-equals-k/) | [py](subarray-sum-equals-k/solution.py) · [js](subarray-sum-equals-k/solution.js) |
+| 8 | [Binary Subarrays With Sum](binary-subarrays-with-sum/README.md) | Medium | [930](https://leetcode.com/problems/binary-subarrays-with-sum/) | [py](binary-subarrays-with-sum/solution.py) · [js](binary-subarrays-with-sum/solution.js) |
+| 9 | [Subarray Sums Divisible by K](subarray-sums-divisible-by-k/README.md) | Medium | [974](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | [py](subarray-sums-divisible-by-k/solution.py) · [js](subarray-sums-divisible-by-k/solution.js) |
+| 10 | [Car Pooling](car-pooling/README.md) | Medium | [1094](https://leetcode.com/problems/car-pooling/) | [py](car-pooling/solution.py) · [js](car-pooling/solution.js) |
+| 11 | [Corporate Flight Bookings](corporate-flight-bookings/README.md) | Medium | [1109](https://leetcode.com/problems/corporate-flight-bookings/) | [py](corporate-flight-bookings/solution.py) · [js](corporate-flight-bookings/solution.js) |
+| 12 | [Count Number of Nice Subarrays](count-number-of-nice-subarrays/README.md) | Medium | [1248](https://leetcode.com/problems/count-number-of-nice-subarrays/) | [py](count-number-of-nice-subarrays/solution.py) · [js](count-number-of-nice-subarrays/solution.js) |
