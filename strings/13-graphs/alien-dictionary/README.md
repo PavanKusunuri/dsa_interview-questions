@@ -1,6 +1,8 @@
 # Alien Dictionary
 
-**Difficulty:** Hard · **Source:** [LeetCode 269](https://leetcode.com/problems/alien-dictionary/)
+**Difficulty:** Hard · **Source:** [LeetCode 269](https://leetcode.com/problems/alien-dictionary/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

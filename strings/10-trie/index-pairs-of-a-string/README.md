@@ -1,6 +1,8 @@
 # Index Pairs of a String
 
-**Difficulty:** Easy · **Source:** [LeetCode 1065](https://leetcode.com/problems/index-pairs-of-a-string/)
+**Difficulty:** Easy · **Source:** [LeetCode 1065](https://leetcode.com/problems/index-pairs-of-a-string/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

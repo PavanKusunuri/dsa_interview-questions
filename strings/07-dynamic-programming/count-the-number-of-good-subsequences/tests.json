@@ -1,0 +1,8 @@
+{
+  "fn": "count_good_subsequences",
+  "cases": [
+    [["aabb"], 11],
+    [["leet"], 12],
+    [["abcd"], 15]
+  ]
+}

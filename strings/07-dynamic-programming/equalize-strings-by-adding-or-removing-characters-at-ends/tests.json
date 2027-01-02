@@ -1,0 +1,8 @@
+{
+  "fn": "min_operations",
+  "cases": [
+    [["abcde", "cdef"], 3],
+    [["axxy", "yabx"], 6],
+    [["xyz", "xyz"], 0]
+  ]
+}

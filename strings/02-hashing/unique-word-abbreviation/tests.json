@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["ValidWordAbbr", "is_unique", "is_unique", "is_unique", "is_unique", "is_unique"], [[["deer", "door", "cake", "card"]], ["dear"], ["cart"], ["cane"], ["make"], ["cake"]]], [null, false, true, false, true, true]]
+  ]
+}

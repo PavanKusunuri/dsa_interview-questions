@@ -1,0 +1,7 @@
+{
+  "fn": "longest_palindrome_subseq_ii",
+  "cases": [
+    [["bbabab"], 4],
+    [["dcbccacdb"], 4]
+  ]
+}

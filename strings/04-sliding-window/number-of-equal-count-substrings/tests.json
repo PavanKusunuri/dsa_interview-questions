@@ -1,0 +1,8 @@
+{
+  "fn": "equal_count_substrings",
+  "cases": [
+    [["aaabcbbcc", 3], 3],
+    [["abcd", 2], 0],
+    [["a", 5], 0]
+  ]
+}

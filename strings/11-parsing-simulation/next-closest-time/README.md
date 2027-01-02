@@ -1,6 +1,8 @@
 # Next Closest Time
 
-**Difficulty:** Medium · **Source:** [LeetCode 681](https://leetcode.com/problems/next-closest-time/)
+**Difficulty:** Medium · **Source:** [LeetCode 681](https://leetcode.com/problems/next-closest-time/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

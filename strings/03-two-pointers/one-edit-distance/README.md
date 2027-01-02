@@ -1,6 +1,8 @@
 # One Edit Distance
 
-**Difficulty:** Medium · **Source:** [LeetCode 161](https://leetcode.com/problems/one-edit-distance/)
+**Difficulty:** Medium · **Source:** [LeetCode 161](https://leetcode.com/problems/one-edit-distance/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

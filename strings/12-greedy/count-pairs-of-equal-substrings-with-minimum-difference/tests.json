@@ -1,0 +1,7 @@
+{
+  "fn": "count_quadruples",
+  "cases": [
+    [["abcd", "bccda"], 1],
+    [["ab", "cd"], 0]
+  ]
+}

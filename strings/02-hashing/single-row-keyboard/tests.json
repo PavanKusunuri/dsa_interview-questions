@@ -1,0 +1,7 @@
+{
+  "fn": "calculate_time",
+  "cases": [
+    [["abcdefghijklmnopqrstuvwxyz", "cba"], 4],
+    [["pqrstuvwxyzabcdefghijklmno", "leetcode"], 73]
+  ]
+}

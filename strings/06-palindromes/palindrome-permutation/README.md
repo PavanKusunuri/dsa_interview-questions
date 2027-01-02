@@ -1,6 +1,8 @@
 # Palindrome Permutation
 
-**Difficulty:** Easy · **Source:** [LeetCode 266](https://leetcode.com/problems/palindrome-permutation/)
+**Difficulty:** Easy · **Source:** [LeetCode 266](https://leetcode.com/problems/palindrome-permutation/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

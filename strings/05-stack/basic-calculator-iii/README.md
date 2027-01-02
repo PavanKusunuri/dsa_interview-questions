@@ -1,6 +1,8 @@
 # Basic Calculator III
 
-**Difficulty:** Hard · **Source:** [LeetCode 772](https://leetcode.com/problems/basic-calculator-iii/)
+**Difficulty:** Hard · **Source:** [LeetCode 772](https://leetcode.com/problems/basic-calculator-iii/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

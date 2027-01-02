@@ -1,0 +1,7 @@
+{
+  "fn": "check_contradictions",
+  "cases": [
+    [[[["a", "b"], ["b", "c"], ["a", "c"]], [3, 0.5, 1.5]], false],
+    [[[["le", "et"], ["le", "code"], ["code", "et"]], [2, 5, 0.5]], true]
+  ]
+}

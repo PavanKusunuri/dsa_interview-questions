@@ -1,6 +1,8 @@
 # Read N Characters Given read4 (Multiple Calls)
 
-**Difficulty:** Hard · **Source:** [LeetCode 158](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/)
+**Difficulty:** Hard · **Source:** [LeetCode 158](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

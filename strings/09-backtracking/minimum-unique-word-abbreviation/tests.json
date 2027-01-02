@@ -1,0 +1,7 @@
+{
+  "fn": "min_abbreviation",
+  "cases": [
+    [["apple", ["blade"]], "a4"],
+    [["apple", []], "5"]
+  ]
+}

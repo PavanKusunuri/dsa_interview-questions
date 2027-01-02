@@ -1,6 +1,8 @@
 # Rearrange String k Distance Apart
 
-**Difficulty:** Hard · **Source:** [LeetCode 358](https://leetcode.com/problems/rearrange-string-k-distance-apart/)
+**Difficulty:** Hard · **Source:** [LeetCode 358](https://leetcode.com/problems/rearrange-string-k-distance-apart/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

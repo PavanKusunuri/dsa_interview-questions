@@ -1,0 +1,7 @@
+{
+  "fn": "to_hexspeak",
+  "cases": [
+    [["257"], "IOI"],
+    [["3"], "ERROR"]
+  ]
+}

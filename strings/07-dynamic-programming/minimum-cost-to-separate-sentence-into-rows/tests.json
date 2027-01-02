@@ -1,0 +1,8 @@
+{
+  "fn": "minimum_cost",
+  "cases": [
+    [["i love leetcode", 12], 36],
+    [["apples and bananas taste great", 7], 21],
+    [["a", 5], 0]
+  ]
+}

@@ -1,6 +1,8 @@
 # Group Shifted Strings
 
-**Difficulty:** Medium · **Source:** [LeetCode 249](https://leetcode.com/problems/group-shifted-strings/)
+**Difficulty:** Medium · **Source:** [LeetCode 249](https://leetcode.com/problems/group-shifted-strings/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

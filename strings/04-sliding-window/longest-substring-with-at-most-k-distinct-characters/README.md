@@ -1,6 +1,8 @@
 # Longest Substring with At Most K Distinct Characters
 
-**Difficulty:** Medium · **Source:** [LeetCode 340](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/)
+**Difficulty:** Medium · **Source:** [LeetCode 340](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

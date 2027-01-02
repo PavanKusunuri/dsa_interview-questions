@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["Trie", "insert", "insert", "count_words_equal_to", "count_words_starting_with", "erase", "count_words_equal_to", "count_words_starting_with", "erase", "count_words_starting_with"], [[], ["apple"], ["apple"], ["apple"], ["app"], ["apple"], ["apple"], ["app"], ["apple"], ["app"]]], [null, null, null, 2, 2, null, 1, 1, null, 0]]
+  ]
+}

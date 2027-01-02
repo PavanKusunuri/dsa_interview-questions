@@ -1,0 +1,8 @@
+{
+  "fn": "make_anti_palindrome",
+  "cases": [
+    [["abca"], "aabc"],
+    [["abba"], "aabb"],
+    [["cccd"], "-1"]
+  ]
+}

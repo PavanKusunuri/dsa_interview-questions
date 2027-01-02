@@ -1,0 +1,8 @@
+{
+  "fn": "are_sentences_similar",
+  "cases": [
+    [[["great", "acting", "skills"], ["fine", "drama", "talent"], [["great", "fine"], ["drama", "acting"], ["skills", "talent"]]], true],
+    [[["great"], ["great"], []], true],
+    [[["great"], ["doubleplus", "good"], [["great", "doubleplus"]]], false]
+  ]
+}

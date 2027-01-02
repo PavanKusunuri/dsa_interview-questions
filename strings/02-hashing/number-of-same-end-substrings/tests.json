@@ -1,0 +1,6 @@
+{
+  "fn": "same_end_substring_count",
+  "cases": [
+    [["abcaab", [[0, 0], [1, 4], [2, 5], [0, 5]]], [1, 5, 5, 10]]
+  ]
+}

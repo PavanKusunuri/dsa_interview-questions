@@ -1,0 +1,10 @@
+{
+  "fn": "encode",
+  "compare": "any_of",
+  "cases": [
+    [["aaa"], ["aaa"]],
+    [["aaaaa"], ["5[a]"]],
+    [["aaaaaaaaaa"], ["10[a]", "a9[a]", "9[a]a"]],
+    [["aabcaabcd"], ["2[aabc]d"]]
+  ]
+}

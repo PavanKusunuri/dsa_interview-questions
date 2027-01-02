@@ -1,0 +1,8 @@
+{
+  "fn": "can_alice_win",
+  "cases": [
+    [[["avokado", "dabar"], ["brazil"]], false],
+    [[["ananas", "atlas", "banana"], ["albatros", "cikla", "nogomet"]], true],
+    [[["hrvatska", "zastava"], ["bijeli", "galeb"]], true]
+  ]
+}

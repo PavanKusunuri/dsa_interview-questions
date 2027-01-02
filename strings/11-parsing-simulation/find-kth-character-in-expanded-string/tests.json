@@ -1,0 +1,7 @@
+{
+  "fn": "kth_character",
+  "cases": [
+    [["hello world", 0], "h"],
+    [["hello world", 15], " "]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "design": true,
+  "cases": [
+    [[["StringIterator", "next", "next", "next", "next", "next", "next", "has_next", "next", "has_next"], [["L1e2t1C1o1d1e1"], [], [], [], [], [], [], [], [], []]], [null, "L", "e", "e", "t", "C", "o", true, "d", true]],
+    [[["StringIterator", "next", "next", "has_next"], [["a1"], [], [], []]], [null, "a", " ", false]]
+  ]
+}

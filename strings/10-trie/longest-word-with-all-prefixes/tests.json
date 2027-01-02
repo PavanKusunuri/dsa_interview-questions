@@ -1,0 +1,8 @@
+{
+  "fn": "longest_word_with_prefixes",
+  "cases": [
+    [[["k", "ki", "kir", "kira", "kiran"]], "kiran"],
+    [[["a", "banana", "app", "appl", "ap", "apply", "apple"]], "apple"],
+    [[["abc", "bc", "ab", "qwe"]], ""]
+  ]
+}

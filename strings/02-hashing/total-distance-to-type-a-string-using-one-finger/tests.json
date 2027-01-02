@@ -1,0 +1,7 @@
+{
+  "fn": "total_distance",
+  "cases": [
+    [["hello"], 17],
+    [["a"], 0]
+  ]
+}

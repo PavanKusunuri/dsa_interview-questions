@@ -1,0 +1,7 @@
+{
+  "fn": "bold_words",
+  "cases": [
+    [[["ab", "bc"], "aabcd"], "a<b>abc</b>d"],
+    [[["ab", "cb"], "aabcd"], "a<b>ab</b>cd"]
+  ]
+}

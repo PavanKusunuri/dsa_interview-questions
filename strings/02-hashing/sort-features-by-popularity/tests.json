@@ -1,0 +1,6 @@
+{
+  "fn": "sort_features",
+  "cases": [
+    [[["cooler", "lock", "touch"], ["i like cooler cooler", "lock touch cool", "locker like touch"]], ["touch", "cooler", "lock"]]
+  ]
+}

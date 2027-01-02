@@ -1,0 +1,8 @@
+{
+  "fn": "evaluate_expression",
+  "cases": [
+    [["add(2,3)"], 5],
+    [["-42"], -42],
+    [["div(mul(4,sub(9,5)),add(1,1))"], 8]
+  ]
+}

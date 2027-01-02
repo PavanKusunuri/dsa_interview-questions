@@ -1,0 +1,8 @@
+{
+  "fn": "longest_repeating_substring",
+  "cases": [
+    [["abcd"], 0],
+    [["abbaba"], 2],
+    [["aabcaabdaab"], 3]
+  ]
+}

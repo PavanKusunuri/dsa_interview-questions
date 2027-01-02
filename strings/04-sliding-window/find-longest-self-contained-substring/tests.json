@@ -1,0 +1,8 @@
+{
+  "fn": "max_substring_length",
+  "cases": [
+    [["abba"], 2],
+    [["abab"], -1],
+    [["abacd"], 4]
+  ]
+}

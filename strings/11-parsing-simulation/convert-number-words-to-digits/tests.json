@@ -1,0 +1,9 @@
+{
+  "fn": "convert_number",
+  "cases": [
+    [["onefourthree"], "143"],
+    [["ninexsix"], "96"],
+    [["zeero"], ""],
+    [["tw"], ""]
+  ]
+}

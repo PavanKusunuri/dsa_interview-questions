@@ -1,0 +1,8 @@
+{
+  "fn": "merge_close_characters_large",
+  "cases": [
+    [["abca", 3], "abc"],
+    [["aabca", 2], "abca"],
+    [["yybyzybz", 2], "ybzybz"]
+  ]
+}

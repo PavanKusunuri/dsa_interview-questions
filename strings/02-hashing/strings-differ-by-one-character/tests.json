@@ -1,0 +1,8 @@
+{
+  "fn": "differ_by_one",
+  "cases": [
+    [[["abcd", "acbd", "aacd"]], true],
+    [[["ab", "cd", "yz"]], false],
+    [[["abcd", "cccc", "abyd", "abab"]], true]
+  ]
+}

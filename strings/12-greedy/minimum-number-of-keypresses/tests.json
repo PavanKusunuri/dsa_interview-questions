@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_keypresses",
+  "cases": [
+    [["apple"], 5],
+    [["abcdefghijkl"], 15]
+  ]
+}

@@ -1,6 +1,8 @@
 # Construct Binary Tree from String
 
-**Difficulty:** Medium · **Source:** [LeetCode 536](https://leetcode.com/problems/construct-binary-tree-from-string/)
+**Difficulty:** Medium · **Source:** [LeetCode 536](https://leetcode.com/problems/construct-binary-tree-from-string/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

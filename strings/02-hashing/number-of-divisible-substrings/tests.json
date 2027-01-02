@@ -1,0 +1,8 @@
+{
+  "fn": "count_divisible_substrings",
+  "cases": [
+    [["asdf"], 6],
+    [["bdh"], 4],
+    [["abcd"], 6]
+  ]
+}

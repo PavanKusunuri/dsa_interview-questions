@@ -1,0 +1,8 @@
+{
+  "fn": "can_convert",
+  "cases": [
+    [["aabcc", "ccdee"], true],
+    [["leetcode", "codeleet"], false],
+    [["abcdefghijklmnopqrstuvwxyz", "bcdefghijklmnopqrstuvwxyza"], false]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fn": "smallest_after_reverse",
+  "cases": [
+    [["dcab"], "acdb"],
+    [["abba"], "aabb"],
+    [["zxy"], "xzy"]
+  ]
+}

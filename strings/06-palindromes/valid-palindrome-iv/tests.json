@@ -1,0 +1,8 @@
+{
+  "fn": "make_palindrome",
+  "cases": [
+    [["abcdba"], true],
+    [["aa"], true],
+    [["abcdef"], false]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fn": "count_letters",
+  "cases": [
+    [["aaaba"], 8],
+    [["aaaaaaaaaa"], 55]
+  ]
+}

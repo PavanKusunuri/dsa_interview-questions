@@ -1,0 +1,7 @@
+{
+  "fn": "count_distinct",
+  "cases": [
+    [["aabbaba"], 21],
+    [["abcdefg"], 28]
+  ]
+}

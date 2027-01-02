@@ -1,6 +1,8 @@
 # Shortest Way to Form a String
 
-**Difficulty:** Medium · **Source:** [LeetCode 1055](https://leetcode.com/problems/shortest-way-to-form-string/)
+**Difficulty:** Medium · **Source:** [LeetCode 1055](https://leetcode.com/problems/shortest-way-to-form-string/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

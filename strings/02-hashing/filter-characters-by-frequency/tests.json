@@ -1,0 +1,7 @@
+{
+  "fn": "filter_characters",
+  "cases": [
+    [["aadbbcccca", 3], "dbb"],
+    [["xyz", 2], "xyz"]
+  ]
+}

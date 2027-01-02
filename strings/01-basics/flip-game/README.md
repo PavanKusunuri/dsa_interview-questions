@@ -1,6 +1,8 @@
 # Flip Game
 
-**Difficulty:** Easy · **Source:** [LeetCode 293](https://leetcode.com/problems/flip-game/)
+**Difficulty:** Easy · **Source:** [LeetCode 293](https://leetcode.com/problems/flip-game/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

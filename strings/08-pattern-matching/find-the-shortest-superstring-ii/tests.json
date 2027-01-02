@@ -1,0 +1,8 @@
+{
+  "fn": "shortest_superstring",
+  "compare": "any_of",
+  "cases": [
+    [["aba", "bab"], ["abab", "baba"]],
+    [["aa", "aaa"], ["aaa"]]
+  ]
+}

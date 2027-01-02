@@ -1,0 +1,8 @@
+{
+  "fn": "number_of_substrings",
+  "cases": [
+    [["abcba"], 7],
+    [["abacad"], 9],
+    [["a"], 1]
+  ]
+}

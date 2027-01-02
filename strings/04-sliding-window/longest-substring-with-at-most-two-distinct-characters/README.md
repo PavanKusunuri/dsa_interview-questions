@@ -1,6 +1,8 @@
 # Longest Substring with At Most Two Distinct Characters
 
-**Difficulty:** Medium · **Source:** [LeetCode 159](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/)
+**Difficulty:** Medium · **Source:** [LeetCode 159](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

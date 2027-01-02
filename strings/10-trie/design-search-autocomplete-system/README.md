@@ -1,6 +1,8 @@
 # Search Autocomplete System
 
-**Difficulty:** Hard · **Source:** [LeetCode 642](https://leetcode.com/problems/design-search-autocomplete-system/)
+**Difficulty:** Hard · **Source:** [LeetCode 642](https://leetcode.com/problems/design-search-autocomplete-system/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

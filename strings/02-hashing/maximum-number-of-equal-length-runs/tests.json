@@ -1,0 +1,7 @@
+{
+  "fn": "max_same_length_runs",
+  "cases": [
+    [["hello"], 3],
+    [["aaabaaa"], 2]
+  ]
+}

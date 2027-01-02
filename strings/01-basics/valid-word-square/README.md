@@ -1,6 +1,8 @@
 # Valid Word Square
 
-**Difficulty:** Easy · **Source:** [LeetCode 422](https://leetcode.com/problems/valid-word-square/)
+**Difficulty:** Easy · **Source:** [LeetCode 422](https://leetcode.com/problems/valid-word-square/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

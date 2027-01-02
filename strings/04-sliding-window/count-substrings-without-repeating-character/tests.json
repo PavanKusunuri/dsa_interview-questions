@@ -1,0 +1,8 @@
+{
+  "fn": "number_of_special_substrings",
+  "cases": [
+    [["abcd"], 10],
+    [["ooo"], 3],
+    [["abab"], 7]
+  ]
+}

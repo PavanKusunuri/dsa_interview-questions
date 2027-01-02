@@ -1,0 +1,7 @@
+{
+  "fn": "apply_substitutions",
+  "cases": [
+    [[[["A", "abc"], ["B", "def"]], "%A%_%B%"], "abc_def"],
+    [[[["A", "bce"], ["B", "ace"], ["C", "abc%B%"]], "%A%_%B%_%C%"], "bce_ace_abcace"]
+  ]
+}

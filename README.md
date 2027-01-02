@@ -2,13 +2,13 @@
 
 ## Strings
 
-886 string interview problems, each solved in **Python** and **JavaScript**, with a short explanation, complexity and test cases.
+970 string interview problems, each solved in **Python** and **JavaScript**, with a short explanation, complexity and test cases.
 
 | Start here | What it is |
 |---|---|
 | [Problem index](strings/README.md) | All problems, grouped into 13 patterns and sorted from easy to hard |
 | [Cheat sheet](strings/CHEATSHEET.md) | How to spot each pattern, templates in both languages, and 40 problems to do if time is short |
-| [Coverage](strings/COVERAGE.md) | Which string-tagged LeetCode problems are solved here and which are not |
+| [Coverage](strings/COVERAGE.md) | Which string-tagged LeetCode problems are solved here, and how far each group was checked |
 
 Each problem has its own folder:
 
@@ -54,4 +54,4 @@ There is no official list of interview questions, so no collection can promise t
 - [Most asked LeetCode problems](https://www.dsaprep.dev/blog/most-asked-leetcode-problems-2026)
 - [JavaScript string polyfills](https://dev.to/satyasootar/string-polyfills-and-common-interview-methods-in-javascript-5bhn)
 
-These were read as search result summaries, not as full pages, and much of the selection rests on general knowledge of common interview questions. The [coverage list](strings/COVERAGE.md) is checked against a third-party snapshot of LeetCode problem tags, so it may itself be incomplete.
+These were read as search result summaries, not as full pages, and much of the selection rests on general knowledge of common interview questions. The set was then completed against LeetCode's own list of problems tagged `String`. The [coverage page](strings/COVERAGE.md) shows the few that are missing and how far the solutions were checked.

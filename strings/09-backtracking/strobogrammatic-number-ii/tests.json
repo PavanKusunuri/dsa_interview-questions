@@ -1,0 +1,8 @@
+{
+  "fn": "find_strobogrammatic",
+  "compare": "unordered",
+  "cases": [
+    [[2], ["11", "69", "88", "96"]],
+    [[1], ["0", "1", "8"]]
+  ]
+}

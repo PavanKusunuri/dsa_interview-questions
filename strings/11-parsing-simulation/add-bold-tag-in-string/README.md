@@ -1,6 +1,8 @@
 # Add Bold Tag in String
 
-**Difficulty:** Medium · **Source:** [LeetCode 616](https://leetcode.com/problems/add-bold-tag-in-string/)
+**Difficulty:** Medium · **Source:** [LeetCode 616](https://leetcode.com/problems/add-bold-tag-in-string/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 

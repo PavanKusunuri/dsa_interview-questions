@@ -1,0 +1,7 @@
+{
+  "fn": "split_looped_string",
+  "cases": [
+    [[["abc", "xyz"]], "zyxcba"],
+    [[["abc"]], "cba"]
+  ]
+}

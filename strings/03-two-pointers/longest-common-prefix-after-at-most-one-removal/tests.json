@@ -1,0 +1,9 @@
+{
+  "fn": "longest_common_prefix",
+  "cases": [
+    [["madxa", "madam"], 4],
+    [["leetcode", "eetcode"], 7],
+    [["one", "one"], 3],
+    [["a", "b"], 0]
+  ]
+}

@@ -1,6 +1,8 @@
 # Design File System (Path Values)
 
-**Difficulty:** Medium · **Source:** [LeetCode 1166](https://leetcode.com/problems/design-file-system/)
+**Difficulty:** Medium · **Source:** [LeetCode 1166](https://leetcode.com/problems/design-file-system/) (Premium)
+
+> LeetCode shows this statement to subscribers only, so the problem and solution here were written from knowledge of the problem and are **not checked against the official examples**.
 
 ## Problem
 
