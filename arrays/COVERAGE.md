@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1605**
+- Solved under `arrays/`: **1650**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **428** (143 free, 285 Premium)
+- Not solved yet: **383** (98 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1605 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1650 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -277,56 +277,11 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3717. [Minimum Operations to Make the Array Beautiful](https://leetcode.com/problems/minimum-operations-to-make-the-array-beautiful/) (Medium, Premium)
 - [ ] 3730. [Maximum Calories Burnt from Jumps](https://leetcode.com/problems/maximum-calories-burnt-from-jumps/) (Medium, Premium)
 - [ ] 3763. [Maximum Total Sum with Threshold Constraints](https://leetcode.com/problems/maximum-total-sum-with-threshold-constraints/) (Medium, Premium)
-- [ ] 3836. [Maximum Score Using Exactly K Pairs](https://leetcode.com/problems/maximum-score-using-exactly-k-pairs/) (Hard)
 - [ ] 3837. [Delayed Count of Equal Elements](https://leetcode.com/problems/delayed-count-of-equal-elements/) (Medium, Premium)
-- [ ] 3840. [House Robber V](https://leetcode.com/problems/house-robber-v/) (Medium)
-- [ ] 3842. [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) (Easy)
-- [ ] 3843. [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency/) (Medium)
-- [ ] 3845. [Maximum Subarray XOR with Bounded Range](https://leetcode.com/problems/maximum-subarray-xor-with-bounded-range/) (Hard)
-- [ ] 3847. [Find the Score Difference in a Game](https://leetcode.com/problems/find-the-score-difference-in-a-game/) (Medium)
-- [ ] 3850. [Count Sequences to K](https://leetcode.com/problems/count-sequences-to-k/) (Hard)
 - [ ] 3851. [Maximum Requests Without Violating the Limit](https://leetcode.com/problems/maximum-requests-without-violating-the-limit/) (Medium, Premium)
-- [ ] 3852. [Smallest Pair With Different Frequencies](https://leetcode.com/problems/smallest-pair-with-different-frequencies/) (Easy)
-- [ ] 3854. [Minimum Operations to Make Array Parity Alternating](https://leetcode.com/problems/minimum-operations-to-make-array-parity-alternating/) (Medium)
-- [ ] 3858. [Minimum Bitwise OR From Grid](https://leetcode.com/problems/minimum-bitwise-or-from-grid/) (Medium)
-- [ ] 3859. [Count Subarrays With K Distinct Integers](https://leetcode.com/problems/count-subarrays-with-k-distinct-integers/) (Hard)
-- [ ] 3861. [Minimum Capacity Box](https://leetcode.com/problems/minimum-capacity-box/) (Easy)
-- [ ] 3862. [Find the Smallest Balanced Index](https://leetcode.com/problems/find-the-smallest-balanced-index/) (Medium)
 - [ ] 3865. [Reverse K Subarrays](https://leetcode.com/problems/reverse-k-subarrays/) (Medium, Premium)
-- [ ] 3866. [First Unique Even Element](https://leetcode.com/problems/first-unique-even-element/) (Easy)
-- [ ] 3867. [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) (Medium)
-- [ ] 3868. [Minimum Cost to Equalize Arrays Using Swaps](https://leetcode.com/problems/minimum-cost-to-equalize-arrays-using-swaps/) (Medium)
-- [ ] 3872. [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) (Medium)
-- [ ] 3873. [Maximum Points Activated with One Addition](https://leetcode.com/problems/maximum-points-activated-with-one-addition/) (Hard)
 - [ ] 3874. [Valid Subarrays With Exactly One Peak](https://leetcode.com/problems/valid-subarrays-with-exactly-one-peak/) (Medium, Premium)
-- [ ] 3875. [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) (Easy)
-- [ ] 3876. [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii/) (Medium)
-- [ ] 3877. [Minimum Removals to Achieve Target XOR](https://leetcode.com/problems/minimum-removals-to-achieve-target-xor/) (Medium)
-- [ ] 3878. [Count Good Subarrays](https://leetcode.com/problems/count-good-subarrays/) (Hard)
-- [ ] 3880. [Minimum Absolute Difference Between Two Values](https://leetcode.com/problems/minimum-absolute-difference-between-two-values/) (Easy)
-- [ ] 3882. [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) (Medium)
-- [ ] 3883. [Count Non Decreasing Arrays With Given Digit Sums](https://leetcode.com/problems/count-non-decreasing-arrays-with-given-digit-sums/) (Hard)
-- [ ] 3885. [Design Event Manager](https://leetcode.com/problems/design-event-manager/) (Medium)
-- [ ] 3886. [Sum of Sortable Integers](https://leetcode.com/problems/sum-of-sortable-integers/) (Hard)
 - [ ] 3888. [Minimum Operations to Make All Grid Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-all-grid-elements-equal/) (Hard, Premium)
-- [ ] 3891. [Minimum Increase to Maximize Special Indices](https://leetcode.com/problems/minimum-increase-to-maximize-special-indices/) (Medium)
-- [ ] 3892. [Minimum Operations to Achieve At Least K Peaks](https://leetcode.com/problems/minimum-operations-to-achieve-at-least-k-peaks/) (Hard)
-- [ ] 3895. [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances/) (Medium)
-- [ ] 3896. [Minimum Operations to Transform Array into Alternating Prime](https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/) (Medium)
-- [ ] 3897. [Maximum Value of Concatenated Binary Segments](https://leetcode.com/problems/maximum-value-of-concatenated-binary-segments/) (Hard)
-- [ ] 3898. [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex/) (Easy)
-- [ ] 3899. [Angles of a Triangle](https://leetcode.com/problems/angles-of-a-triangle/) (Medium)
-- [ ] 3901. [Good Subsequence Queries](https://leetcode.com/problems/good-subsequence-queries/) (Hard)
-- [ ] 3903. [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) (Easy)
-- [ ] 3904. [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) (Medium)
-- [ ] 3905. [Multi Source Flood Fill](https://leetcode.com/problems/multi-source-flood-fill/) (Medium)
-- [ ] 3909. [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts/) (Medium)
-- [ ] 3910. [Count Connected Subgraphs with Even Node Sum](https://leetcode.com/problems/count-connected-subgraphs-with-even-node-sum/) (Hard)
-- [ ] 3911. [K-th Smallest Remaining Even Integer in Subarray Queries](https://leetcode.com/problems/k-th-smallest-remaining-even-integer-in-subarray-queries/) (Hard)
-- [ ] 3912. [Valid Elements in an Array](https://leetcode.com/problems/valid-elements-in-an-array/) (Easy)
-- [ ] 3914. [Minimum Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/) (Medium)
-- [ ] 3915. [Maximum Sum of Alternating Subsequence With Distance at Least K](https://leetcode.com/problems/maximum-sum-of-alternating-subsequence-with-distance-at-least-k/) (Hard)
-- [ ] 3917. [Count Indices With Opposite Parity](https://leetcode.com/problems/count-indices-with-opposite-parity/) (Easy)
 - [ ] 3919. [Minimum Cost to Move Between Indices](https://leetcode.com/problems/minimum-cost-to-move-between-indices/) (Medium)
 - [ ] 3920. [Maximize Fixed Points After Deletions](https://leetcode.com/problems/maximize-fixed-points-after-deletions/) (Hard)
 - [ ] 3923. [Minimum Generations to Target Point](https://leetcode.com/problems/minimum-generations-to-target-point/) (Medium)

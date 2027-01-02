@@ -1,0 +1,7 @@
+{
+  "design": true,
+  "cases": [
+    [[["EventManager", "poll_highest", "update_priority", "poll_highest", "poll_highest"], [[[[5, 7], [2, 7], [9, 4]]], [], [9, 7], [], []]], [null, 2, null, 5, 9]],
+    [[["EventManager", "poll_highest", "poll_highest", "poll_highest"], [[[[4, 1], [7, 2]]], [], [], []]], [null, 7, 4, -1]]
+  ]
+}

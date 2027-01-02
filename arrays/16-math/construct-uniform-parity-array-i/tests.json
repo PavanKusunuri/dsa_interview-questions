@@ -1,0 +1,7 @@
+{
+  "fn": "uniform_array",
+  "cases": [
+    [[[2, 3]], true],
+    [[[4, 6]], true]
+  ]
+}
