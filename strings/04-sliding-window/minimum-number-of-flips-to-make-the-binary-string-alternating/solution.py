@@ -1,4 +1,4 @@
-def min_flips_rotating(s: str) -> int:
+def min_flips(s: str) -> int:
     n = len(s)
     mismatch, best = 0, n
     for i in range(2 * n):

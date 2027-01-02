@@ -1,4 +1,4 @@
-function canConstructK(s, k) {
+function canConstruct(s, k) {
   const odd = new Set();
   for (const c of s) {
     if (!odd.delete(c)) odd.add(c);
@@ -6,4 +6,4 @@ function canConstructK(s, k) {
   return odd.size <= k && k <= s.length;
 }
 
-module.exports = { canConstructK };
+module.exports = { canConstruct };

@@ -1,4 +1,4 @@
-function removeDuplicatesK(s, k) {
+function removeDuplicates(s, k) {
   const stack = [];
   for (const c of s) {
     const top = stack[stack.length - 1];
@@ -9,4 +9,4 @@ function removeDuplicatesK(s, k) {
   return stack.map(([c, n]) => c.repeat(n)).join('');
 }
 
-module.exports = { removeDuplicatesK };
+module.exports = { removeDuplicates };

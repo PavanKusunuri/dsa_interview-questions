@@ -1,4 +1,4 @@
-function prefixConnectedGroups(words, k) {
+function prefixConnected(words, k) {
   const count = new Map();
   for (const w of words) {
     if (w.length < k) continue;
@@ -8,4 +8,4 @@ function prefixConnectedGroups(words, k) {
   return [...count.values()].filter((v) => v >= 2).length;
 }
 
-module.exports = { prefixConnectedGroups };
+module.exports = { prefixConnected };

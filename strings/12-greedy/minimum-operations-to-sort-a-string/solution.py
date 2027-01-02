@@ -1,4 +1,4 @@
-def min_sort_operations(s: str) -> int:
+def min_operations(s: str) -> int:
     if list(s) == sorted(s):
         return 0
     if len(s) == 2:

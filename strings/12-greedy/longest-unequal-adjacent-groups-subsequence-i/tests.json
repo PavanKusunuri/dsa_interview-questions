@@ -1,5 +1,5 @@
 {
-  "fn": "get_longest_alternating",
+  "fn": "get_longest_subsequence",
   "cases": [
     [[["e", "a", "b"], [0, 0, 1]], ["e", "b"]],
     [[["a", "b", "c", "d"], [1, 0, 1, 1]], ["a", "b", "c"]]

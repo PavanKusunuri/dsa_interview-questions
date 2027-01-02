@@ -1,5 +1,5 @@
 {
-  "fn": "min_flips_coherent",
+  "fn": "min_flips",
   "cases": [
     [["1010"], 1],
     [["0110"], 1],

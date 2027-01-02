@@ -1,5 +1,5 @@
 {
-  "fn": "number_of_special_chars_ordered",
+  "fn": "number_of_special_chars",
   "cases": [
     [["aaAbcBC"], 3],
     [["abc"], 0],

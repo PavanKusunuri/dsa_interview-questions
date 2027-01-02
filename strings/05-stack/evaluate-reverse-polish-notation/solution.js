@@ -1,4 +1,4 @@
-function evalRpn(tokens) {
+function evalRPN(tokens) {
   const ops = {
     '+': (a, b) => a + b,
     '-': (a, b) => a - b,
@@ -15,4 +15,4 @@ function evalRpn(tokens) {
   return stack[0];
 }
 
-module.exports = { evalRpn };
+module.exports = { evalRPN };

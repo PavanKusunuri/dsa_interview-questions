@@ -3,7 +3,9 @@ from collections import Counter
 def matches(a: str, b: str) -> int:
     return sum(x == y for x, y in zip(a, b))
 
-def find_secret_word(words: list[str], guess) -> str:
+def find_secret_word(words: list[str], master) -> str:
+    # LeetCode passes a Master with guess(); a plain function works too
+    guess = getattr(master, "guess", master)
     candidates = list(words)
     while candidates:
         def worst(word: str) -> int:

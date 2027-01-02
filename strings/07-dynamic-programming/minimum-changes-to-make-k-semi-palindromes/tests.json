@@ -1,5 +1,5 @@
 {
-  "fn": "minimum_changes_semi_palindromes",
+  "fn": "minimum_changes",
   "cases": [
     [["abcac", 2], 1],
     [["abcdef", 2], 2],

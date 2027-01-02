@@ -1,7 +1,15 @@
+class Node {
+  constructor(val, children = []) {
+    this.val = val;
+    this.children = children;
+  }
+}
+
 function serialize(root) {
   const out = [];
-  const write = ([value, children]) => {
-    out.push(value, children.length);
+  const write = (node) => {
+    const children = node.children ?? [];
+    out.push(node.val, children.length);
     for (const child of children) write(child);
   };
   if (root) write(root);
@@ -15,13 +23,28 @@ function deserialize(data) {
   const read = () => {
     const value = tokens[at++];
     const count = tokens[at++];
-    return [value, Array.from({ length: count }, read)];
+    return new Node(value, Array.from({ length: count }, read));
   };
   return read();
 }
 
-function roundTrip(root) {
-  return deserialize(serialize(root));
+// The shape LeetCode expects
+class Codec {
+  serialize(root) {
+    return serialize(root);
+  }
+
+  deserialize(data) {
+    return deserialize(data);
+  }
 }
 
-module.exports = { roundTrip };
+// Used by the tests, which write a node as [value, [children]]
+function roundTrip(root) {
+  const build = ([value, children]) => new Node(value, children.map(build));
+  const flatten = (node) => [node.val, node.children.map(flatten)];
+  const result = deserialize(serialize(root ? build(root) : null));
+  return result ? flatten(result) : null;
+}
+
+module.exports = { roundTrip, serialize, deserialize, Codec };

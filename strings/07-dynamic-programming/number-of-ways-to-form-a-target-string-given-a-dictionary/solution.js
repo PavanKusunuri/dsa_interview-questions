@@ -1,4 +1,4 @@
-function numWaysFormTarget(words, target) {
+function numWays(words, target) {
   const mod = 1000000007;
   const ways = [1, ...new Array(target.length).fill(0)];
   for (let col = 0; col < words[0].length; col++) {
@@ -11,4 +11,4 @@ function numWaysFormTarget(words, target) {
   return ways[target.length];
 }
 
-module.exports = { numWaysFormTarget };
+module.exports = { numWays };

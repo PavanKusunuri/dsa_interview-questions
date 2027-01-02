@@ -1,4 +1,4 @@
-function vowelStringsInRanges(words, queries) {
+function vowelStrings(words, queries) {
   const prefix = [0];
   for (const w of words) {
     const good = 'aeiou'.includes(w[0]) && 'aeiou'.includes(w[w.length - 1]);
@@ -7,4 +7,4 @@ function vowelStringsInRanges(words, queries) {
   return queries.map(([l, r]) => prefix[r + 1] - prefix[l]);
 }
 
-module.exports = { vowelStringsInRanges };
+module.exports = { vowelStrings };

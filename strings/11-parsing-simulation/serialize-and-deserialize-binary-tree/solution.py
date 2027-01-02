@@ -23,6 +23,16 @@ def deserialize(data: str):
 
     return read()
 
+
+class Codec:
+    """The shape LeetCode expects."""
+
+    def serialize(self, root) -> str:
+        return serialize(root)
+
+    def deserialize(self, data: str):
+        return deserialize(data)
+
 def build(values):
     if not values:
         return None

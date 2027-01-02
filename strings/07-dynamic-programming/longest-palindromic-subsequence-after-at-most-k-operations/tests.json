@@ -1,5 +1,5 @@
 {
-  "fn": "longest_palindrome_after_shifts",
+  "fn": "longest_palindromic_subsequence",
   "cases": [
     [["abced", 2], 3],
     [["aaazzz", 4], 6]

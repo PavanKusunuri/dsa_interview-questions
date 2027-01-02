@@ -1,4 +1,4 @@
-function maxValueInsert(n, x) {
+function maxValue(n, x) {
   const negative = n[0] === '-';
   for (let i = negative ? 1 : 0; i < n.length; i++) {
     const d = Number(n[i]);
@@ -7,4 +7,4 @@ function maxValueInsert(n, x) {
   return n + x;
 }
 
-module.exports = { maxValueInsert };
+module.exports = { maxValue };

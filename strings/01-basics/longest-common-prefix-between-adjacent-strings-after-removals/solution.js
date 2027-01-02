@@ -1,4 +1,4 @@
-function longestCommonPrefixNeighbours(words) {
+function longestCommonPrefix(words) {
   const common = (a, b) => {
     let length = 0;
     while (length < a.length && length < b.length && a[length] === b[length]) length++;
@@ -17,4 +17,4 @@ function longestCommonPrefixNeighbours(words) {
   });
 }
 
-module.exports = { longestCommonPrefixNeighbours };
+module.exports = { longestCommonPrefix };

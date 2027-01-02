@@ -1,4 +1,4 @@
-def smallest_number_with_product(num: str, t: int) -> str:
+def smallest_number(num: str, t: int) -> str:
     need = []
     for p in (2, 3, 5, 7):
         e = 0

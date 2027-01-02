@@ -1,4 +1,4 @@
-function maximumLengthThriceSmall(s) {
+function maximumLength(s) {
   const count = new Map();
   let best = -1;
   for (let i = 0; i < s.length; i++) {
@@ -11,4 +11,4 @@ function maximumLengthThriceSmall(s) {
   return best;
 }
 
-module.exports = { maximumLengthThriceSmall };
+module.exports = { maximumLength };

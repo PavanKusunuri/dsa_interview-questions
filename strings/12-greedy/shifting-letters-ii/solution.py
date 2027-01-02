@@ -1,4 +1,4 @@
-def shifting_letters_ii(s: str, shifts: list[list[int]]) -> str:
+def shifting_letters(s: str, shifts: list[list[int]]) -> str:
     diff = [0] * (len(s) + 1)
     for start, end, direction in shifts:
         step = 1 if direction else -1

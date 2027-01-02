@@ -1,4 +1,4 @@
-function countSubstringsOneDiff(s, t) {
+function countSubstrings(s, t) {
   let total = 0;
   for (let shift = 1 - s.length; shift < t.length; shift++) {
     let i = Math.max(0, -shift);
@@ -17,4 +17,4 @@ function countSubstringsOneDiff(s, t) {
   return total;
 }
 
-module.exports = { countSubstringsOneDiff };
+module.exports = { countSubstrings };

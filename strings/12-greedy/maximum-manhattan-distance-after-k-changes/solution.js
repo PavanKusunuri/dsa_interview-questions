@@ -1,4 +1,4 @@
-function maxDistanceAfterChanges(s, k) {
+function maxDistance(s, k) {
   const step = { E: [1, 0], W: [-1, 0], N: [0, 1], S: [0, -1] };
   let x = 0;
   let y = 0;
@@ -11,4 +11,4 @@ function maxDistanceAfterChanges(s, k) {
   return best;
 }
 
-module.exports = { maxDistanceAfterChanges };
+module.exports = { maxDistance };

@@ -1,4 +1,4 @@
-function minimumCostConstruct(target, words, costs) {
+function minimumCost(target, words, costs) {
   const cheapest = new Map();
   words.forEach((w, i) => cheapest.set(w, Math.min(costs[i], cheapest.get(w) ?? Infinity)));
   const lengths = [...new Set(words.map((w) => w.length))].sort((a, b) => a - b);
@@ -16,4 +16,4 @@ function minimumCostConstruct(target, words, costs) {
   return dp[n] === Infinity ? -1 : dp[n];
 }
 
-module.exports = { minimumCostConstruct };
+module.exports = { minimumCost };

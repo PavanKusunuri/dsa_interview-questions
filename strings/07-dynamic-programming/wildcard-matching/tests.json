@@ -1,5 +1,5 @@
 {
-  "fn": "is_wildcard_match",
+  "fn": "is_match",
   "cases": [
     [["aa", "a"], false],
     [["aa", "*"], true],

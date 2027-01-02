@@ -1,4 +1,4 @@
-def max_disjoint_substrings(word: str) -> int:
+def max_substrings(word: str) -> int:
     first: dict[str, int] = {}
     count = 0
     for i, c in enumerate(word):

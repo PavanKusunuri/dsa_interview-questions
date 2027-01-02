@@ -1,24 +1,33 @@
-function tree2strFromList(values) {
-  const children = [];
-  const queue = values.length ? [0] : [];
-  for (let head = 0, i = 1; head < queue.length; head++) {
-    const node = queue[head];
-    children[node] = [null, null];
-    for (let side = 0; side < 2; side++, i++) {
-      if (i < values.length && values[i] !== null) {
-        children[node][side] = i;
-        queue.push(i);
-      }
-    }
+class TreeNode {
+  constructor(val, left = null, right = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
   }
-  const write = (node) => {
-    const [left, right] = children[node];
-    let text = String(values[node]);
-    if (left !== null || right !== null) text += `(${left !== null ? write(left) : ''})`;
-    if (right !== null) text += `(${write(right)})`;
-    return text;
-  };
-  return values.length ? write(0) : '';
 }
 
-module.exports = { tree2strFromList };
+// A tree from LeetCode's level-order list, used by the tests
+function build(values) {
+  const nodes = values.map((v) => (v === null ? null : new TreeNode(v)));
+  let next = 1;
+  for (const node of nodes) {
+    if (!node) continue;
+    node.left = nodes[next++] ?? null;
+    node.right = nodes[next++] ?? null;
+  }
+  return nodes[0] ?? null;
+}
+
+function tree2str(root) {
+  // LeetCode passes the root node; the tests here pass its level-order values
+  if (Array.isArray(root)) root = build(root);
+  const write = (node) => {
+    let text = String(node.val);
+    if (node.left || node.right) text += `(${node.left ? write(node.left) : ''})`;
+    if (node.right) text += `(${write(node.right)})`;
+    return text;
+  };
+  return root ? write(root) : '';
+}
+
+module.exports = { tree2str };

@@ -1,5 +1,5 @@
 {
-  "fn": "count_non_decreasing_numbers",
+  "fn": "count_numbers",
   "cases": [
     [["23", "28", 8], 3],
     [["2", "7", 2], 2]

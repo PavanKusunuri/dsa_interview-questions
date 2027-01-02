@@ -1,4 +1,4 @@
-def longest_palindrome_after_shifts(s: str, k: int) -> int:
+def longest_palindromic_subsequence(s: str, k: int) -> int:
     n = len(s)
     below2: list = []
     below: list = [[0] * (k + 1) for _ in range(n + 1)]

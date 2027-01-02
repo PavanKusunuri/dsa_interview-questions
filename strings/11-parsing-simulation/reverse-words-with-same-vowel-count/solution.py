@@ -1,4 +1,4 @@
-def reverse_matching_words(s: str) -> str:
+def reverse_words(s: str) -> str:
     def vowels(w: str) -> int:
         return sum(c in "aeiou" for c in w)
 

@@ -1,4 +1,4 @@
-function substringsWithFrequency(s, k) {
+function numberOfSubstrings(s, k) {
   const count = {};
   let left = 0;
   let total = 0;
@@ -10,4 +10,4 @@ function substringsWithFrequency(s, k) {
   return total;
 }
 
-module.exports = { substringsWithFrequency };
+module.exports = { numberOfSubstrings };

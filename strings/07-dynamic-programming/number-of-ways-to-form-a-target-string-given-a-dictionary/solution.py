@@ -1,6 +1,6 @@
 from collections import Counter
 
-def num_ways_form_target(words: list[str], target: str) -> int:
+def num_ways(words: list[str], target: str) -> int:
     mod = 1_000_000_007
     ways = [1] + [0] * len(target)
     for column in zip(*words):

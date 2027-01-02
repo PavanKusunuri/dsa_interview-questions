@@ -1,4 +1,4 @@
-function maximumScoreAfterSwaps(nums, s) {
+function maximumScore(nums, s) {
   const heap = [];
   const swap = (i, j) => ([heap[i], heap[j]] = [heap[j], heap[i]]);
   const push = (x) => {
@@ -28,4 +28,4 @@ function maximumScoreAfterSwaps(nums, s) {
   return total;
 }
 
-module.exports = { maximumScoreAfterSwaps };
+module.exports = { maximumScore };

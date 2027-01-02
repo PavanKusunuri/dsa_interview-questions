@@ -1,4 +1,4 @@
-def longest_common_prefix_neighbours(words: list[str]) -> list[int]:
+def longest_common_prefix(words: list[str]) -> list[int]:
     def common(a: str, b: str) -> int:
         length = 0
         for x, y in zip(a, b):

@@ -1,4 +1,4 @@
-function beautifulSubstringsSmall(s, k) {
+function beautifulSubstrings(s, k) {
   let total = 0;
   for (let i = 0; i < s.length; i++) {
     let vowels = 0;
@@ -12,4 +12,4 @@ function beautifulSubstringsSmall(s, k) {
   return total;
 }
 
-module.exports = { beautifulSubstringsSmall };
+module.exports = { beautifulSubstrings };

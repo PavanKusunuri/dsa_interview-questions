@@ -1,4 +1,4 @@
-def minimum_steps_to_group(s: str) -> int:
+def minimum_steps(s: str) -> int:
     ones = steps = 0
     for c in s:
         if c == "1":

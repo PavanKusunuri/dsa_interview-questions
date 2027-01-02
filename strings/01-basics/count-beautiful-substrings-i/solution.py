@@ -1,4 +1,4 @@
-def beautiful_substrings_small(s: str, k: int) -> int:
+def beautiful_substrings(s: str, k: int) -> int:
     total = 0
     for i in range(len(s)):
         vowels = consonants = 0

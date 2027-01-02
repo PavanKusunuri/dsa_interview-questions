@@ -1,5 +1,5 @@
 {
-  "fn": "remove_k_balanced",
+  "fn": "remove_substring",
   "cases": [
     [["(())", 1], ""],
     [["(()(", 1], "(("],

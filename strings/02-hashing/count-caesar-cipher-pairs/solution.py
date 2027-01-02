@@ -1,4 +1,4 @@
-def count_caesar_pairs(words: list[str]) -> int:
+def count_pairs(words: list[str]) -> int:
     seen: dict[tuple, int] = {}
     total = 0
     for w in words:

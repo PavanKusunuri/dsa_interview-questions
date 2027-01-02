@@ -1,4 +1,4 @@
-function maxProductTwoPalindromes(s) {
+function maxProduct(s) {
   const n = s.length;
   const radius = new Array(n).fill(0);
   for (let i = 0, left = 0, right = -1; i < n; i++) {
@@ -24,4 +24,4 @@ function maxProductTwoPalindromes(s) {
   return best;
 }
 
-module.exports = { maxProductTwoPalindromes };
+module.exports = { maxProduct };

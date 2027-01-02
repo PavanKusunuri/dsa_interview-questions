@@ -1,4 +1,4 @@
-function countDivisibleByLastDigit(s) {
+function countSubstrings(s) {
   const dp = Array.from({ length: 10 }, (_, d) => new Array(d).fill(0));
   let total = 0;
   for (const c of s) {
@@ -14,4 +14,4 @@ function countDivisibleByLastDigit(s) {
   return total;
 }
 
-module.exports = { countDivisibleByLastDigit };
+module.exports = { countSubstrings };

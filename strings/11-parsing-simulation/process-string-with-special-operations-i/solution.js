@@ -1,4 +1,4 @@
-function processStrSmall(s) {
+function processStr(s) {
   let result = '';
   for (const c of s) {
     if (c === '*') result = result.slice(0, -1);
@@ -9,4 +9,4 @@ function processStrSmall(s) {
   return result;
 }
 
-module.exports = { processStrSmall };
+module.exports = { processStr };

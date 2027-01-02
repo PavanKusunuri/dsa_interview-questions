@@ -1,6 +1,6 @@
 from itertools import zip_longest
 
-def reformat_the_string(s: str) -> str:
+def reformat(s: str) -> str:
     letters = [c for c in s if c.isalpha()]
     digits = [c for c in s if c.isdigit()]
     if abs(len(letters) - len(digits)) > 1:

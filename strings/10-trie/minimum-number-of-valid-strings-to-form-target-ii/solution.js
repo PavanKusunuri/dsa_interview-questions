@@ -1,4 +1,4 @@
-function minValidStringsLarge(words, target) {
+function minValidStrings(words, target) {
   const mod = 2147483647;
   const times = (a, b) => (((a * (b >>> 16)) % mod) * 65536 + a * (b & 65535)) % mod;
   const bases = [131542, 524287];
@@ -35,4 +35,4 @@ function minValidStringsLarge(words, target) {
   return dp[n];
 }
 
-module.exports = { minValidStringsLarge };
+module.exports = { minValidStrings };

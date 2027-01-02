@@ -1,4 +1,4 @@
-function minDeletionSizeIi(strs) {
+function minDeletionSize(strs) {
   let settled = new Array(strs.length - 1).fill(false);
   let deleted = 0;
   for (let c = 0; c < strs[0].length; c++) {
@@ -8,4 +8,4 @@ function minDeletionSizeIi(strs) {
   return deleted;
 }
 
-module.exports = { minDeletionSizeIi };
+module.exports = { minDeletionSize };

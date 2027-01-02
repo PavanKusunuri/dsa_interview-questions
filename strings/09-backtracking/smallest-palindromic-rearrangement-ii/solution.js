@@ -1,4 +1,4 @@
-function kthPalindromeRearrangement(s, k) {
+function smallestPalindrome(s, k) {
   const n = s.length;
   const half = n >> 1;
   const count = new Map();
@@ -42,4 +42,4 @@ function kthPalindromeRearrangement(s, k) {
   return built + middle + [...built].reverse().join('');
 }
 
-module.exports = { kthPalindromeRearrangement };
+module.exports = { smallestPalindrome };

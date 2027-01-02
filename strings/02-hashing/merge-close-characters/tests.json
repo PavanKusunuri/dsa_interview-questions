@@ -1,5 +1,5 @@
 {
-  "fn": "merge_close_characters",
+  "fn": "merge_characters",
   "cases": [
     [["abca", 3], "abc"],
     [["aabca", 2], "abca"],

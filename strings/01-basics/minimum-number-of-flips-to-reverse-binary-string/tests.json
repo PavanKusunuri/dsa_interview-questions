@@ -1,5 +1,5 @@
 {
-  "fn": "minimum_flips_to_reverse",
+  "fn": "minimum_flips",
   "cases": [
     [[7], 0],
     [[10], 4]

@@ -1,5 +1,5 @@
 {
-  "fn": "count_caesar_pairs",
+  "fn": "count_pairs",
   "cases": [
     [[["fusion", "layout"]], 1],
     [[["ab", "aa", "za", "aa"]], 2]

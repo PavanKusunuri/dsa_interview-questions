@@ -1,4 +1,4 @@
-function minCostEqualCharacters(s, cost) {
+function minCost(s, cost) {
   const total = new Map();
   let all = 0;
   for (let i = 0; i < s.length; i++) {
@@ -8,4 +8,4 @@ function minCostEqualCharacters(s, cost) {
   return all - Math.max(...total.values());
 }
 
-module.exports = { minCostEqualCharacters };
+module.exports = { minCost };

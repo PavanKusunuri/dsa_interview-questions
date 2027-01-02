@@ -1,4 +1,4 @@
-function countKConstraintQueries(s, k, queries) {
+function countKConstraintSubstrings(s, k, queries) {
   const count = [0, 0];
   const start = [];
   const prefix = [0];
@@ -21,4 +21,4 @@ function countKConstraintQueries(s, k, queries) {
   });
 }
 
-module.exports = { countKConstraintQueries };
+module.exports = { countKConstraintSubstrings };

@@ -1,4 +1,4 @@
-function maxActiveSectionsQueries(s, queries) {
+function maxActiveSectionsAfterTrade(s, queries) {
   const starts = [];
   const ends = [];
   const size = [];
@@ -44,4 +44,4 @@ function maxActiveSectionsQueries(s, queries) {
   });
 }
 
-module.exports = { maxActiveSectionsQueries };
+module.exports = { maxActiveSectionsAfterTrade };

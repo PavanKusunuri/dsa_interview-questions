@@ -1,4 +1,4 @@
-def binary_strings_no_11(n: int) -> list[str]:
+def binary_strings_no11(n: int) -> list[str]:
     result: list[str] = []
 
     def dfs(built: str) -> None:

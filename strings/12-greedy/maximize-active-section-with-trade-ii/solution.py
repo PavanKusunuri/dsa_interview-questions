@@ -1,7 +1,7 @@
 import re
 from bisect import bisect_left, bisect_right
 
-def max_active_sections_queries(s: str, queries: list[list[int]]) -> list[int]:
+def max_active_sections_after_trade(s: str, queries: list[list[int]]) -> list[int]:
     blocks = [m.span() for m in re.finditer(r"0+", s)]
     starts = [a for a, _ in blocks]
     ends = [b - 1 for _, b in blocks]

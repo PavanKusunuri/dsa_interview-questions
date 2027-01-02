@@ -1,4 +1,4 @@
-def longest_palindrome_concat_small(s: str, t: str) -> int:
+def longest_palindrome(s: str, t: str) -> int:
     def parts(w: str) -> set:
         return {w[i:j] for i in range(len(w) + 1) for j in range(i, len(w) + 1)}
 

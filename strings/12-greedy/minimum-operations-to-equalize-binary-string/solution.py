@@ -1,4 +1,4 @@
-def min_flip_operations(s: str, k: int) -> int:
+def min_operations(s: str, k: int) -> int:
     n, zeros = len(s), s.count("0")
     if not zeros:
         return 0

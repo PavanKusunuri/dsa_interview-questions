@@ -1,6 +1,6 @@
 import string
 
-class TinyUrl:
+class Codec:
     ALPHABET = string.digits + string.ascii_letters
     PREFIX = "http://tinyurl.com/"
 

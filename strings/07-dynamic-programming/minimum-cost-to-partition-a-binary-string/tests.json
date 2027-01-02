@@ -1,5 +1,5 @@
 {
-  "fn": "min_partition_cost",
+  "fn": "min_cost",
   "cases": [
     [["1010", 2, 1], 6],
     [["1010", 3, 10], 12],

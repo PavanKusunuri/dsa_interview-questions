@@ -1,5 +1,5 @@
 {
-  "fn": "remove_duplicates_k",
+  "fn": "remove_duplicates",
   "cases": [
     [["abcd", 2], "abcd"],
     [["deeedbbcccbdaa", 3], "aa"],

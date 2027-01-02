@@ -1,4 +1,4 @@
-function countCaesarPairs(words) {
+function countPairs(words) {
   const seen = new Map();
   let total = 0;
   for (const w of words) {
@@ -9,4 +9,4 @@ function countCaesarPairs(words) {
   return total;
 }
 
-module.exports = { countCaesarPairs };
+module.exports = { countPairs };

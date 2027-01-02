@@ -1,6 +1,6 @@
 from heapq import heappop, heappush
 
-def maximum_score_after_swaps(nums: list[int], s: str) -> int:
+def maximum_score(nums: list[int], s: str) -> int:
     heap: list[int] = []
     total = 0
     for value, c in zip(nums, s):

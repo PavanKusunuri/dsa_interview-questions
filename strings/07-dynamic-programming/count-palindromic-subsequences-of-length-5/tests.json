@@ -1,5 +1,5 @@
 {
-  "fn": "count_palindromes_of_length_five",
+  "fn": "count_palindromes",
   "cases": [
     [["103301"], 2],
     [["0000000"], 21],

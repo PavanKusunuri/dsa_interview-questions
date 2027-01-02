@@ -1,24 +1,25 @@
 import re
 
-def str2tree(s: str) -> list:
+class TreeNode:
+    def __init__(self, val: int = 0, left: "TreeNode | None" = None, right: "TreeNode | None" = None):
+        self.val, self.left, self.right = val, left, right
+
+
+def str2tree(s: str) -> "TreeNode | None":
     stack: list = []
     root = None
     for token in re.findall(r"-?\d+|\)", s):
         if token == ")":
             stack.pop()
             continue
-        node = [int(token), None, None]
+        node = TreeNode(int(token))
         if stack:
             parent = stack[-1]
-            parent[1 if parent[1] is None else 2] = node
+            if parent.left:
+                parent.right = node
+            else:
+                parent.left = node
         else:
             root = node
         stack.append(node)
-    result, queue = [], [root]
-    for node in queue:
-        result.append(node[0] if node else None)
-        if node:
-            queue.extend(node[1:])
-    while result and result[-1] is None:
-        result.pop()
-    return result
+    return root

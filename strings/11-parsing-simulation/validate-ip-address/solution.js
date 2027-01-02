@@ -1,4 +1,4 @@
-function validIpAddress(query) {
+function validIPAddress(query) {
   const v4 = query.split('.');
   if (v4.length === 4 && v4.every((p) => /^(0|[1-9]\d{0,2})$/.test(p) && Number(p) <= 255)) {
     return 'IPv4';
@@ -8,4 +8,4 @@ function validIpAddress(query) {
   return 'Neither';
 }
 
-module.exports = { validIpAddress };
+module.exports = { validIPAddress };

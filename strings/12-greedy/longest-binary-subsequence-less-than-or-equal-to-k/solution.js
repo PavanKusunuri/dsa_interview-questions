@@ -1,4 +1,4 @@
-function longestSubsequenceAtMostK(s, k) {
+function longestSubsequence(s, k) {
   let value = 0;
   let length = 0;
   for (let i = s.length - 1; i >= 0; i--) {
@@ -11,4 +11,4 @@ function longestSubsequenceAtMostK(s, k) {
   return length;
 }
 
-module.exports = { longestSubsequenceAtMostK };
+module.exports = { longestSubsequence };

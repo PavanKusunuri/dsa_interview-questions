@@ -1,4 +1,4 @@
-function countKSubsequencesMaxBeauty(s, k) {
+function countKSubsequencesWithMaxBeauty(s, k) {
   const mod = 1000000007n;
   const count = {};
   for (const c of s) count[c] = (count[c] ?? 0) + 1;
@@ -15,4 +15,4 @@ function countKSubsequencesMaxBeauty(s, k) {
   return Number(result % mod);
 }
 
-module.exports = { countKSubsequencesMaxBeauty };
+module.exports = { countKSubsequencesWithMaxBeauty };

@@ -1,5 +1,5 @@
 {
-  "fn": "max_distinct_starts",
+  "fn": "max_distinct",
   "cases": [
     [["abab"], 2],
     [["abcd"], 4],

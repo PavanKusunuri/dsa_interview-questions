@@ -1,5 +1,5 @@
 {
-  "fn": "is_balanced_digits",
+  "fn": "is_balanced",
   "cases": [
     [["1234"], false],
     [["24123"], true]

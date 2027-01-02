@@ -1,5 +1,5 @@
 {
-  "fn": "reformat_the_string",
+  "fn": "reformat",
   "cases": [
     [["a0b1c2"], "a0b1c2"],
     [["leetcode"], ""],

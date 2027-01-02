@@ -1,4 +1,4 @@
-def number_of_dominant_substrings(s: str) -> int:
+def number_of_substrings(s: str) -> int:
     n = len(s)
     zeros = [i for i, c in enumerate(s) if c == "0"] + [n]
     total = first = 0

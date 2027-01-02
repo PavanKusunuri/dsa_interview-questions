@@ -1,2 +1,2 @@
-def max_distinct_starts(s: str) -> int:
+def max_distinct(s: str) -> int:
     return len(set(s))

@@ -1,4 +1,4 @@
-def palindrome_partition_iii(s: str, k: int) -> int:
+def palindrome_partition(s: str, k: int) -> int:
     n = len(s)
     cost = [[0] * n for _ in range(n)]
     for i in range(n - 1, -1, -1):

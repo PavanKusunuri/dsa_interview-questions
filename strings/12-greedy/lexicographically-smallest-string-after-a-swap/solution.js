@@ -1,4 +1,4 @@
-function getSmallestBySwap(s) {
+function getSmallestString(s) {
   for (let i = 0; i + 1 < s.length; i++) {
     const a = Number(s[i]);
     const b = Number(s[i + 1]);
@@ -7,4 +7,4 @@ function getSmallestBySwap(s) {
   return s;
 }
 
-module.exports = { getSmallestBySwap };
+module.exports = { getSmallestString };

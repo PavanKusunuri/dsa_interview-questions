@@ -1,4 +1,4 @@
-def find_dfs_palindromes(parent: list[int], s: str) -> list[bool]:
+def find_answer(parent: list[int], s: str) -> list[bool]:
     n = len(parent)
     children = [[] for _ in range(n)]
     for i in range(1, n):

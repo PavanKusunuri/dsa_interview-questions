@@ -1,6 +1,6 @@
 from itertools import groupby
 
-def possible_originals(word: str, k: int) -> int:
+def possible_string_count(word: str, k: int) -> int:
     mod = 10**9 + 7
     runs = [sum(1 for _ in g) for _, g in groupby(word)]
     total = 1

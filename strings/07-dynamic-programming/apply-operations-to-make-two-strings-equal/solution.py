@@ -1,4 +1,4 @@
-def min_operations_to_equal(s1: str, s2: str, x: int) -> int:
+def min_operations(s1: str, s2: str, x: int) -> int:
     where = [i for i, (a, b) in enumerate(zip(s1, s2)) if a != b]
     m = len(where)
     if m % 2:

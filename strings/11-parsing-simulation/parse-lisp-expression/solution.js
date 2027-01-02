@@ -1,4 +1,4 @@
-function evaluateLisp(expression) {
+function evaluate(expression) {
   const tokens = expression.match(/\(|\)|[^\s()]+/g);
   let pos = 0;
   const parse = () => {
@@ -20,4 +20,4 @@ function evaluateLisp(expression) {
   return run(parse(), Object.create(null));
 }
 
-module.exports = { evaluateLisp };
+module.exports = { evaluate };

@@ -1,4 +1,4 @@
-def count_equal_012(s: str) -> int:
+def count_equal012(s: str) -> int:
     count = [0, 0, 0]
     seen = {(0, 0): 1}
     total = 0

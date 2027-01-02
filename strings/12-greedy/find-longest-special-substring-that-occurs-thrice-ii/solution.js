@@ -1,4 +1,4 @@
-function maximumLengthThrice(s) {
+function maximumLength(s) {
   const runs = new Map();
   for (let i = 0, j = 0; i < s.length; i = j) {
     while (s[j] === s[i]) j++;
@@ -12,4 +12,4 @@ function maximumLengthThrice(s) {
   return best > 0 ? best : -1;
 }
 
-module.exports = { maximumLengthThrice };
+module.exports = { maximumLength };

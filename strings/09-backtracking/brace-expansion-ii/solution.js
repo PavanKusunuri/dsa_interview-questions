@@ -1,4 +1,4 @@
-function braceExpansionIi(expression) {
+function braceExpansionII(expression) {
   let pos = 0;
   const peek = () => expression[pos] ?? '}';
   const expr = () => {
@@ -25,4 +25,4 @@ function braceExpansionIi(expression) {
   return [...expr()].sort();
 }
 
-module.exports = { braceExpansionIi };
+module.exports = { braceExpansionII };

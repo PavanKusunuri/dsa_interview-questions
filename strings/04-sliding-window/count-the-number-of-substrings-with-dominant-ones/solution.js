@@ -1,4 +1,4 @@
-function numberOfDominantSubstrings(s) {
+function numberOfSubstrings(s) {
   const n = s.length;
   const zeros = [];
   for (let i = 0; i < n; i++) if (s[i] === '0') zeros.push(i);
@@ -17,4 +17,4 @@ function numberOfDominantSubstrings(s) {
   return total;
 }
 
-module.exports = { numberOfDominantSubstrings };
+module.exports = { numberOfSubstrings };

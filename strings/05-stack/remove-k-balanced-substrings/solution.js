@@ -1,4 +1,4 @@
-function removeKBalanced(s, k) {
+function removeSubstring(s, k) {
   const stack = [];
   for (const c of s) {
     let top = stack[stack.length - 1];
@@ -14,4 +14,4 @@ function removeKBalanced(s, k) {
   return stack.map(([c, n]) => c.repeat(n)).join('');
 }
 
-module.exports = { removeKBalanced };
+module.exports = { removeSubstring };

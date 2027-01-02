@@ -48,4 +48,4 @@ function roundTripBst(values) {
   return levelOrder(deserialize(serialize(build(values))));
 }
 
-module.exports = { roundTripBst };
+module.exports = { roundTripBst, serialize, deserialize };

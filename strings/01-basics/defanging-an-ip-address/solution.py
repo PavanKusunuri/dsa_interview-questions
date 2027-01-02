@@ -1,2 +1,2 @@
-def defang_ip_addr(address: str) -> str:
+def defang_i_paddr(address: str) -> str:
     return address.replace(".", "[.]")

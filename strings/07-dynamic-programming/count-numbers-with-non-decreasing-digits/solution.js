@@ -1,4 +1,4 @@
-function countNonDecreasingNumbers(l, r, b) {
+function countNumbers(l, r, b) {
   const choose = (n, k) => {
     let result = 1n;
     for (let i = 0; i < Math.min(k, n - k); i++) result = (result * BigInt(n - i)) / BigInt(i + 1);
@@ -19,4 +19,4 @@ function countNonDecreasingNumbers(l, r, b) {
   return Number((upto(BigInt(r)) - upto(BigInt(l) - 1n)) % 1000000007n);
 }
 
-module.exports = { countNonDecreasingNumbers };
+module.exports = { countNumbers };

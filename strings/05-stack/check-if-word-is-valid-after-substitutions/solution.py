@@ -1,4 +1,4 @@
-def is_valid_abc(s: str) -> bool:
+def is_valid(s: str) -> bool:
     stack = []
     for c in s:
         if c == "c":

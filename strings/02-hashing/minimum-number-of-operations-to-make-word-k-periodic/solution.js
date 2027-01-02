@@ -1,4 +1,4 @@
-function minimumOperationsKPeriodic(word, k) {
+function minimumOperationsToMakeKPeriodic(word, k) {
   const count = new Map();
   let best = 0;
   for (let i = 0; i < word.length; i += k) {
@@ -9,4 +9,4 @@ function minimumOperationsKPeriodic(word, k) {
   return word.length / k - best;
 }
 
-module.exports = { minimumOperationsKPeriodic };
+module.exports = { minimumOperationsToMakeKPeriodic };

@@ -1,4 +1,4 @@
-function twoLetterCardScore(deck, x) {
+function score(deck, x) {
   const first = new Map();
   const second = new Map();
   let both = 0;
@@ -21,4 +21,4 @@ function twoLetterCardScore(deck, x) {
   return best;
 }
 
-module.exports = { twoLetterCardScore };
+module.exports = { score };

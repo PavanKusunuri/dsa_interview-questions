@@ -1,5 +1,5 @@
 {
-  "fn": "valid_substring_count_large",
+  "fn": "valid_substring_count",
   "cases": [
     [["bcca", "abc"], 1],
     [["abcabc", "abc"], 10],

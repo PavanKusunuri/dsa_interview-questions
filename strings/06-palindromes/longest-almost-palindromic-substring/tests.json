@@ -1,5 +1,5 @@
 {
-  "fn": "longest_almost_palindrome",
+  "fn": "almost_palindromic",
   "cases": [
     [["abca"], 4],
     [["abba"], 4],

@@ -1,4 +1,4 @@
-function minimumDeletionsKSpecial(word, k) {
+function minimumDeletions(word, k) {
   const count = {};
   for (const c of word) count[c] = (count[c] ?? 0) + 1;
   const freq = Object.values(count);
@@ -7,4 +7,4 @@ function minimumDeletionsKSpecial(word, k) {
   );
 }
 
-module.exports = { minimumDeletionsKSpecial };
+module.exports = { minimumDeletions };

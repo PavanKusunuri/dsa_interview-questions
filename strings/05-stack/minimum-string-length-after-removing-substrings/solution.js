@@ -1,4 +1,4 @@
-function minLengthAfterRemoval(s) {
+function minLength(s) {
   const stack = [];
   for (const c of s) {
     const pair = stack[stack.length - 1] + c;
@@ -8,4 +8,4 @@ function minLengthAfterRemoval(s) {
   return stack.length;
 }
 
-module.exports = { minLengthAfterRemoval };
+module.exports = { minLength };

@@ -1,5 +1,5 @@
 {
-  "fn": "find_all_concatenated_words",
+  "fn": "find_all_concatenated_words_in_a_dict",
   "compare": "unordered",
   "cases": [
     [[["cat", "cats", "catsdogcats", "dog", "dogcatsdog", "hippopotamuses", "rat", "ratcatdogcat"]], ["catsdogcats", "dogcatsdog", "ratcatdogcat"]],

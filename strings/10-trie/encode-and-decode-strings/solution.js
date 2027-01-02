@@ -15,4 +15,8 @@ class Codec {
   }
 }
 
-module.exports = { Codec };
+// LeetCode's JavaScript shape is a pair of functions
+const encode = (strs) => new Codec().encode(strs);
+const decode = (data) => new Codec().decode(data);
+
+module.exports = { Codec, encode, decode };

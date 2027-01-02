@@ -1,4 +1,4 @@
-function reformatTheString(s) {
+function reformat(s) {
   const letters = s.match(/[a-z]/g) ?? [];
   const digits = s.match(/\d/g) ?? [];
   if (Math.abs(letters.length - digits.length) > 1) return '';
@@ -6,4 +6,4 @@ function reformatTheString(s) {
   return first.map((c, i) => c + (second[i] ?? '')).join('');
 }
 
-module.exports = { reformatTheString };
+module.exports = { reformat };

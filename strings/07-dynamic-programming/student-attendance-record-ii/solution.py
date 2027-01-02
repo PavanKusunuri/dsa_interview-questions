@@ -1,4 +1,4 @@
-def check_record_count(n: int) -> int:
+def check_record(n: int) -> int:
     mod = 1_000_000_007
     state = [[1, 0, 0], [0, 0, 0]]
     for _ in range(n):

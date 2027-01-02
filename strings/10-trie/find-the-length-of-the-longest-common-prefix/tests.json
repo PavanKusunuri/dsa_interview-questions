@@ -1,5 +1,5 @@
 {
-  "fn": "longest_common_prefix_length",
+  "fn": "longest_common_prefix",
   "cases": [
     [[[1, 10, 100], [1000]], 3],
     [[[1, 2, 3], [4, 4, 4]], 0]

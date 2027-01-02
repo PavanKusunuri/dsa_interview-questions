@@ -1,5 +1,5 @@
-function findLusLengthPair(a, b) {
+function findLUSlength(a, b) {
   return a === b ? -1 : Math.max(a.length, b.length);
 }
 
-module.exports = { findLusLengthPair };
+module.exports = { findLUSlength };

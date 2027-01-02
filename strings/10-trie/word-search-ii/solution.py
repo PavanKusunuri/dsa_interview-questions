@@ -1,4 +1,4 @@
-def find_words_in_board(board: list[list[str]], words: list[str]) -> list[str]:
+def find_words(board: list[list[str]], words: list[str]) -> list[str]:
     root: dict = {}
     for word in words:
         node = root

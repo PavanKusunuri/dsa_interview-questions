@@ -1,5 +1,5 @@
 {
-  "fn": "sort_vowels_by_frequency",
+  "fn": "sort_vowels",
   "cases": [
     [["leetcode"], "leetcedo"],
     [["aeiaaioooa"], "aaaaoooiie"],

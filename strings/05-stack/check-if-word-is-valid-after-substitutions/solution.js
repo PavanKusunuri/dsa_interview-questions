@@ -1,4 +1,4 @@
-function isValidAbc(s) {
+function isValid(s) {
   const stack = [];
   for (const c of s) {
     if (c === 'c') {
@@ -8,4 +8,4 @@ function isValidAbc(s) {
   return stack.length === 0;
 }
 
-module.exports = { isValidAbc };
+module.exports = { isValid };

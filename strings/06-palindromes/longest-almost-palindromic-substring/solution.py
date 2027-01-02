@@ -1,4 +1,4 @@
-def longest_almost_palindrome(s: str) -> int:
+def almost_palindromic(s: str) -> int:
     n = len(s)
 
     def expand(left: int, right: int) -> tuple[int, int]:

@@ -1,4 +1,4 @@
-function countPalindromesOfLengthFive(s) {
+function countPalindromes(s) {
   const mod = 1000000007;
   const digits = [...s].map(Number);
   const rightOne = new Array(10).fill(0);
@@ -25,4 +25,4 @@ function countPalindromesOfLengthFive(s) {
   return total;
 }
 
-module.exports = { countPalindromesOfLengthFive };
+module.exports = { countPalindromes };

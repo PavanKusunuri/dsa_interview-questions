@@ -1,4 +1,4 @@
-def longest_palindromic_path(n: int, edges: list[list[int]], label: str) -> int:
+def max_len(n: int, edges: list[list[int]], label: str) -> int:
     graph = [[] for _ in range(n)]
     for a, b in edges:
         graph[a].append(b)

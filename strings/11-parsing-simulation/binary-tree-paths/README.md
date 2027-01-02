@@ -15,7 +15,7 @@ output: ["1->2->5", "1->3"]
 
 ## Approach
 
-DFS carrying the path so far; record it at leaves. In the level-order array used here, children are assigned in order to non-null nodes.
+DFS carrying the path so far; record it at leaves.
 
 ## Complexity
 

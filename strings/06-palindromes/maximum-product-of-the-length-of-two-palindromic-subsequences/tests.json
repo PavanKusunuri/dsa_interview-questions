@@ -1,5 +1,5 @@
 {
-  "fn": "max_palindrome_product",
+  "fn": "max_product",
   "cases": [
     [["leetcodecom"], 9],
     [["bb"], 1],

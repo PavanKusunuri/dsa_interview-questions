@@ -1,4 +1,4 @@
-def longest_word_buildable(words: list[str]) -> str:
+def longest_word(words: list[str]) -> str:
     built, best = {""}, ""
     for word in sorted(words):
         if word[:-1] in built:

@@ -1,4 +1,4 @@
-def min_swaps_alternating(s: str) -> int:
+def min_swaps(s: str) -> int:
     ones = s.count("1")
     zeros = len(s) - ones
     if abs(ones - zeros) > 1:

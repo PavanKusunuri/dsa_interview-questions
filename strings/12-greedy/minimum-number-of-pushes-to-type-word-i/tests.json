@@ -1,5 +1,5 @@
 {
-  "fn": "minimum_pushes_distinct",
+  "fn": "minimum_pushes",
   "cases": [
     [["abcde"], 5],
     [["xycdefghij"], 12]

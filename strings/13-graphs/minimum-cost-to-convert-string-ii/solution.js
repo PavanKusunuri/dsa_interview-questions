@@ -1,4 +1,4 @@
-function minimumCostConvertStrings(source, target, original, changed, cost) {
+function minimumCost(source, target, original, changed, cost) {
   const ids = new Map();
   for (const word of [...original, ...changed]) if (!ids.has(word)) ids.set(word, ids.size);
   const m = ids.size;
@@ -32,4 +32,4 @@ function minimumCostConvertStrings(source, target, original, changed, cost) {
   return dp[n] === Infinity ? -1 : dp[n];
 }
 
-module.exports = { minimumCostConvertStrings };
+module.exports = { minimumCost };

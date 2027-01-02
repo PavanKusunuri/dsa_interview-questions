@@ -1,4 +1,4 @@
-def min_operations_boxes(boxes: str) -> list[int]:
+def min_operations(boxes: str) -> list[int]:
     n = len(boxes)
     result = [0] * n
     for order in (range(n), range(n - 1, -1, -1)):

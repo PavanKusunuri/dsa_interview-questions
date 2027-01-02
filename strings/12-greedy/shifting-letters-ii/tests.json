@@ -1,5 +1,5 @@
 {
-  "fn": "shifting_letters_ii",
+  "fn": "shifting_letters",
   "cases": [
     [["abc", [[0, 1, 0], [1, 2, 1], [0, 2, 1]]], "ace"],
     [["dztz", [[0, 0, 0], [1, 1, 1]]], "catz"]

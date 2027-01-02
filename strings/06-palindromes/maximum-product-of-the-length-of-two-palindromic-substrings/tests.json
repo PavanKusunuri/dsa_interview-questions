@@ -1,5 +1,5 @@
 {
-  "fn": "max_product_two_palindromes",
+  "fn": "max_product",
   "cases": [
     [["ababbb"], 9],
     [["zaaaxbbby"], 9],

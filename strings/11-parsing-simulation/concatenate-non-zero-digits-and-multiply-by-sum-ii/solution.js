@@ -1,4 +1,4 @@
-function sumAndMultiplyQueries(s, queries) {
+function sumAndMultiply(s, queries) {
   const mod = 1000000007;
   const times = (a, b) => (((a * (b >>> 15)) % mod) * 32768 + a * (b & 32767)) % mod;
   const value = [0];
@@ -18,4 +18,4 @@ function sumAndMultiplyQueries(s, queries) {
   });
 }
 
-module.exports = { sumAndMultiplyQueries };
+module.exports = { sumAndMultiply };

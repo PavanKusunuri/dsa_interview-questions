@@ -1,5 +1,5 @@
 {
-  "fn": "maximum_length_thrice",
+  "fn": "maximum_length",
   "cases": [
     [["aaaa"], 2],
     [["abcdef"], -1],

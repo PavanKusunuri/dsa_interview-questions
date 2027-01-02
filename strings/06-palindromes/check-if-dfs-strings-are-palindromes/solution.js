@@ -1,4 +1,4 @@
-function findDfsPalindromes(parent, s) {
+function findAnswer(parent, s) {
   const n = parent.length;
   const children = Array.from({ length: n }, () => []);
   for (let i = 1; i < n; i++) children[parent[i]].push(i);
@@ -31,4 +31,4 @@ function findDfsPalindromes(parent, s) {
   return start.map((from, x) => radius[from + end[x]] >= end[x] - from);
 }
 
-module.exports = { findDfsPalindromes };
+module.exports = { findAnswer };

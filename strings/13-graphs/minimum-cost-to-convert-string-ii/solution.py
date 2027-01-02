@@ -1,4 +1,4 @@
-def minimum_cost_convert_strings(source: str, target: str, original: list[str], changed: list[str],
+def minimum_cost(source: str, target: str, original: list[str], changed: list[str],
                                  cost: list[int]) -> int:
     ids: dict[str, int] = {}
     for word in original + changed:

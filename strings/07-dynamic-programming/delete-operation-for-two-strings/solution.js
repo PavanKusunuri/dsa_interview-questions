@@ -1,4 +1,4 @@
-function minDeleteSteps(word1, word2) {
+function minDistance(word1, word2) {
   const row = new Array(word2.length + 1).fill(0);
   for (const a of word1) {
     let diagonal = 0;
@@ -11,4 +11,4 @@ function minDeleteSteps(word1, word2) {
   return word1.length + word2.length - 2 * row[word2.length];
 }
 
-module.exports = { minDeleteSteps };
+module.exports = { minDistance };

@@ -1,4 +1,4 @@
-function maxDifferenceSubstring(s, k) {
+function maxDifference(s, k) {
   const n = s.length;
   let best = -Infinity;
   for (const a of '01234') {
@@ -23,4 +23,4 @@ function maxDifferenceSubstring(s, k) {
   return best;
 }
 
-module.exports = { maxDifferenceSubstring };
+module.exports = { maxDifference };

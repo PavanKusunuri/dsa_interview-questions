@@ -1,4 +1,4 @@
-function minimumStepsToGroup(s) {
+function minimumSteps(s) {
   let ones = 0;
   let steps = 0;
   for (const c of s) {
@@ -8,4 +8,4 @@ function minimumStepsToGroup(s) {
   return steps;
 }
 
-module.exports = { minimumStepsToGroup };
+module.exports = { minimumSteps };

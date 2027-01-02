@@ -1,5 +1,5 @@
 {
-  "fn": "min_flip_operations",
+  "fn": "min_operations",
   "cases": [
     [["110", 1], 1],
     [["0101", 3], 2],

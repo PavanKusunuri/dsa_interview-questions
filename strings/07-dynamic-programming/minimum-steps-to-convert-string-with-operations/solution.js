@@ -1,4 +1,4 @@
-function minConversionOperations(word1, word2) {
+function minOperations(word1, word2) {
   const n = word1.length;
   const cost = (from, to, reversed) => {
     const pending = new Map();
@@ -25,4 +25,4 @@ function minConversionOperations(word1, word2) {
   return dp[n];
 }
 
-module.exports = { minConversionOperations };
+module.exports = { minOperations };

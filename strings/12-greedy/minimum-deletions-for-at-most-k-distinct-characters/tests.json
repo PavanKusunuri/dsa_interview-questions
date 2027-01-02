@@ -1,5 +1,5 @@
 {
-  "fn": "min_deletion_for_distinct",
+  "fn": "min_deletion",
   "cases": [
     [["abc", 2], 1],
     [["aabb", 2], 0],

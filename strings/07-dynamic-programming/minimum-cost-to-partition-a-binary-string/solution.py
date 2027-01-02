@@ -1,4 +1,4 @@
-def min_partition_cost(s: str, enc_cost: int, flat_cost: int) -> int:
+def min_cost(s: str, enc_cost: int, flat_cost: int) -> int:
     ones = [0]
     for c in s:
         ones.append(ones[-1] + (c == "1"))

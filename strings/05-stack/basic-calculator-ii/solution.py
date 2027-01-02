@@ -1,4 +1,4 @@
-def calculate_ii(s: str) -> int:
+def calculate(s: str) -> int:
     stack, number, operator = [], 0, "+"
     for i, c in enumerate(s):
         if c.isdigit():

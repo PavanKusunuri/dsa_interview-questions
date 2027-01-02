@@ -1,4 +1,4 @@
-function minimumOperationsSpecial(num) {
+function minimumOperations(num) {
   const n = num.length;
   let best = n - (num.includes('0') ? 1 : 0);
   for (const [first, second] of ['00', '25', '50', '75']) {
@@ -9,4 +9,4 @@ function minimumOperationsSpecial(num) {
   return best;
 }
 
-module.exports = { minimumOperationsSpecial };
+module.exports = { minimumOperations };

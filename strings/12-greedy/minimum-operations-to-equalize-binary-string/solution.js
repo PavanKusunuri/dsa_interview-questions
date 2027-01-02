@@ -1,4 +1,4 @@
-function minFlipOperations(s, k) {
+function minOperations(s, k) {
   const n = s.length;
   const zeros = n - (s.split('1').length - 1);
   if (!zeros) return 0;
@@ -11,4 +11,4 @@ function minFlipOperations(s, k) {
   return -1;
 }
 
-module.exports = { minFlipOperations };
+module.exports = { minOperations };

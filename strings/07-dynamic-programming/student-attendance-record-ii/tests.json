@@ -1,5 +1,5 @@
 {
-  "fn": "check_record_count",
+  "fn": "check_record",
   "cases": [
     [[2], 8],
     [[1], 3],

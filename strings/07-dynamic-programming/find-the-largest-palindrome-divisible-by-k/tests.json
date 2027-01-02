@@ -1,5 +1,5 @@
 {
-  "fn": "largest_k_palindrome",
+  "fn": "largest_palindrome",
   "cases": [
     [[3, 5], "595"],
     [[1, 4], "8"],

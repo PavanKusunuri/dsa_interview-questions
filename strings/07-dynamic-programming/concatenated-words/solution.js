@@ -1,4 +1,4 @@
-function findAllConcatenatedWords(words) {
+function findAllConcatenatedWordsInADict(words) {
   const dictionary = new Set(words);
   return words.filter((word) => {
     const n = word.length;
@@ -12,4 +12,4 @@ function findAllConcatenatedWords(words) {
   });
 }
 
-module.exports = { findAllConcatenatedWords };
+module.exports = { findAllConcatenatedWordsInADict };

@@ -1,4 +1,4 @@
-def is_wildcard_match(s: str, p: str) -> bool:
+def is_match(s: str, p: str) -> bool:
     i = j = mark = 0
     star = -1
     while i < len(s):

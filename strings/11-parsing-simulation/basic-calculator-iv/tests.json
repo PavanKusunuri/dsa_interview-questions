@@ -1,5 +1,6 @@
 {
   "fn": "basic_calculator_iv",
+  "js": "basicCalculatorIV",
   "cases": [
     [["e + 8 - a + 5", ["e"], [1]], ["-1*a", "14"]],
     [["e - 8 + temperature - pressure", ["e", "temperature"], [1, 12]], ["-1*pressure", "5"]],

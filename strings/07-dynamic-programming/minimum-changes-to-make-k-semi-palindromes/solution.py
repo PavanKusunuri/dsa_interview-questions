@@ -1,4 +1,4 @@
-def minimum_changes_semi_palindromes(s: str, k: int) -> int:
+def minimum_changes(s: str, k: int) -> int:
     n = len(s)
 
     def cost(i: int, j: int) -> int:

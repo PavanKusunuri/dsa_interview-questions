@@ -1,5 +1,5 @@
-function defangIpAddr(address) {
+function defangIPaddr(address) {
   return address.split('.').join('[.]');
 }
 
-module.exports = { defangIpAddr };
+module.exports = { defangIPaddr };

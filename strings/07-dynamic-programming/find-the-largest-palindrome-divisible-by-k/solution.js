@@ -1,4 +1,4 @@
-function largestKPalindrome(n, k) {
+function largestPalindrome(n, k) {
   const half = Math.ceil(n / 2);
   const power = new Array(n).fill(1 % k);
   for (let i = 1; i < n; i++) power[i] = (power[i - 1] * 10) % k;
@@ -24,4 +24,4 @@ function largestKPalindrome(n, k) {
   return digits.join('') + digits.slice(0, Math.floor(n / 2)).reverse().join('');
 }
 
-module.exports = { largestKPalindrome };
+module.exports = { largestPalindrome };

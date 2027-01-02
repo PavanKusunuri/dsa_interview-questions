@@ -1,4 +1,4 @@
-def num_decodings_wildcard(s: str) -> int:
+def num_decodings(s: str) -> int:
     mod = 1_000_000_007
 
     def single(c: str) -> int:

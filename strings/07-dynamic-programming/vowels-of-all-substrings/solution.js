@@ -1,4 +1,4 @@
-function countVowelsAllSubstrings(word) {
+function countVowels(word) {
   const n = word.length;
   let total = 0;
   for (let i = 0; i < n; i++) {
@@ -7,4 +7,4 @@ function countVowelsAllSubstrings(word) {
   return total;
 }
 
-module.exports = { countVowelsAllSubstrings };
+module.exports = { countVowels };

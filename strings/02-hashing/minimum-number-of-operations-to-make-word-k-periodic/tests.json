@@ -1,5 +1,5 @@
 {
-  "fn": "minimum_operations_k_periodic",
+  "fn": "minimum_operations_to_make_k_periodic",
   "cases": [
     [["leetcodeleet", 4], 1],
     [["leetcoleet", 2], 3]

@@ -1,5 +1,5 @@
 {
-  "fn": "remove_adjacent_duplicates",
+  "fn": "remove_duplicates",
   "cases": [
     [["abbaca"], "ca"],
     [["azxxzy"], "ay"],

@@ -1,5 +1,5 @@
 {
-  "fn": "signal_color",
+  "fn": "traffic_signal",
   "cases": [
     [[60], "Red"],
     [[5], "Invalid"],

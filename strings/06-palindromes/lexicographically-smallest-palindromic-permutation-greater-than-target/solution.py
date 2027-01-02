@@ -1,6 +1,6 @@
 from collections import Counter
 
-def lex_greater_palindrome(s: str, target: str) -> str:
+def lex_palindromic_permutation(s: str, target: str) -> str:
     count = Counter(s)
     odd = [c for c in count if count[c] % 2]
     if len(odd) > 1:

@@ -1,4 +1,4 @@
-function numberOfWaysToTransform(s, t, k) {
+function numberOfWays(s, t, k) {
   const mod = 1000000007n;
   const n = s.length;
   const fail = new Array(n).fill(0);
@@ -35,4 +35,4 @@ function numberOfWaysToTransform(s, t, k) {
   return Number((zero * home + other * away) % mod);
 }
 
-module.exports = { numberOfWaysToTransform };
+module.exports = { numberOfWays };

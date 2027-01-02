@@ -1,4 +1,4 @@
-def are_sentences_similar_insert(sentence1: str, sentence2: str) -> bool:
+def are_sentences_similar(sentence1: str, sentence2: str) -> bool:
     a, b = sorted((sentence1.split(), sentence2.split()), key=len)
     front = 0
     while front < len(a) and a[front] == b[front]:

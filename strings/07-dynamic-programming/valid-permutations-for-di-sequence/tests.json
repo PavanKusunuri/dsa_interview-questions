@@ -1,5 +1,6 @@
 {
   "fn": "num_perms_di_sequence",
+  "js": "numPermsDISequence",
   "cases": [
     [["DID"], 5],
     [["D"], 1],

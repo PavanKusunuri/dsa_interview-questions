@@ -1,4 +1,4 @@
-def count_palindromes_of_length_five(s: str) -> int:
+def count_palindromes(s: str) -> int:
     mod = 10**9 + 7
     digits = [int(c) for c in s]
     right_one = [0] * 10

@@ -1,5 +1,5 @@
 {
-  "fn": "max_value_insert",
+  "fn": "max_value",
   "cases": [
     [["99", 9], "999"],
     [["-13", 2], "-123"],

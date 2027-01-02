@@ -1,4 +1,4 @@
-function longestPalindromeConcatSmall(s, t) {
+function longestPalindrome(s, t) {
   const parts = (w) => {
     const out = new Set(['']);
     for (let i = 0; i < w.length; i++) for (let j = i + 1; j <= w.length; j++) out.add(w.slice(i, j));
@@ -15,4 +15,4 @@ function longestPalindromeConcatSmall(s, t) {
   return best;
 }
 
-module.exports = { longestPalindromeConcatSmall };
+module.exports = { longestPalindrome };

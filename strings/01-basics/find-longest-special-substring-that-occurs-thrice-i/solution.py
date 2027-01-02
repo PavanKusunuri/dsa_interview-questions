@@ -1,6 +1,6 @@
 from collections import Counter
 
-def maximum_length_thrice_small(s: str) -> int:
+def maximum_length(s: str) -> int:
     count = Counter()
     for i, c in enumerate(s):
         j = i

@@ -1,4 +1,4 @@
-function longestPalindromeAfterShifts(s, k) {
+function longestPalindromicSubsequence(s, k) {
   const n = s.length;
   const zero = new Array(k + 1).fill(0);
   let below = Array.from({ length: n + 1 }, () => zero);
@@ -18,4 +18,4 @@ function longestPalindromeAfterShifts(s, k) {
   return below[n - 1][k];
 }
 
-module.exports = { longestPalindromeAfterShifts };
+module.exports = { longestPalindromicSubsequence };

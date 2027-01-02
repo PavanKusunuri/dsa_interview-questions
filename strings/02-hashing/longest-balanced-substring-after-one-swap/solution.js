@@ -1,4 +1,4 @@
-function longestBalancedWithSwap(s) {
+function longestBalanced(s) {
   const ones = s.split('1').length - 1;
   const zeros = s.length - ones;
   const positions = new Map([[0, [0]]]);
@@ -25,4 +25,4 @@ function longestBalancedWithSwap(s) {
   return best;
 }
 
-module.exports = { longestBalancedWithSwap };
+module.exports = { longestBalanced };

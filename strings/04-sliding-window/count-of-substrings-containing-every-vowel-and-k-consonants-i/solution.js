@@ -1,4 +1,4 @@
-function countOfSubstringsSmall(word, k) {
+function countOfSubstrings(word, k) {
   let total = 0;
   for (let i = 0; i < word.length; i++) {
     const vowels = new Set();
@@ -12,4 +12,4 @@ function countOfSubstringsSmall(word, k) {
   return total;
 }
 
-module.exports = { countOfSubstringsSmall };
+module.exports = { countOfSubstrings };

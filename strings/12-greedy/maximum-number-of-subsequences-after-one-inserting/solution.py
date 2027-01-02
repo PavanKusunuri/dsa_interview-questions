@@ -1,4 +1,4 @@
-def number_of_lct_subsequences(s: str) -> int:
+def num_of_subsequences(s: str) -> int:
     total_t = s.count("T")
     l = lc = lct = ct = c_after = 0
     best_gap = 0

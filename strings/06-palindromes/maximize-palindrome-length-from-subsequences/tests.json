@@ -1,5 +1,5 @@
 {
-  "fn": "longest_palindrome_two",
+  "fn": "longest_palindrome",
   "cases": [
     [["cacb", "cbba"], 5],
     [["ab", "ab"], 3],

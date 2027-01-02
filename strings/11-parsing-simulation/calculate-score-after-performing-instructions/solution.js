@@ -1,4 +1,4 @@
-function calculateInstructionScore(instructions, values) {
+function calculateScore(instructions, values) {
   const seen = new Set();
   let i = 0;
   let score = 0;
@@ -10,4 +10,4 @@ function calculateInstructionScore(instructions, values) {
   return score;
 }
 
-module.exports = { calculateInstructionScore };
+module.exports = { calculateScore };

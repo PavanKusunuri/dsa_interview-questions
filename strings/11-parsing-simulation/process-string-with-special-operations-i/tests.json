@@ -1,5 +1,5 @@
 {
-  "fn": "process_str_small",
+  "fn": "process_str",
   "cases": [
     [["a#b%*"], "ba"],
     [["z*#"], ""]

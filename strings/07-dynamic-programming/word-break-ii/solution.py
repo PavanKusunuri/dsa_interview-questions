@@ -1,6 +1,6 @@
 from functools import lru_cache
 
-def word_break_sentences(s: str, word_dict: list[str]) -> list[str]:
+def word_break(s: str, word_dict: list[str]) -> list[str]:
     words = set(word_dict)
 
     @lru_cache(maxsize=None)

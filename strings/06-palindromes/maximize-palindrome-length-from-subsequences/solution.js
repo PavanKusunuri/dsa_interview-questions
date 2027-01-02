@@ -1,4 +1,4 @@
-function longestPalindromeTwo(word1, word2) {
+function longestPalindrome(word1, word2) {
   const s = word1 + word2;
   const split = word1.length;
   const n = s.length;
@@ -16,4 +16,4 @@ function longestPalindromeTwo(word1, word2) {
   return best;
 }
 
-module.exports = { longestPalindromeTwo };
+module.exports = { longestPalindrome };

@@ -1,4 +1,4 @@
-def process_str_small(s: str) -> str:
+def process_str(s: str) -> str:
     result = ""
     for c in s:
         if c == "*":

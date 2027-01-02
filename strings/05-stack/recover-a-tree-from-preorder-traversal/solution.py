@@ -1,19 +1,20 @@
 import re
 
-def recover_from_preorder(traversal: str) -> list:
+class TreeNode:
+    def __init__(self, val: int = 0, left: "TreeNode | None" = None, right: "TreeNode | None" = None):
+        self.val, self.left, self.right = val, left, right
+
+
+def recover_from_preorder(traversal: str) -> "TreeNode":
     stack: list = []
     for dashes, value in re.findall(r"(-*)(\d+)", traversal):
         del stack[len(dashes):]
-        node = [int(value), None, None]
+        node = TreeNode(int(value))
         if stack:
             parent = stack[-1]
-            parent[1 if parent[1] is None else 2] = node
+            if parent.left:
+                parent.right = node
+            else:
+                parent.left = node
         stack.append(node)
-    result, queue = [], [stack[0]]
-    for node in queue:
-        result.append(node[0] if node else None)
-        if node:
-            queue.extend(node[1:])
-    while result[-1] is None:
-        result.pop()
-    return result
+    return stack[0]

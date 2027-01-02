@@ -1,4 +1,4 @@
-def longest_subsequence_at_most_k(s: str, k: int) -> int:
+def longest_subsequence(s: str, k: int) -> int:
     value = length = 0
     for c in reversed(s):
         if c == "0":

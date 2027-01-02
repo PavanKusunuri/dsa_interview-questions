@@ -1,4 +1,4 @@
-function minFlipsCoherent(s) {
+function minFlips(s) {
   const ones = s.split('1').length - 1;
   let best = Math.min(Math.max(0, ones - 1), s.length - ones);
   if (s.length >= 2) {
@@ -8,4 +8,4 @@ function minFlipsCoherent(s) {
   return best;
 }
 
-module.exports = { minFlipsCoherent };
+module.exports = { minFlips };

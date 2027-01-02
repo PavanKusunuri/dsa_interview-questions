@@ -1,5 +1,5 @@
 {
-  "fn": "is_valid_code",
+  "fn": "is_valid",
   "cases": [
     [["<DIV>This is the first line <![CDATA[<div>]]></DIV>"], true],
     [["<DIV>>>  ![cdata[]] <![CDATA[<div>]>]]>]]>>]</DIV>"], true],

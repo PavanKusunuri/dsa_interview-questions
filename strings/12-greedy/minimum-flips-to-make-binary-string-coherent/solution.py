@@ -1,4 +1,4 @@
-def min_flips_coherent(s: str) -> int:
+def min_flips(s: str) -> int:
     ones = s.count("1")
     best = min(max(0, ones - 1), len(s) - ones)
     if len(s) >= 2:

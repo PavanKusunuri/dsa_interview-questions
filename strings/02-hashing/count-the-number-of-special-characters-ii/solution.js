@@ -1,4 +1,4 @@
-function numberOfSpecialCharsOrdered(word) {
+function numberOfSpecialChars(word) {
   return [...'abcdefghijklmnopqrstuvwxyz'].filter((c) => {
     const lower = word.lastIndexOf(c);
     const upper = word.indexOf(c.toUpperCase());
@@ -6,4 +6,4 @@ function numberOfSpecialCharsOrdered(word) {
   }).length;
 }
 
-module.exports = { numberOfSpecialCharsOrdered };
+module.exports = { numberOfSpecialChars };

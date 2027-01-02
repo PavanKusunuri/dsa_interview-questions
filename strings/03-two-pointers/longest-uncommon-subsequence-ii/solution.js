@@ -1,4 +1,4 @@
-function findLusLength(strs) {
+function findLUSlength(strs) {
   const isSub = (a, b) => {
     let i = 0;
     for (const c of b) {
@@ -13,4 +13,4 @@ function findLusLength(strs) {
   return best;
 }
 
-module.exports = { findLusLength };
+module.exports = { findLUSlength };

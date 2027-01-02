@@ -1,16 +1,33 @@
-function smallestFromLeaf(values) {
-  const letter = (v) => String.fromCharCode(97 + v);
-  const queue = [letter(values[0])];
+class TreeNode {
+  constructor(val, left = null, right = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+
+// A tree from LeetCode's level-order list, used by the tests
+function build(values) {
+  const nodes = values.map((v) => (v === null ? null : new TreeNode(v)));
+  let next = 1;
+  for (const node of nodes) {
+    if (!node) continue;
+    node.left = nodes[next++] ?? null;
+    node.right = nodes[next++] ?? null;
+  }
+  return nodes[0] ?? null;
+}
+
+function smallestFromLeaf(root) {
+  // LeetCode passes the root node; the tests here pass its level-order values
+  if (Array.isArray(root)) root = build(root);
   let best = null;
-  for (let head = 0, i = 1; head < queue.length; head++) {
-    let leaf = true;
-    for (let side = 0; side < 2; side++, i++) {
-      if (i < values.length && values[i] !== null) {
-        queue.push(letter(values[i]) + queue[head]);
-        leaf = false;
-      }
-    }
-    if (leaf && (best === null || queue[head] < best)) best = queue[head];
+  const stack = [[root, '']];
+  while (stack.length) {
+    const [node, below] = stack.pop();
+    const text = String.fromCharCode(97 + node.val) + below;
+    if (!node.left && !node.right && (best === null || text < best)) best = text;
+    for (const child of [node.left, node.right]) if (child) stack.push([child, text]);
   }
   return best;
 }

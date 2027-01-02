@@ -1,5 +1,5 @@
-function reverseEachWord(s) {
+function reverseWords(s) {
   return s.split(' ').map((word) => [...word].reverse().join('')).join(' ');
 }
 
-module.exports = { reverseEachWord };
+module.exports = { reverseWords };

@@ -1,4 +1,4 @@
-function minInsertionsBalance(s) {
+function minInsertions(s) {
   let inserted = 0;
   let need = 0;
   for (const c of s) {
@@ -16,4 +16,4 @@ function minInsertionsBalance(s) {
   return inserted + need;
 }
 
-module.exports = { minInsertionsBalance };
+module.exports = { minInsertions };

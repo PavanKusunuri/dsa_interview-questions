@@ -1,5 +1,5 @@
 {
-  "fn": "palindrome_partition_iii",
+  "fn": "palindrome_partition",
   "cases": [
     [["abc", 2], 1],
     [["aabbc", 3], 0],

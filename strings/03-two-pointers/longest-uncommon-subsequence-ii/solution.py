@@ -1,4 +1,4 @@
-def find_lus_length(strs: list[str]) -> int:
+def find_lu_slength(strs: list[str]) -> int:
     def is_sub(a: str, b: str) -> bool:
         chars = iter(b)
         return all(c in chars for c in a)

@@ -1,7 +1,7 @@
 from collections import Counter
 from math import comb
 
-def count_k_subsequences_max_beauty(s: str, k: int) -> int:
+def count_k_subsequences_with_max_beauty(s: str, k: int) -> int:
     mod = 10**9 + 7
     freq = sorted(Counter(s).values(), reverse=True)
     if k > len(freq):

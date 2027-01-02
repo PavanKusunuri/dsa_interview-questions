@@ -1,5 +1,5 @@
 {
-  "fn": "count_of_substrings_small",
+  "fn": "count_of_substrings",
   "cases": [
     [["aeioqq", 1], 0],
     [["aeiou", 0], 1],

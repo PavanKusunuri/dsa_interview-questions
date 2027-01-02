@@ -1,4 +1,4 @@
-function basicCalculatorIv(expression, evalvars, evalints) {
+function basicCalculatorIV(expression, evalvars, evalints) {
   const known = new Map(evalvars.map((v, i) => [v, evalints[i]]));
   const tokens = expression.match(/\d+|[a-z]+|[()+\-*]/g);
   let pos = 0;
@@ -43,4 +43,4 @@ function basicCalculatorIv(expression, evalvars, evalints) {
     .map(([k, v]) => (k ? `${v}*${k}` : String(v)));
 }
 
-module.exports = { basicCalculatorIv };
+module.exports = { basicCalculatorIV };

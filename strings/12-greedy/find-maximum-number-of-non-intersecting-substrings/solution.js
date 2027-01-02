@@ -1,4 +1,4 @@
-function maxDisjointSubstrings(word) {
+function maxSubstrings(word) {
   let first = new Map();
   let count = 0;
   for (let i = 0; i < word.length; i++) {
@@ -12,4 +12,4 @@ function maxDisjointSubstrings(word) {
   return count;
 }
 
-module.exports = { maxDisjointSubstrings };
+module.exports = { maxSubstrings };

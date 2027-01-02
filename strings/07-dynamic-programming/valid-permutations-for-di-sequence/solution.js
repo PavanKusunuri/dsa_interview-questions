@@ -1,4 +1,4 @@
-function numPermsDiSequence(s) {
+function numPermsDISequence(s) {
   const mod = 1000000007;
   let dp = [1];
   for (let i = 1; i <= s.length; i++) {
@@ -14,4 +14,4 @@ function numPermsDiSequence(s) {
   return dp.reduce((a, b) => (a + b) % mod, 0);
 }
 
-module.exports = { numPermsDiSequence };
+module.exports = { numPermsDISequence };

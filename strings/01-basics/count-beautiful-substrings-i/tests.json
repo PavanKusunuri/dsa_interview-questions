@@ -1,5 +1,5 @@
 {
-  "fn": "beautiful_substrings_small",
+  "fn": "beautiful_substrings",
   "cases": [
     [["baeyh", 2], 2],
     [["abba", 1], 3],

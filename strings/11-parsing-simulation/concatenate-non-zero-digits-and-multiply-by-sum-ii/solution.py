@@ -1,4 +1,4 @@
-def sum_and_multiply_queries(s: str, queries: list[list[int]]) -> list[int]:
+def sum_and_multiply(s: str, queries: list[list[int]]) -> list[int]:
     mod = 10**9 + 7
     value, total, count, power = [0], [0], [0], [1]
     for c in s:

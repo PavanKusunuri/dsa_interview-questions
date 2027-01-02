@@ -1,4 +1,4 @@
-function minOperationsBoxes(boxes) {
+function minOperations(boxes) {
   const n = boxes.length;
   const result = new Array(n).fill(0);
   for (let i = 0, balls = 0, cost = 0; i < n; i++) {
@@ -14,4 +14,4 @@ function minOperationsBoxes(boxes) {
   return result;
 }
 
-module.exports = { minOperationsBoxes };
+module.exports = { minOperations };

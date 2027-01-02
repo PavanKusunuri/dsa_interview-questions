@@ -1,4 +1,4 @@
-def evaluate_lisp(expression: str) -> int:
+def evaluate(expression: str) -> int:
     tokens = expression.replace("(", " ( ").replace(")", " ) ").split()
     pos = 0
 

@@ -8,9 +8,10 @@ Checklist source: LeetCode's own list of problems tagged `String`, fetched on 20
 
 ## How far the solutions were checked
 
-- **Free problems (783):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output was checked against the rules instead.
+- **Free problems (783):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output was checked against the rules instead. JavaScript function names and argument order were compared with LeetCode's code templates.
 - **Premium problems (123):** the statements are visible to subscribers only. They are written from knowledge of each problem and pass this repo's own tests, but that does not prove they match the official wording. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
+- Python solutions are plain functions with `snake_case` names. To submit one to LeetCode, put it in `class Solution`, add `self`, and use LeetCode's `camelCase` name. JavaScript names are LeetCode's own.
 
 ## Not solved
 

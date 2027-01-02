@@ -1,4 +1,4 @@
-function lexGreaterPalindrome(s, target) {
+function lexPalindromicPermutation(s, target) {
   const count = new Array(26).fill(0);
   const code = (c) => c.charCodeAt(0) - 97;
   const letter = (k) => String.fromCharCode(97 + k);
@@ -27,4 +27,4 @@ function lexGreaterPalindrome(s, target) {
   return '';
 }
 
-module.exports = { lexGreaterPalindrome };
+module.exports = { lexPalindromicPermutation };

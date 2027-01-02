@@ -1,4 +1,4 @@
-function shiftingLettersIi(s, shifts) {
+function shiftingLetters(s, shifts) {
   const diff = new Array(s.length + 1).fill(0);
   for (const [start, end, direction] of shifts) {
     const step = direction ? 1 : -1;
@@ -15,4 +15,4 @@ function shiftingLettersIi(s, shifts) {
     .join('');
 }
 
-module.exports = { shiftingLettersIi };
+module.exports = { shiftingLetters };

@@ -1,4 +1,4 @@
-def remove_k_balanced(s: str, k: int) -> str:
+def remove_substring(s: str, k: int) -> str:
     stack: list[list] = []
     for c in s:
         if stack and stack[-1][0] == c:

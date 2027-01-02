@@ -1,5 +1,5 @@
 {
-  "fn": "longest_palindromic_path",
+  "fn": "max_len",
   "cases": [
     [[3, [[0, 1], [1, 2]], "aba"], 3],
     [[3, [[0, 1], [0, 2]], "abc"], 1],

@@ -1,4 +1,4 @@
-function minimumCostConvert(source, target, original, changed, cost) {
+function minimumCost(source, target, original, changed, cost) {
   const code = (c) => c.charCodeAt(0) - 97;
   const dist = Array.from({ length: 26 }, (_, i) =>
     Array.from({ length: 26 }, (_, j) => (i === j ? 0 : Infinity))
@@ -18,4 +18,4 @@ function minimumCostConvert(source, target, original, changed, cost) {
   return total === Infinity ? -1 : total;
 }
 
-module.exports = { minimumCostConvert };
+module.exports = { minimumCost };

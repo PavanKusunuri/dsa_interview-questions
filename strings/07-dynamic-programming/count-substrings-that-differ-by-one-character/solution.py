@@ -1,4 +1,4 @@
-def count_substrings_one_diff(s: str, t: str) -> int:
+def count_substrings(s: str, t: str) -> int:
     total = 0
     for shift in range(1 - len(s), len(t)):
         i, j = max(0, -shift), max(0, shift)

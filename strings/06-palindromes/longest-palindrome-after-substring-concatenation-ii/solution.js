@@ -1,4 +1,4 @@
-function longestPalindromeConcat(s, t) {
+function longestPalindrome(s, t) {
   const starting = (w) => {
     const best = new Array(w.length + 1).fill(0);
     for (let centre = 0; centre < 2 * w.length - 1; centre++) {
@@ -25,4 +25,4 @@ function longestPalindromeConcat(s, t) {
   return answer;
 }
 
-module.exports = { longestPalindromeConcat };
+module.exports = { longestPalindrome };

@@ -1,4 +1,4 @@
-def max_difference_substring(s: str, k: int) -> int:
+def max_difference(s: str, k: int) -> int:
     n, best = len(s), float("-inf")
     for a in "01234":
         for b in "01234":

@@ -1,5 +1,5 @@
 {
-  "fn": "smallest_palindrome_rearrangement",
+  "fn": "smallest_palindrome",
   "cases": [
     [["z"], "z"],
     [["babab"], "abbba"],

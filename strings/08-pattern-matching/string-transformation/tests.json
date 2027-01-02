@@ -1,5 +1,5 @@
 {
-  "fn": "number_of_ways_to_transform",
+  "fn": "number_of_ways",
   "cases": [
     [["abcd", "cdab", 2], 2],
     [["ababab", "ababab", 1], 2]

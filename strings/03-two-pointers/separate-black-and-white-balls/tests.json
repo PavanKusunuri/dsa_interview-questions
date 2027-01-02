@@ -1,5 +1,5 @@
 {
-  "fn": "minimum_steps_to_group",
+  "fn": "minimum_steps",
   "cases": [
     [["101"], 1],
     [["100"], 2],

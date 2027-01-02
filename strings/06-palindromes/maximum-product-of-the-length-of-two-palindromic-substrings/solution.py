@@ -1,6 +1,6 @@
 from itertools import accumulate
 
-def max_product_two_palindromes(s: str) -> int:
+def max_product(s: str) -> int:
     n = len(s)
     radius, left, right = [0] * n, 0, -1
     for i in range(n):

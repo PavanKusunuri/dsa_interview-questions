@@ -1,5 +1,5 @@
 {
-  "fn": "possible_originals",
+  "fn": "possible_string_count",
   "cases": [
     [["aabbccdd", 7], 5],
     [["aabbccdd", 8], 1],

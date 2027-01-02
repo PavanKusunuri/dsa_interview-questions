@@ -1,5 +1,5 @@
 {
-  "fn": "reverse_matching_words",
+  "fn": "reverse_words",
   "cases": [
     [["cat and mice"], "cat dna mice"],
     [["book is nice"], "book is ecin"],

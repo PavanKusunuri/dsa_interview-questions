@@ -1,6 +1,6 @@
 from bisect import bisect_left
 
-def longest_balanced_with_swap(s: str) -> int:
+def longest_balanced(s: str) -> int:
     ones = s.count("1")
     zeros = len(s) - ones
     positions: dict[int, list[int]] = {0: [0]}

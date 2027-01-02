@@ -1,4 +1,4 @@
-def minimum_cost_construct(target: str, words: list[str], costs: list[int]) -> int:
+def minimum_cost(target: str, words: list[str], costs: list[int]) -> int:
     cheapest: dict[str, int] = {}
     for word, cost in zip(words, costs):
         cheapest[word] = min(cost, cheapest.get(word, cost))

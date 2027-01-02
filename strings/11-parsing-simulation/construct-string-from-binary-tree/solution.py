@@ -1,21 +1,28 @@
-def tree2str_from_list(values: list) -> str:
-    children: dict[int, list] = {}
-    queue, i = [0] if values else [], 1
-    for node in queue:
-        children[node] = [None, None]
-        for side in (0, 1):
-            if i < len(values) and values[i] is not None:
-                children[node][side] = i
-                queue.append(i)
-            i += 1
+class TreeNode:
+    def __init__(self, val: int = 0, left: "TreeNode | None" = None, right: "TreeNode | None" = None):
+        self.val, self.left, self.right = val, left, right
 
-    def write(node: int) -> str:
-        left, right = children[node]
-        text = str(values[node])
-        if left is not None or right is not None:
-            text += f"({write(left) if left is not None else ''})"
-        if right is not None:
-            text += f"({write(right)})"
+def build(values):
+    """A tree from LeetCode's level-order list, used by the tests."""
+    nodes = [None if v is None else TreeNode(v) for v in values]
+    children = iter(nodes[1:])
+    for node in nodes:
+        if node:
+            node.left, node.right = next(children, None), next(children, None)
+    return nodes[0] if nodes else None
+
+
+def tree2str(root) -> str:
+    # LeetCode passes the root node; the tests here pass its level-order values
+    if isinstance(root, list):
+        root = build(root)
+
+    def write(node) -> str:
+        text = str(node.val)
+        if node.left or node.right:
+            text += f"({write(node.left) if node.left else ''})"
+        if node.right:
+            text += f"({write(node.right)})"
         return text
 
-    return write(0) if values else ""
+    return write(root) if root else ""

@@ -1,5 +1,5 @@
-function maxDistinctStarts(s) {
+function maxDistinct(s) {
   return new Set(s).size;
 }
 
-module.exports = { maxDistinctStarts };
+module.exports = { maxDistinct };

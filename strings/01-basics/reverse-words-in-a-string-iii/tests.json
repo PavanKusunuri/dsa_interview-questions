@@ -1,5 +1,5 @@
 {
-  "fn": "reverse_each_word",
+  "fn": "reverse_words",
   "cases": [
     [["Let's take LeetCode contest"], "s'teL ekat edoCteeL tsetnoc"],
     [["Mr Ding"], "rM gniD"],

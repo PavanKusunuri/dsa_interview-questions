@@ -1,6 +1,6 @@
 from collections import Counter
 
-def longest_palindrome_words(words: list[str]) -> int:
+def longest_palindrome(words: list[str]) -> int:
     waiting, length = Counter(), 0
     for word in words:
         if waiting[word[::-1]]:

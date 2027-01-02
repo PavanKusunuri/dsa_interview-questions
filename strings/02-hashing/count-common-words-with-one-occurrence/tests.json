@@ -1,5 +1,5 @@
 {
-  "fn": "count_common_once",
+  "fn": "count_words",
   "cases": [
     [[["leetcode", "is", "amazing", "as", "is"], ["amazing", "leetcode", "is"]], 2],
     [[["b", "bb", "bbb"], ["a", "aa", "aaa"]], 0]

@@ -1,4 +1,4 @@
-function palindromePartitionIii(s, k) {
+function palindromePartition(s, k) {
   const n = s.length;
   const cost = Array.from({ length: n }, () => new Array(n).fill(0));
   for (let i = n - 1; i >= 0; i--) {
@@ -17,4 +17,4 @@ function palindromePartitionIii(s, k) {
   return dp[n - 1];
 }
 
-module.exports = { palindromePartitionIii };
+module.exports = { palindromePartition };

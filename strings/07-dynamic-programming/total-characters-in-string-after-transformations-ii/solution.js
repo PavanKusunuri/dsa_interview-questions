@@ -1,4 +1,4 @@
-function lengthAfterGeneralTransformations(s, t, nums) {
+function lengthAfterTransformations(s, t, nums) {
   const mod = 1000000007;
   const times = (a, b) => (((a * (b >>> 15)) % mod) * 32768 + a * (b & 32767)) % mod;
   let step = Array.from({ length: 26 }, () => new Array(26).fill(0));
@@ -24,4 +24,4 @@ function lengthAfterGeneralTransformations(s, t, nums) {
   return vector.reduce((a, b) => (a + b) % mod, 0);
 }
 
-module.exports = { lengthAfterGeneralTransformations };
+module.exports = { lengthAfterTransformations };

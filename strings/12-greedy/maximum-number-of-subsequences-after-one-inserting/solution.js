@@ -1,4 +1,4 @@
-function numberOfLctSubsequences(s) {
+function numOfSubsequences(s) {
   const totalT = s.split('T').length - 1;
   let l = 0;
   let c = 0;
@@ -23,4 +23,4 @@ function numberOfLctSubsequences(s) {
   return lct + Math.max(ct, lc, gap);
 }
 
-module.exports = { numberOfLctSubsequences };
+module.exports = { numOfSubsequences };

@@ -1,5 +1,5 @@
 {
-  "fn": "count_prefix_suffix_pairs_small",
+  "fn": "count_prefix_suffix_pairs",
   "cases": [
     [[["a", "aba", "ababa", "aa"]], 4],
     [[["pa", "papa", "ma", "mama"]], 2],

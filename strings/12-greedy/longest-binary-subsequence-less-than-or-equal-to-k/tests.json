@@ -1,5 +1,5 @@
 {
-  "fn": "longest_subsequence_at_most_k",
+  "fn": "longest_subsequence",
   "cases": [
     [["1001010", 5], 5],
     [["00101001", 1], 6]

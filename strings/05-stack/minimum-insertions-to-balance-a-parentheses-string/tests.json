@@ -1,5 +1,5 @@
 {
-  "fn": "min_insertions_balance",
+  "fn": "min_insertions",
   "cases": [
     [["(()))"], 1],
     [["())"], 0],

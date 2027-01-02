@@ -1,5 +1,5 @@
 {
-  "fn": "min_run_length",
+  "fn": "min_length",
   "cases": [
     [["000001", 1], 2],
     [["0000", 2], 1],

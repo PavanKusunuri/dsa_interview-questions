@@ -1,4 +1,4 @@
-function numberOfWaysSelect(s) {
+function numberOfWays(s) {
   let zero = 0;
   let one = 0;
   let zeroOne = 0;
@@ -18,4 +18,4 @@ function numberOfWaysSelect(s) {
   return total;
 }
 
-module.exports = { numberOfWaysSelect };
+module.exports = { numberOfWays };

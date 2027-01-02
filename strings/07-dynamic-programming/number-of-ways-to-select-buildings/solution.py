@@ -1,4 +1,4 @@
-def number_of_ways_select(s: str) -> int:
+def number_of_ways(s: str) -> int:
     zero = one = zero_one = one_zero = total = 0
     for c in s:
         if c == "0":

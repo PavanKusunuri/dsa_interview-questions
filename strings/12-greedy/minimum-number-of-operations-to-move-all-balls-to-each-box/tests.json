@@ -1,5 +1,5 @@
 {
-  "fn": "min_operations_boxes",
+  "fn": "min_operations",
   "cases": [
     [["110"], [1, 1, 3]],
     [["001011"], [11, 8, 5, 4, 3, 4]]

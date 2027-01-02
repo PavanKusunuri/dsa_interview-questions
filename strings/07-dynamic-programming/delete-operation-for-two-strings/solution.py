@@ -1,4 +1,4 @@
-def min_delete_steps(word1: str, word2: str) -> int:
+def min_distance(word1: str, word2: str) -> int:
     row = [0] * (len(word2) + 1)
     for a in word1:
         diagonal = 0

@@ -1,5 +1,5 @@
 {
-  "fn": "min_deletion_size_iii",
+  "fn": "min_deletion_size",
   "cases": [
     [[["babca", "bbazb"]], 3],
     [[["edcba"]], 4],

@@ -1,4 +1,4 @@
-function checkRecordCount(n) {
+function checkRecord(n) {
   const mod = 1000000007;
   let state = [[1, 0, 0], [0, 0, 0]];
   for (let i = 0; i < n; i++) {
@@ -16,4 +16,4 @@ function checkRecordCount(n) {
   return state.flat().reduce((a, b) => (a + b) % mod, 0);
 }
 
-module.exports = { checkRecordCount };
+module.exports = { checkRecord };

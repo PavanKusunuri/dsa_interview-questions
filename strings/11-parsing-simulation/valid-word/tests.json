@@ -1,5 +1,5 @@
 {
-  "fn": "is_valid_word",
+  "fn": "is_valid",
   "cases": [
     [["234Adas"], true],
     [["b3"], false],

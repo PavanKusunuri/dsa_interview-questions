@@ -1,4 +1,4 @@
-function maxOperationsMoveOnes(s) {
+function maxOperations(s) {
   let ones = 0;
   let total = 0;
   for (let i = 0; i < s.length; i++) {
@@ -8,4 +8,4 @@ function maxOperationsMoveOnes(s) {
   return total;
 }
 
-module.exports = { maxOperationsMoveOnes };
+module.exports = { maxOperations };

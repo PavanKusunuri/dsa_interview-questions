@@ -1,4 +1,4 @@
-function areSentencesSimilarInsert(sentence1, sentence2) {
+function areSentencesSimilar(sentence1, sentence2) {
   let a = sentence1.split(' ');
   let b = sentence2.split(' ');
   if (a.length > b.length) [a, b] = [b, a];
@@ -9,4 +9,4 @@ function areSentencesSimilarInsert(sentence1, sentence2) {
   return front + back === a.length;
 }
 
-module.exports = { areSentencesSimilarInsert };
+module.exports = { areSentencesSimilar };

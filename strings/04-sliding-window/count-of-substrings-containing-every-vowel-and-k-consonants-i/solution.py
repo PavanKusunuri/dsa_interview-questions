@@ -1,4 +1,4 @@
-def count_of_substrings_small(word: str, k: int) -> int:
+def count_of_substrings(word: str, k: int) -> int:
     total = 0
     for i in range(len(word)):
         vowels, consonants = set(), 0

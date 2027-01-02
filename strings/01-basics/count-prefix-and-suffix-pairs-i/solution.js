@@ -1,4 +1,4 @@
-function countPrefixSuffixPairsSmall(words) {
+function countPrefixSuffixPairs(words) {
   let total = 0;
   for (let j = 1; j < words.length; j++) {
     for (let i = 0; i < j; i++) {
@@ -8,4 +8,4 @@ function countPrefixSuffixPairsSmall(words) {
   return total;
 }
 
-module.exports = { countPrefixSuffixPairsSmall };
+module.exports = { countPrefixSuffixPairs };

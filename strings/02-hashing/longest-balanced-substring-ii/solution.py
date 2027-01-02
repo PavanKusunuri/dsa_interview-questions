@@ -1,4 +1,4 @@
-def longest_balanced_abc(s: str) -> int:
+def longest_balanced(s: str) -> int:
     best = run = 0
     for i, c in enumerate(s):
         run = run + 1 if i and c == s[i - 1] else 1

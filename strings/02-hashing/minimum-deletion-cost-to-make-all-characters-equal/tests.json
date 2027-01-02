@@ -1,5 +1,5 @@
 {
-  "fn": "min_cost_equal_characters",
+  "fn": "min_cost",
   "cases": [
     [["aabaac", [1, 2, 3, 4, 1, 10]], 11],
     [["abc", [10, 5, 8]], 13],

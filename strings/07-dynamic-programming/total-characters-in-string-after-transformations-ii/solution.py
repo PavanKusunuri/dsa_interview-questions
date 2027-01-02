@@ -1,4 +1,4 @@
-def length_after_general_transformations(s: str, t: int, nums: list[int]) -> int:
+def length_after_transformations(s: str, t: int, nums: list[int]) -> int:
     mod = 10**9 + 7
     step = [[0] * 26 for _ in range(26)]
     for i, k in enumerate(nums):

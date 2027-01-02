@@ -1,5 +1,5 @@
 {
-  "fn": "are_sentences_similar_insert",
+  "fn": "are_sentences_similar",
   "cases": [
     [["My name is Haley", "My Haley"], true],
     [["of", "A lot of words"], false],

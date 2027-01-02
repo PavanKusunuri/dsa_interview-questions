@@ -1,6 +1,6 @@
 from math import comb
 
-def count_non_decreasing_numbers(l: str, r: str, b: int) -> int:
+def count_numbers(l: str, r: str, b: int) -> int:
     def upto(x: int) -> int:
         digits = []
         while x:

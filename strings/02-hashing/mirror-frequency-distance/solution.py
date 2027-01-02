@@ -1,6 +1,6 @@
 from collections import Counter
 
-def mirror_distance(s: str) -> int:
+def mirror_frequency(s: str) -> int:
     count = Counter(s)
 
     def mirror(c: str) -> str:

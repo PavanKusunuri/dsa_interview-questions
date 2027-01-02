@@ -1,5 +1,5 @@
 {
-  "fn": "num_ways_form_target",
+  "fn": "num_ways",
   "cases": [
     [[["acca", "bbbb", "caca"], "aba"], 6],
     [[["abba", "baab"], "bab"], 4]

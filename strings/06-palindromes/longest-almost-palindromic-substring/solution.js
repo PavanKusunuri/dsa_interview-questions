@@ -1,4 +1,4 @@
-function longestAlmostPalindrome(s) {
+function almostPalindromic(s) {
   const n = s.length;
   const expand = (left, right) => {
     while (left >= 0 && right < n && s[left] === s[right]) {
@@ -18,4 +18,4 @@ function longestAlmostPalindrome(s) {
   return best;
 }
 
-module.exports = { longestAlmostPalindrome };
+module.exports = { almostPalindromic };

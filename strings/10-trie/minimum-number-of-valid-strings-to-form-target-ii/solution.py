@@ -1,4 +1,4 @@
-def min_valid_strings_large(words: list[str], target: str) -> int:
+def min_valid_strings(words: list[str], target: str) -> int:
     mod, base = (1 << 61) - 1, 131542391
     longest = max(map(len, words))
     seen = [set() for _ in range(longest + 1)]

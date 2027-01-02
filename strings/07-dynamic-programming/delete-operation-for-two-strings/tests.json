@@ -1,5 +1,5 @@
 {
-  "fn": "min_delete_steps",
+  "fn": "min_distance",
   "cases": [
     [["sea", "eat"], 2],
     [["leetcode", "etco"], 4]

@@ -1,5 +1,5 @@
 {
-  "fn": "longest_balanced_with_swap",
+  "fn": "longest_balanced",
   "cases": [
     [["100001"], 4],
     [["111"], 0]

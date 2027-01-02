@@ -1,5 +1,5 @@
 {
-  "fn": "smallest_after_removals",
+  "fn": "lexicographically_smallest_string",
   "cases": [
     [["abc"], "a"],
     [["bcda"], ""],

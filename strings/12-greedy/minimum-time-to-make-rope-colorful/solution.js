@@ -1,4 +1,4 @@
-function minCostColorful(colors, neededTime) {
+function minCost(colors, neededTime) {
   let total = 0;
   let keep = 0;
   for (let i = 0; i < colors.length; i++) {
@@ -10,4 +10,4 @@ function minCostColorful(colors, neededTime) {
   return total;
 }
 
-module.exports = { minCostColorful };
+module.exports = { minCost };

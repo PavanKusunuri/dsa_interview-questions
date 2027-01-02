@@ -1,6 +1,6 @@
 from collections import Counter
 
-def kth_palindrome_rearrangement(s: str, k: int) -> str:
+def smallest_palindrome(s: str, k: int) -> str:
     n = len(s)
     half = Counter(s[:n // 2])
     letters = sorted(half)

@@ -1,4 +1,4 @@
-function longestBalancedAbc(s) {
+function longestBalanced(s) {
   let best = 0;
   let run = 0;
   for (let i = 0; i < s.length; i++) {
@@ -30,4 +30,4 @@ function longestBalancedAbc(s) {
   return best;
 }
 
-module.exports = { longestBalancedAbc };
+module.exports = { longestBalanced };

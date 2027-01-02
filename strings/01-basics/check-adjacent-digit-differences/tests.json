@@ -1,5 +1,5 @@
 {
-  "fn": "adjacent_digits_close",
+  "fn": "is_adjacent_diff_at_most_two",
   "cases": [
     [["132"], true],
     [["129"], false]

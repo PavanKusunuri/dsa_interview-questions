@@ -1,4 +1,4 @@
-def remove_adjacent_duplicates(s: str) -> str:
+def remove_duplicates(s: str) -> str:
     stack = []
     for c in s:
         if stack and stack[-1] == c:

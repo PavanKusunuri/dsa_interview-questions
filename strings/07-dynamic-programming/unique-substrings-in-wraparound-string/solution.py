@@ -1,4 +1,4 @@
-def find_substring_in_wraproundstring(s: str) -> int:
+def find_substring_in_wrapround_string(s: str) -> int:
     longest: dict[str, int] = {}
     run = 0
     for i, c in enumerate(s):

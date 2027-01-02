@@ -1,4 +1,4 @@
-def signal_color(timer: int) -> str:
+def traffic_signal(timer: int) -> str:
     if timer == 0:
         return "Green"
     if timer == 30:

@@ -1,4 +1,4 @@
-def longest_common_prefix_after_removal(words: list[str], k: int) -> list[int]:
+def longest_common_prefix(words: list[str], k: int) -> list[int]:
     root: dict = {"#": len(words)}
     for word in words:
         node = root

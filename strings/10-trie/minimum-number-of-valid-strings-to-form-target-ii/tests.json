@@ -1,5 +1,5 @@
 {
-  "fn": "min_valid_strings_large",
+  "fn": "min_valid_strings",
   "cases": [
     [[["abc", "aaaaa", "bcdef"], "aabcdabc"], 3],
     [[["abababab", "ab"], "ababaababab"], 2],

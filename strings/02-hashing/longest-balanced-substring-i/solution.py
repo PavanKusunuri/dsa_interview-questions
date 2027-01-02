@@ -1,4 +1,4 @@
-def longest_balanced_any(s: str) -> int:
+def longest_balanced(s: str) -> int:
     best = 0
     for i in range(len(s)):
         count: dict[str, int] = {}

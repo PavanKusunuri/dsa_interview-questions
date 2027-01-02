@@ -1,4 +1,4 @@
-function minOperationsToRoot(logs) {
+function minOperations(logs) {
   let depth = 0;
   for (const log of logs) {
     if (log === '../') depth = Math.max(0, depth - 1);
@@ -7,4 +7,4 @@ function minOperationsToRoot(logs) {
   return depth;
 }
 
-module.exports = { minOperationsToRoot };
+module.exports = { minOperations };

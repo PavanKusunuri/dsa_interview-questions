@@ -1,4 +1,4 @@
-function minDeletionSizeIii(strs) {
+function minDeletionSize(strs) {
   const width = strs[0].length;
   const longest = new Array(width).fill(1);
   for (let j = 0; j < width; j++) {
@@ -9,4 +9,4 @@ function minDeletionSizeIii(strs) {
   return width - Math.max(...longest);
 }
 
-module.exports = { minDeletionSizeIii };
+module.exports = { minDeletionSize };

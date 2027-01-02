@@ -15,7 +15,7 @@ output: [1, 2, 5, 3, 4, 6, 7]
 
 ## Approach
 
-Keep a stack holding the path to the current node. Pop until its size equals the new depth; the top is the parent. The result is returned as a level-order array.
+Keep a stack holding the path to the current node. Pop until its size equals the new depth; the top is the parent.
 
 ## Complexity
 

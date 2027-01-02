@@ -1,5 +1,6 @@
 {
   "fn": "distinct_subseq_ii",
+  "js": "distinctSubseqII",
   "cases": [
     [["abc"], 7],
     [["aba"], 6],

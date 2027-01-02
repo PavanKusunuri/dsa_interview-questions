@@ -1,4 +1,4 @@
-def min_deletions_queries(s: str, queries: list[list[int]]) -> list[int]:
+def min_deletions(s: str, queries: list[list[int]]) -> list[int]:
     n = len(s)
     chars = list(s)
     tree, pair = [0] * (n + 1), [0] * n

@@ -1,4 +1,4 @@
-function longestSemiRepetitive(s) {
+function longestSemiRepetitiveSubstring(s) {
   let left = 0;
   let pair = 0;
   let best = 1;
@@ -12,4 +12,4 @@ function longestSemiRepetitive(s) {
   return best;
 }
 
-module.exports = { longestSemiRepetitive };
+module.exports = { longestSemiRepetitiveSubstring };

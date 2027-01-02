@@ -1,5 +1,5 @@
 {
-  "fn": "can_construct_k",
+  "fn": "can_construct",
   "cases": [
     [["annabelle", 2], true],
     [["leetcode", 3], false],

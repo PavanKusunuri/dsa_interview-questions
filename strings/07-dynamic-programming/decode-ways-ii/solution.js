@@ -1,4 +1,4 @@
-function numDecodingsWildcard(s) {
+function numDecodings(s) {
   const mod = 1000000007;
   const single = (c) => (c === '*' ? 9 : c === '0' ? 0 : 1);
   const pair = (a, b) => {
@@ -21,4 +21,4 @@ function numDecodingsWildcard(s) {
   return oneBack;
 }
 
-module.exports = { numDecodingsWildcard };
+module.exports = { numDecodings };

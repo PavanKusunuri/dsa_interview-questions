@@ -1,5 +1,5 @@
 {
-  "fn": "count_vowels_all_substrings",
+  "fn": "count_vowels",
   "cases": [
     [["aba"], 6],
     [["abc"], 3],

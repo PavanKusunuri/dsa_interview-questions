@@ -1,4 +1,4 @@
-def max_operations_move_ones(s: str) -> int:
+def max_operations(s: str) -> int:
     ones = total = 0
     for i, c in enumerate(s):
         if c == "1":

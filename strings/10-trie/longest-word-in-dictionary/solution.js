@@ -1,4 +1,4 @@
-function longestWordBuildable(words) {
+function longestWord(words) {
   const built = new Set(['']);
   let best = '';
   for (const word of [...words].sort()) {
@@ -9,4 +9,4 @@ function longestWordBuildable(words) {
   return best;
 }
 
-module.exports = { longestWordBuildable };
+module.exports = { longestWord };

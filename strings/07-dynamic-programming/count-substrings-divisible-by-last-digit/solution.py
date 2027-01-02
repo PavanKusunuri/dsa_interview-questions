@@ -1,4 +1,4 @@
-def count_divisible_by_last_digit(s: str) -> int:
+def count_substrings(s: str) -> int:
     dp = [[0] * d for d in range(10)]
     total = 0
     for c in s:

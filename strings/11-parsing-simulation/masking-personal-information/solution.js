@@ -1,4 +1,4 @@
-function maskPii(s) {
+function maskPII(s) {
   if (s.includes('@')) {
     const [name, domain] = s.toLowerCase().split('@');
     return `${name[0]}*****${name[name.length - 1]}@${domain}`;
@@ -9,4 +9,4 @@ function maskPii(s) {
   return country ? `+${'*'.repeat(country)}-${local}` : local;
 }
 
-module.exports = { maskPii };
+module.exports = { maskPII };

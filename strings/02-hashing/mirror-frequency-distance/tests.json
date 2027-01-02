@@ -1,5 +1,5 @@
 {
-  "fn": "mirror_distance",
+  "fn": "mirror_frequency",
   "cases": [
     [["ab1z9"], 3],
     [["4m7n"], 2],

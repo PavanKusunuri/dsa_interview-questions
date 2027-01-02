@@ -1,6 +1,6 @@
 from itertools import groupby
 
-def maximum_length_thrice(s: str) -> int:
+def maximum_length(s: str) -> int:
     runs: dict[str, list[int]] = {}
     for c, group in groupby(s):
         top = runs.setdefault(c, [0, 0, 0])

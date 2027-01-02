@@ -1,5 +1,5 @@
 {
-  "fn": "number_of_ways_select",
+  "fn": "number_of_ways",
   "cases": [
     [["001101"], 6],
     [["11100"], 0]

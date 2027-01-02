@@ -1,4 +1,4 @@
-function minRunLength(s, numOps) {
+function minLength(s, numOps) {
   const runs = s.match(/(.)\1*/g).map((run) => run.length);
   let mismatch = 0;
   for (let i = 0; i < s.length; i++) if (Number(s[i]) !== i % 2) mismatch++;
@@ -16,4 +16,4 @@ function minRunLength(s, numOps) {
   return low;
 }
 
-module.exports = { minRunLength };
+module.exports = { minLength };

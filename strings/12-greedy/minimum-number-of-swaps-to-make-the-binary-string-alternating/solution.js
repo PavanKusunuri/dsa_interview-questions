@@ -1,4 +1,4 @@
-function minSwapsAlternating(s) {
+function minSwaps(s) {
   const ones = s.split('1').length - 1;
   const zeros = s.length - ones;
   if (Math.abs(ones - zeros) > 1) return -1;
@@ -7,4 +7,4 @@ function minSwapsAlternating(s) {
   return cost(ones > zeros ? '1' : '0');
 }
 
-module.exports = { minSwapsAlternating };
+module.exports = { minSwaps };

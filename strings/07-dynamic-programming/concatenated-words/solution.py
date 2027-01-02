@@ -1,4 +1,4 @@
-def find_all_concatenated_words(words: list[str]) -> list[str]:
+def find_all_concatenated_words_in_a_dict(words: list[str]) -> list[str]:
     dictionary = set(words)
 
     def is_concatenated(word: str) -> bool:

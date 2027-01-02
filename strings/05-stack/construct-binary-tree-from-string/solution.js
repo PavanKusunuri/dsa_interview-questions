@@ -1,3 +1,11 @@
+class TreeNode {
+  constructor(val, left = null, right = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+
 function str2tree(s) {
   const stack = [];
   let root = null;
@@ -6,22 +14,14 @@ function str2tree(s) {
       stack.pop();
       continue;
     }
-    const node = { val: Number(token), left: null, right: null };
+    const node = new TreeNode(Number(token));
     const parent = stack[stack.length - 1];
     if (!parent) root = node;
-    else if (!parent.left) parent.left = node;
-    else parent.right = node;
+    else if (parent.left) parent.right = node;
+    else parent.left = node;
     stack.push(node);
   }
-  const result = [];
-  const queue = [root];
-  for (let head = 0; head < queue.length; head++) {
-    const node = queue[head];
-    result.push(node ? node.val : null);
-    if (node) queue.push(node.left, node.right);
-  }
-  while (result.length && result[result.length - 1] === null) result.pop();
-  return result;
+  return root;
 }
 
 module.exports = { str2tree };

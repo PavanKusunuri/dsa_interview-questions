@@ -1,5 +1,5 @@
 {
-  "fn": "substrings_with_frequency",
+  "fn": "number_of_substrings",
   "cases": [
     [["abacb", 2], 4],
     [["abcde", 1], 15]

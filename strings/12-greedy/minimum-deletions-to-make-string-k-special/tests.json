@@ -1,5 +1,5 @@
 {
-  "fn": "minimum_deletions_k_special",
+  "fn": "minimum_deletions",
   "cases": [
     [["aabcaba", 0], 3],
     [["dabdcbdcdcd", 2], 2],

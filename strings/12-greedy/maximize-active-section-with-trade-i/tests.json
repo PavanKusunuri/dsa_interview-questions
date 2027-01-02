@@ -1,5 +1,5 @@
 {
-  "fn": "max_active_sections",
+  "fn": "max_active_sections_after_trade",
   "cases": [
     [["01"], 1],
     [["0100"], 4],

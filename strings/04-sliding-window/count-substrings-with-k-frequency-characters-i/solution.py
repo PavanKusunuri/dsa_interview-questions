@@ -1,6 +1,6 @@
 from collections import Counter
 
-def substrings_with_frequency(s: str, k: int) -> int:
+def number_of_substrings(s: str, k: int) -> int:
     count = Counter()
     left = total = 0
     for c in s:

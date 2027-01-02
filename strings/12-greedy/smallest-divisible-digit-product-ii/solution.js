@@ -1,4 +1,4 @@
-function smallestNumberWithProduct(num, t) {
+function smallestNumber(num, t) {
   const need = [2, 3, 5, 7].map((p) => {
     let e = 0;
     while (t % p === 0) {
@@ -48,4 +48,4 @@ function smallestNumberWithProduct(num, t) {
   return smallest(need, Math.max(n + 1, fewest(need)));
 }
 
-module.exports = { smallestNumberWithProduct };
+module.exports = { smallestNumber };

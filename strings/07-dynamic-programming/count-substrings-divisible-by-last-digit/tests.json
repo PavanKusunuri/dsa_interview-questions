@@ -1,5 +1,5 @@
 {
-  "fn": "count_divisible_by_last_digit",
+  "fn": "count_substrings",
   "cases": [
     [["12936"], 11],
     [["5701283"], 18],

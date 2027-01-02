@@ -1,4 +1,4 @@
-def longest_palindrome_concat(s: str, t: str) -> int:
+def longest_palindrome(s: str, t: str) -> int:
     def starting(w: str) -> list[int]:
         best = [0] * (len(w) + 1)
         for centre in range(2 * len(w) - 1):

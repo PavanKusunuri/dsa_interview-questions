@@ -1,5 +1,5 @@
 {
-  "fn": "min_operations_to_root",
+  "fn": "min_operations",
   "cases": [
     [[["d1/", "d2/", "../", "d21/", "./"]], 2],
     [[["d1/", "../", "../", "../"]], 0]

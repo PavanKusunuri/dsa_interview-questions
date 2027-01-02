@@ -1,4 +1,4 @@
-def validate_score(events: list[str]) -> list[int]:
+def score_validator(events: list[str]) -> list[int]:
     score = wickets = 0
     for event in events:
         if wickets == 10:

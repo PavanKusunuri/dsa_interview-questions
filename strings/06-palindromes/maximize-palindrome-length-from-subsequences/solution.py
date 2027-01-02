@@ -1,4 +1,4 @@
-def longest_palindrome_two(word1: str, word2: str) -> int:
+def longest_palindrome(word1: str, word2: str) -> int:
     s, split = word1 + word2, len(word1)
     n, best = len(s), 0
     dp = [[0] * n for _ in range(n)]

@@ -1,4 +1,4 @@
-function validateScore(events) {
+function scoreValidator(events) {
   let score = 0;
   let wickets = 0;
   for (const event of events) {
@@ -10,4 +10,4 @@ function validateScore(events) {
   return [score, wickets];
 }
 
-module.exports = { validateScore };
+module.exports = { scoreValidator };

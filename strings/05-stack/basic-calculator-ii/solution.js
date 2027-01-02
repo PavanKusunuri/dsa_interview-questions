@@ -1,4 +1,4 @@
-function calculateIi(s) {
+function calculate(s) {
   const stack = [];
   let number = 0;
   let operator = '+';
@@ -17,4 +17,4 @@ function calculateIi(s) {
   return stack.reduce((a, b) => a + b, 0);
 }
 
-module.exports = { calculateIi };
+module.exports = { calculate };

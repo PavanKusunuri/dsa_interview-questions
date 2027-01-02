@@ -1,4 +1,4 @@
-def largest_k_palindrome(n: int, k: int) -> str:
+def largest_palindrome(n: int, k: int) -> str:
     half = (n + 1) // 2
     power = [1] * n
     for i in range(1, n):

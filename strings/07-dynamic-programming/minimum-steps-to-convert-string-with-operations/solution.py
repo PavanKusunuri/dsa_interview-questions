@@ -1,6 +1,6 @@
 from collections import Counter
 
-def min_conversion_operations(word1: str, word2: str) -> int:
+def min_operations(word1: str, word2: str) -> int:
     n = len(word1)
 
     def cost(a: str, b: str) -> int:

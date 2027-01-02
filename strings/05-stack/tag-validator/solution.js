@@ -1,4 +1,4 @@
-function isValidCode(code) {
+function isValid(code) {
   const stack = [];
   let i = 0;
   const matchAt = (pattern) => {
@@ -28,4 +28,4 @@ function isValidCode(code) {
   return code.length > 0 && !stack.length;
 }
 
-module.exports = { isValidCode };
+module.exports = { isValid };

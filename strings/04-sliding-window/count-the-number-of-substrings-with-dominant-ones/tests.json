@@ -1,5 +1,5 @@
 {
-  "fn": "number_of_dominant_substrings",
+  "fn": "number_of_substrings",
   "cases": [
     [["00011"], 5],
     [["101101"], 16]

@@ -1,4 +1,4 @@
-function findSubstringInWraproundstring(s) {
+function findSubstringInWraproundString(s) {
   const longest = {};
   let run = 0;
   for (let i = 0; i < s.length; i++) {
@@ -8,4 +8,4 @@ function findSubstringInWraproundstring(s) {
   return Object.values(longest).reduce((a, b) => a + b, 0);
 }
 
-module.exports = { findSubstringInWraproundstring };
+module.exports = { findSubstringInWraproundString };

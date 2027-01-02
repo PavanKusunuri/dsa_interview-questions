@@ -1,4 +1,4 @@
-def smallest_after_removals(s: str) -> str:
+def lexicographically_smallest_string(s: str) -> str:
     n = len(s)
 
     def pairs(a: str, b: str) -> bool:

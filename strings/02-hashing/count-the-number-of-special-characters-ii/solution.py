@@ -1,6 +1,6 @@
 from string import ascii_lowercase
 
-def number_of_special_chars_ordered(word: str) -> int:
+def number_of_special_chars(word: str) -> int:
     last = {c: i for i, c in enumerate(word)}
     first: dict[str, int] = {}
     for i, c in enumerate(word):

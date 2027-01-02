@@ -1,4 +1,4 @@
-function removeAdjacentDuplicates(s) {
+function removeDuplicates(s) {
   const stack = [];
   for (const c of s) {
     if (stack[stack.length - 1] === c) stack.pop();
@@ -7,4 +7,4 @@ function removeAdjacentDuplicates(s) {
   return stack.join('');
 }
 
-module.exports = { removeAdjacentDuplicates };
+module.exports = { removeDuplicates };

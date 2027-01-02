@@ -1,5 +1,5 @@
 {
-  "fn": "get_smallest_by_swap",
+  "fn": "get_smallest_string",
   "cases": [
     [["45320"], "43520"],
     [["001"], "001"]

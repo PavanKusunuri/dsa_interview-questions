@@ -1,5 +1,5 @@
 {
-  "fn": "lex_greater_palindrome",
+  "fn": "lex_palindromic_permutation",
   "cases": [
     [["baba", "abba"], "baab"],
     [["baba", "bbaa"], ""],

@@ -1,4 +1,4 @@
-function longestPalindromeWords(words) {
+function longestPalindrome(words) {
   const waiting = new Map();
   let length = 0;
   for (const word of words) {
@@ -12,4 +12,4 @@ function longestPalindromeWords(words) {
   return length + (middle ? 2 : 0);
 }
 
-module.exports = { longestPalindromeWords };
+module.exports = { longestPalindrome };

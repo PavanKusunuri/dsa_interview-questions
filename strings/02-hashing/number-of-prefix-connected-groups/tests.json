@@ -1,5 +1,5 @@
 {
-  "fn": "prefix_connected_groups",
+  "fn": "prefix_connected",
   "cases": [
     [[["apple", "apply", "banana", "bandit"], 2], 2],
     [[["car", "cat", "cartoon"], 3], 1],

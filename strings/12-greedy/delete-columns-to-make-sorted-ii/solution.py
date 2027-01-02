@@ -1,4 +1,4 @@
-def min_deletion_size_ii(strs: list[str]) -> int:
+def min_deletion_size(strs: list[str]) -> int:
     settled = [False] * (len(strs) - 1)
     deleted = 0
     for column in zip(*strs):

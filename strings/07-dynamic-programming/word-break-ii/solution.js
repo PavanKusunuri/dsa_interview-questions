@@ -1,4 +1,4 @@
-function wordBreakSentences(s, wordDict) {
+function wordBreak(s, wordDict) {
   const words = new Set(wordDict);
   const memo = new Map();
   const solve = (i) => {
@@ -16,4 +16,4 @@ function wordBreakSentences(s, wordDict) {
   return solve(0);
 }
 
-module.exports = { wordBreakSentences };
+module.exports = { wordBreak };

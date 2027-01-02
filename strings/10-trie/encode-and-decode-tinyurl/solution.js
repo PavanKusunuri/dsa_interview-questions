@@ -1,7 +1,7 @@
 const ALPHABET = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const PREFIX = 'http://tinyurl.com/';
 
-class TinyUrl {
+class Codec {
   constructor() {
     this.codeOf = new Map();
     this.urlOf = new Map();
@@ -26,4 +26,9 @@ class TinyUrl {
   }
 }
 
-module.exports = { TinyUrl };
+// LeetCode's JavaScript shape is a pair of functions
+const codec = new Codec();
+const encode = (longUrl) => codec.encode(longUrl);
+const decode = (shortUrl) => codec.decode(shortUrl);
+
+module.exports = { Codec, encode, decode };

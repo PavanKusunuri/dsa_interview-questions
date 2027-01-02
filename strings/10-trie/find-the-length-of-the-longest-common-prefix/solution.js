@@ -1,4 +1,4 @@
-function longestCommonPrefixLength(arr1, arr2) {
+function longestCommonPrefix(arr1, arr2) {
   const prefixes = new Set();
   for (const x of arr1) {
     const s = String(x);
@@ -17,4 +17,4 @@ function longestCommonPrefixLength(arr1, arr2) {
   return best;
 }
 
-module.exports = { longestCommonPrefixLength };
+module.exports = { longestCommonPrefix };

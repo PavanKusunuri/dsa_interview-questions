@@ -57,4 +57,4 @@ function roundTrip(values) {
   return levelOrder(deserialize(serialize(build(values))));
 }
 
-module.exports = { roundTrip };
+module.exports = { roundTrip, serialize, deserialize };

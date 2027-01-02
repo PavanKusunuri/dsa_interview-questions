@@ -1,4 +1,4 @@
-function longestCommonPrefixAfterRemoval(words, k) {
+function longestCommonPrefix(words, k) {
   const root = { count: words.length, next: new Map() };
   for (const word of words) {
     let node = root;
@@ -30,4 +30,4 @@ function longestCommonPrefixAfterRemoval(words, k) {
   });
 }
 
-module.exports = { longestCommonPrefixAfterRemoval };
+module.exports = { longestCommonPrefix };

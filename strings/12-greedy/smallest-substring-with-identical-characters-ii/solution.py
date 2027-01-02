@@ -1,6 +1,6 @@
 from itertools import groupby
 
-def min_run_length(s: str, num_ops: int) -> int:
+def min_length(s: str, num_ops: int) -> int:
     runs = [sum(1 for _ in g) for _, g in groupby(s)]
     mismatch = sum(int(c) != i % 2 for i, c in enumerate(s))
 

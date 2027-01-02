@@ -1,4 +1,4 @@
-function maxPalindromeProduct(s) {
+function maxProduct(s) {
   const sizes = [];
   for (let mask = 1; mask < 1 << s.length; mask++) {
     const sub = [...s].filter((_, i) => (mask >> i) & 1);
@@ -13,4 +13,4 @@ function maxPalindromeProduct(s) {
   return best;
 }
 
-module.exports = { maxPalindromeProduct };
+module.exports = { maxProduct };

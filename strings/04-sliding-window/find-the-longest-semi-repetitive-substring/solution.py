@@ -1,4 +1,4 @@
-def longest_semi_repetitive(s: str) -> int:
+def longest_semi_repetitive_substring(s: str) -> int:
     left = pair = 0
     best = 1
     for i in range(1, len(s)):

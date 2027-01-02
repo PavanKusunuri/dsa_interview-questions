@@ -1,4 +1,4 @@
-def number_of_ways_to_transform(s: str, t: str, k: int) -> int:
+def number_of_ways(s: str, t: str, k: int) -> int:
     mod, n = 10**9 + 7, len(s)
     fail, j = [0] * n, 0
     for i in range(1, n):

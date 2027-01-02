@@ -1,4 +1,4 @@
-def remove_duplicates_k(s: str, k: int) -> str:
+def remove_duplicates(s: str, k: int) -> str:
     stack: list[list] = []
     for c in s:
         if stack and stack[-1][0] == c:

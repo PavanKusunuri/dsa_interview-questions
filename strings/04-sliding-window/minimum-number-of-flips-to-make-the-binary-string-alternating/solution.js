@@ -1,4 +1,4 @@
-function minFlipsRotating(s) {
+function minFlips(s) {
   const n = s.length;
   let mismatch = 0;
   let best = n;
@@ -10,4 +10,4 @@ function minFlipsRotating(s) {
   return best;
 }
 
-module.exports = { minFlipsRotating };
+module.exports = { minFlips };

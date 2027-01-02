@@ -1,4 +1,4 @@
-function minimumChangesSemiPalindromes(s, k) {
+function minimumChanges(s, k) {
   const n = s.length;
   const cost = (i, j) => {
     const length = j - i;
@@ -29,4 +29,4 @@ function minimumChangesSemiPalindromes(s, k) {
   return dp[n];
 }
 
-module.exports = { minimumChangesSemiPalindromes };
+module.exports = { minimumChanges };

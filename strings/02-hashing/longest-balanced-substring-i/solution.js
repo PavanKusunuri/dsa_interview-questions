@@ -1,4 +1,4 @@
-function longestBalancedAny(s) {
+function longestBalanced(s) {
   let best = 0;
   for (let i = 0; i < s.length; i++) {
     const count = new Map();
@@ -13,4 +13,4 @@ function longestBalancedAny(s) {
   return best;
 }
 
-module.exports = { longestBalancedAny };
+module.exports = { longestBalanced };

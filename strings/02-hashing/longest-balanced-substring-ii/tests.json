@@ -1,5 +1,5 @@
 {
-  "fn": "longest_balanced_abc",
+  "fn": "longest_balanced",
   "cases": [
     [["abbac"], 4],
     [["aabcc"], 3],

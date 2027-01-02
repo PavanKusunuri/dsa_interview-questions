@@ -1,4 +1,4 @@
-def min_insertions_balance(s: str) -> int:
+def min_insertions(s: str) -> int:
     inserted = need = 0
     for c in s:
         if c == "(":

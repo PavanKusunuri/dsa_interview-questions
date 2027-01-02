@@ -1,5 +1,5 @@
 {
-  "fn": "evaluate_lisp",
+  "fn": "evaluate",
   "cases": [
     [["(let x 2 (mult x (let x 3 y 4 (add x y))))"], 14],
     [["(let x 3 x 2 x)"], 2],

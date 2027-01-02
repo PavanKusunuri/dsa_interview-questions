@@ -1,4 +1,4 @@
-function minOperationsToEqual(s1, s2, x) {
+function minOperations(s1, s2, x) {
   const where = [];
   for (let i = 0; i < s1.length; i++) if (s1[i] !== s2[i]) where.push(i);
   if (where.length % 2) return -1;
@@ -13,4 +13,4 @@ function minOperationsToEqual(s1, s2, x) {
   return current / 2;
 }
 
-module.exports = { minOperationsToEqual };
+module.exports = { minOperations };

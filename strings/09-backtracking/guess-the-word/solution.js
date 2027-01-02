@@ -1,6 +1,8 @@
 const matches = (a, b) => [...a].filter((c, i) => c === b[i]).length;
 
-function findSecretWord(words, guess) {
+function findSecretWord(words, master) {
+  // LeetCode passes a Master with guess(); a plain function works too
+  const guess = typeof master === 'function' ? master : (word) => master.guess(word);
   let candidates = [...words];
   while (candidates.length) {
     let best = null;

@@ -1,4 +1,4 @@
-function smallestAfterRemovals(s) {
+function lexicographicallySmallestString(s) {
   const n = s.length;
   const pairs = (a, b) => {
     const gap = Math.abs(a.charCodeAt(0) - b.charCodeAt(0));
@@ -25,4 +25,4 @@ function smallestAfterRemovals(s) {
   return best[0];
 }
 
-module.exports = { smallestAfterRemovals };
+module.exports = { lexicographicallySmallestString };

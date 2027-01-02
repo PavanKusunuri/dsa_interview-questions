@@ -15,7 +15,7 @@ output: "1(2(4))(3)"
 
 ## Approach
 
-A left child's brackets must stay when there is a right child (`()`), so the two can be told apart. The tree is given here as a level-order array.
+A left child's brackets must stay when there is a right child (`()`), so the two can be told apart.
 
 ## Complexity
 

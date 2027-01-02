@@ -1,4 +1,4 @@
-function findWordsInBoard(board, words) {
+function findWords(board, words) {
   const root = new Map();
   for (const word of words) {
     let node = root;
@@ -29,4 +29,4 @@ function findWordsInBoard(board, words) {
   return found;
 }
 
-module.exports = { findWordsInBoard };
+module.exports = { findWords };

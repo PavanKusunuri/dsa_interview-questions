@@ -1,4 +1,4 @@
-function isWildcardMatch(s, p) {
+function isMatch(s, p) {
   let i = 0;
   let j = 0;
   let star = -1;
@@ -19,4 +19,4 @@ function isWildcardMatch(s, p) {
   return j === p.length;
 }
 
-module.exports = { isWildcardMatch };
+module.exports = { isMatch };

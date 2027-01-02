@@ -1,4 +1,4 @@
-function minDeletionsQueries(s, queries) {
+function minDeletions(s, queries) {
   const n = s.length;
   const chars = [...s];
   const tree = new Int32Array(n + 1);
@@ -29,4 +29,4 @@ function minDeletionsQueries(s, queries) {
   return result;
 }
 
-module.exports = { minDeletionsQueries };
+module.exports = { minDeletions };

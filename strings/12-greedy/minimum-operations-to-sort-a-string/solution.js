@@ -1,4 +1,4 @@
-function minSortOperations(s) {
+function minOperations(s) {
   const sorted = [...s].sort();
   if (sorted.join('') === s) return 0;
   if (s.length === 2) return -1;
@@ -8,4 +8,4 @@ function minSortOperations(s) {
   return !s.slice(0, -1).includes(low) && !s.slice(1).includes(high) ? 3 : 2;
 }
 
-module.exports = { minSortOperations };
+module.exports = { minOperations };

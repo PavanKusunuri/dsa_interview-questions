@@ -1,4 +1,4 @@
-def min_operations_to_root(logs: list[str]) -> int:
+def min_operations(logs: list[str]) -> int:
     depth = 0
     for log in logs:
         if log == "../":

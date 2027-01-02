@@ -1,5 +1,5 @@
 {
-  "fn": "longest_common_prefix_after_removal",
+  "fn": "longest_common_prefix",
   "cases": [
     [[["jump", "run", "run", "jump", "run"], 2], [3, 4, 4, 3, 4]],
     [[["dog", "racer", "car"], 2], [0, 0, 0]]

@@ -1,5 +1,5 @@
 {
-  "fn": "num_decodings_wildcard",
+  "fn": "num_decodings",
   "cases": [
     [["*"], 9],
     [["1*"], 18],

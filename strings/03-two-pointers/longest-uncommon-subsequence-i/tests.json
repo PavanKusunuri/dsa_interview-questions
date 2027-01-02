@@ -1,5 +1,6 @@
 {
-  "fn": "find_lus_length_pair",
+  "fn": "find_lu_slength",
+  "js": "findLUSlength",
   "cases": [
     [["aba", "cdc"], 3],
     [["aaa", "aaa"], -1]

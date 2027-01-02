@@ -1,6 +1,6 @@
 from bisect import bisect_right
 
-def count_k_constraint_queries(s: str, k: int, queries: list[list[int]]) -> list[int]:
+def count_k_constraint_substrings(s: str, k: int, queries: list[list[int]]) -> list[int]:
     count = [0, 0]
     left, start, prefix = 0, [], [0]
     for right, c in enumerate(s):

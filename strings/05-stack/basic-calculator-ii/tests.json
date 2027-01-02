@@ -1,5 +1,5 @@
 {
-  "fn": "calculate_ii",
+  "fn": "calculate",
   "cases": [
     [["3+2*2"], 7],
     [[" 3/2 "], 1],

@@ -1,20 +1,37 @@
-class FileReader:
-    def __init__(self, content: str):
-        self._content, self._offset = content, 0
-        self._buffer, self._position = "", 0
+class Reader:
+    """LeetCode's read(buf, n), called repeatedly. There, read4 is a global the judge defines."""
 
-    def _read4(self) -> str:
-        chunk = self._content[self._offset:self._offset + 4]
-        self._offset += len(chunk)
-        return chunk
+    def __init__(self, read4):
+        self._read4 = read4
+        self._buffer, self._position, self._size = [""] * 4, 0, 0
+
+    def read(self, buf: list[str], n: int) -> int:
+        total = 0
+        while total < n:
+            if self._position == self._size:
+                self._size, self._position = self._read4(self._buffer), 0
+                if not self._size:
+                    break
+            buf[total] = self._buffer[self._position]
+            total += 1
+            self._position += 1
+        return total
+
+class FileReader:
+    """Used by the tests: build read4 over a string and return the text read."""
+
+    def __init__(self, content: str):
+        offset = 0
+
+        def read4(buf4):
+            nonlocal offset
+            chunk = content[offset:offset + 4]
+            buf4[:len(chunk)] = chunk
+            offset += len(chunk)
+            return len(chunk)
+
+        self._reader = Reader(read4)
 
     def read(self, n: int) -> str:
-        result = []
-        while len(result) < n:
-            if self._position == len(self._buffer):
-                self._buffer, self._position = self._read4(), 0
-                if not self._buffer:
-                    break
-            result.append(self._buffer[self._position])
-            self._position += 1
-        return "".join(result)
+        buf = [""] * n
+        return "".join(buf[:self._reader.read(buf, n)])

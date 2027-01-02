@@ -1,4 +1,4 @@
-function longestPalindromicPath(n, edges, label) {
+function maxLen(n, edges, label) {
   const graph = Array.from({ length: n }, () => []);
   for (const [a, b] of edges) {
     graph[a].push(b);
@@ -33,4 +33,4 @@ function longestPalindromicPath(n, edges, label) {
   return best;
 }
 
-module.exports = { longestPalindromicPath };
+module.exports = { maxLen };

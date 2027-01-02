@@ -1,6 +1,6 @@
 import re
 
-def is_valid_code(code: str) -> bool:
+def is_valid(code: str) -> bool:
     stack, i = [], 0
     while i < len(code):
         if i > 0 and not stack:

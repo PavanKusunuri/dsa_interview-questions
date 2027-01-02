@@ -1,4 +1,4 @@
-def two_letter_card_score(deck: list[str], x: str) -> int:
+def score(deck: list[str], x: str) -> int:
     first: dict[str, int] = {}
     second: dict[str, int] = {}
     both = 0

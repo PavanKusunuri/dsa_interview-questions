@@ -1,4 +1,4 @@
-function longestPalindromeLength(s) {
+function longestPalindrome(s) {
   const open = new Set();
   let pairs = 0;
   for (const c of s) {
@@ -8,4 +8,4 @@ function longestPalindromeLength(s) {
   return pairs + (open.size ? 1 : 0);
 }
 
-module.exports = { longestPalindromeLength };
+module.exports = { longestPalindrome };

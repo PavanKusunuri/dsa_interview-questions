@@ -1,4 +1,4 @@
-function minPartitionCost(s, encCost, flatCost) {
+function minCost(s, encCost, flatCost) {
   const ones = [0];
   for (const c of s) ones.push(ones[ones.length - 1] + (c === '1' ? 1 : 0));
   const solve = (low, high) => {
@@ -14,4 +14,4 @@ function minPartitionCost(s, encCost, flatCost) {
   return solve(0, s.length);
 }
 
-module.exports = { minPartitionCost };
+module.exports = { minCost };

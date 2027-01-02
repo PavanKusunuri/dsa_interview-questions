@@ -17,8 +17,6 @@ output: "UURL"
 
 Find the root path to each node as `L`/`R` moves. Drop the common prefix (that ends at the lowest common ancestor), then turn the rest of the start path into `U`s.
 
-The tree is given as a level-order array.
-
 ## Complexity
 
 - Time: O(n)

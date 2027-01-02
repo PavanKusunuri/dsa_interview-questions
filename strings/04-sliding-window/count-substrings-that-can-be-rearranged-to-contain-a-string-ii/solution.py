@@ -1,4 +1,4 @@
-def valid_substring_count_large(word1: str, word2: str) -> int:
+def valid_substring_count(word1: str, word2: str) -> int:
     need = [0] * 26
     for c in word2:
         need[ord(c) - 97] += 1

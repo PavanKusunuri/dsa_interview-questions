@@ -1,4 +1,4 @@
-function possibleOriginals(word, k) {
+function possibleStringCount(word, k) {
   const mod = 1000000007n;
   const runs = word.match(/(.)\1*/g).map((run) => run.length);
   let total = 1n;
@@ -16,4 +16,4 @@ function possibleOriginals(word, k) {
   return (Number(total) - short + m) % m;
 }
 
-module.exports = { possibleOriginals };
+module.exports = { possibleStringCount };
