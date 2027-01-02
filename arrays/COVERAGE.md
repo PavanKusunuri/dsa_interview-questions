@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1470**
+- Solved under `arrays/`: **1515**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **563** (278 free, 285 Premium)
+- Not solved yet: **518** (233 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1470 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1515 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -259,59 +259,14 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3549. [Multiply Two Polynomials](https://leetcode.com/problems/multiply-two-polynomials/) (Hard, Premium)
 - [ ] 3555. [Smallest Subarray to Sort in Every Sliding Window](https://leetcode.com/problems/smallest-subarray-to-sort-in-every-sliding-window/) (Medium, Premium)
 - [ ] 3565. [Sequential Grid Path Cover](https://leetcode.com/problems/sequential-grid-path-cover/) (Medium, Premium)
-- [ ] 3578. [Count Partitions With Max-Min Difference at Most K](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/) (Medium)
-- [ ] 3583. [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) (Medium)
-- [ ] 3584. [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) (Medium)
-- [ ] 3585. [Find Weighted Median Node in Tree](https://leetcode.com/problems/find-weighted-median-node-in-tree/) (Hard)
-- [ ] 3587. [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) (Medium)
-- [ ] 3588. [Find Maximum Area of a Triangle](https://leetcode.com/problems/find-maximum-area-of-a-triangle/) (Medium)
-- [ ] 3589. [Count Prime-Gap Balanced Subarrays](https://leetcode.com/problems/count-prime-gap-balanced-subarrays/) (Medium)
-- [ ] 3590. [Kth Smallest Path XOR Sum](https://leetcode.com/problems/kth-smallest-path-xor-sum/) (Hard)
-- [ ] 3591. [Check if Any Element Has Prime Frequency](https://leetcode.com/problems/check-if-any-element-has-prime-frequency/) (Easy)
-- [ ] 3592. [Inverse Coin Change](https://leetcode.com/problems/inverse-coin-change/) (Medium)
-- [ ] 3593. [Minimum Increments to Equalize Leaf Paths](https://leetcode.com/problems/minimum-increments-to-equalize-leaf-paths/) (Medium)
-- [ ] 3594. [Minimum Time to Transport All Individuals](https://leetcode.com/problems/minimum-time-to-transport-all-individuals/) (Hard)
 - [ ] 3595. [Once Twice](https://leetcode.com/problems/once-twice/) (Medium, Premium)
-- [ ] 3599. [Partition Array to Minimize XOR](https://leetcode.com/problems/partition-array-to-minimize-xor/) (Medium)
-- [ ] 3603. [Minimum Cost Path with Alternating Directions II](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-ii/) (Medium)
-- [ ] 3605. [Minimum Stability Factor of Array](https://leetcode.com/problems/minimum-stability-factor-of-array/) (Hard)
-- [ ] 3607. [Power Grid Maintenance](https://leetcode.com/problems/power-grid-maintenance/) (Medium)
 - [ ] 3610. [Minimum Number of Primes to Sum to Target](https://leetcode.com/problems/minimum-number-of-primes-to-sum-to-target/) (Medium, Premium)
 - [ ] 3616. [Number of Student Replacements](https://leetcode.com/problems/number-of-student-replacements/) (Medium, Premium)
-- [ ] 3618. [Split Array by Prime Indices](https://leetcode.com/problems/split-array-by-prime-indices/) (Medium)
-- [ ] 3619. [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) (Medium)
-- [ ] 3620. [Network Recovery Pathways](https://leetcode.com/problems/network-recovery-pathways/) (Hard)
-- [ ] 3623. [Count Number of Trapezoids I](https://leetcode.com/problems/count-number-of-trapezoids-i/) (Medium)
-- [ ] 3624. [Number of Integers With Popcount-Depth Equal to K II](https://leetcode.com/problems/number-of-integers-with-popcount-depth-equal-to-k-ii/) (Hard)
-- [ ] 3625. [Count Number of Trapezoids II](https://leetcode.com/problems/count-number-of-trapezoids-ii/) (Hard)
-- [ ] 3627. [Maximum Median Sum of Subsequences of Size 3](https://leetcode.com/problems/maximum-median-sum-of-subsequences-of-size-3/) (Medium)
-- [ ] 3629. [Minimum Jumps to Reach End via Prime Teleportation](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) (Medium)
-- [ ] 3630. [Partition Array for Maximum XOR and AND](https://leetcode.com/problems/partition-array-for-maximum-xor-and-and/) (Hard)
 - [ ] 3631. [Sort Threats by Severity and Exploitability](https://leetcode.com/problems/sort-threats-by-severity-and-exploitability/) (Medium, Premium)
 - [ ] 3632. [Subarrays with XOR at Least K](https://leetcode.com/problems/subarrays-with-xor-at-least-k/) (Hard, Premium)
-- [ ] 3633. [Earliest Finish Time for Land and Water Rides I](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/) (Easy)
-- [ ] 3634. [Minimum Removals to Balance Array](https://leetcode.com/problems/minimum-removals-to-balance-array/) (Medium)
-- [ ] 3635. [Earliest Finish Time for Land and Water Rides II](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii/) (Medium)
-- [ ] 3636. [Threshold Majority Queries](https://leetcode.com/problems/threshold-majority-queries/) (Hard)
-- [ ] 3637. [Trionic Array I](https://leetcode.com/problems/trionic-array-i/) (Easy)
-- [ ] 3638. [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) (Medium)
-- [ ] 3639. [Minimum Time to Activate String](https://leetcode.com/problems/minimum-time-to-activate-string/) (Medium)
-- [ ] 3640. [Trionic Array II](https://leetcode.com/problems/trionic-array-ii/) (Hard)
 - [ ] 3641. [Longest Semi-Repeating Subarray](https://leetcode.com/problems/longest-semi-repeating-subarray/) (Medium, Premium)
-- [ ] 3643. [Flip Square Submatrix Vertically](https://leetcode.com/problems/flip-square-submatrix-vertically/) (Easy)
-- [ ] 3644. [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) (Medium)
-- [ ] 3645. [Maximum Total from Optimal Activation Order](https://leetcode.com/problems/maximum-total-from-optimal-activation-order/) (Medium)
 - [ ] 3647. [Maximum Weight in Two Bags](https://leetcode.com/problems/maximum-weight-in-two-bags/) (Medium, Premium)
-- [ ] 3649. [Number of Perfect Pairs](https://leetcode.com/problems/number-of-perfect-pairs/) (Medium)
-- [ ] 3651. [Minimum Cost Path with Teleportations](https://leetcode.com/problems/minimum-cost-path-with-teleportations/) (Hard)
-- [ ] 3652. [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) (Medium)
-- [ ] 3653. [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) (Medium)
-- [ ] 3654. [Minimum Sum After Divisible Sum Deletions](https://leetcode.com/problems/minimum-sum-after-divisible-sum-deletions/) (Medium)
-- [ ] 3655. [XOR After Range Multiplication Queries II](https://leetcode.com/problems/xor-after-range-multiplication-queries-ii/) (Hard)
 - [ ] 3656. [Determine if a Simple Graph Exists](https://leetcode.com/problems/determine-if-a-simple-graph-exists/) (Medium, Premium)
-- [ ] 3659. [Partition Array Into K-Distinct Groups](https://leetcode.com/problems/partition-array-into-k-distinct-groups/) (Medium)
-- [ ] 3660. [Jump Game IX](https://leetcode.com/problems/jump-game-ix/) (Medium)
-- [ ] 3661. [Maximum Walls Destroyed by Robots](https://leetcode.com/problems/maximum-walls-destroyed-by-robots/) (Hard)
 - [ ] 3663. [Find The Least Frequent Digit](https://leetcode.com/problems/find-the-least-frequent-digit/) (Easy)
 - [ ] 3665. [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) (Medium)
 - [ ] 3667. [Sort Array By Absolute Value](https://leetcode.com/problems/sort-array-by-absolute-value/) (Easy, Premium)
