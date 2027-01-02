@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **750**
+- Solved under `arrays/`: **795**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1283** (998 free, 285 Premium)
+- Not solved yet: **1238** (953 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (750 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (795 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -135,56 +135,11 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 1966. [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) (Medium, Premium)
 - [ ] 1983. [Widest Pair of Indices With Equal Range Sum](https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/) (Medium, Premium)
 - [ ] 1989. [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) (Medium, Premium)
-- [ ] 1992. [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) (Medium)
-- [ ] 1993. [Operations on Tree](https://leetcode.com/problems/operations-on-tree/) (Medium)
-- [ ] 1994. [The Number of Good Subsets](https://leetcode.com/problems/the-number-of-good-subsets/) (Hard)
-- [ ] 1995. [Count Special Quadruplets](https://leetcode.com/problems/count-special-quadruplets/) (Easy)
-- [ ] 1996. [The Number of Weak Characters in the Game](https://leetcode.com/problems/the-number-of-weak-characters-in-the-game/) (Medium)
-- [ ] 1997. [First Day Where You Have Been in All the Rooms](https://leetcode.com/problems/first-day-where-you-have-been-in-all-the-rooms/) (Medium)
-- [ ] 1998. [GCD Sort of an Array](https://leetcode.com/problems/gcd-sort-of-an-array/) (Hard)
-- [ ] 2001. [Number of Pairs of Interchangeable Rectangles](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles/) (Medium)
-- [ ] 2003. [Smallest Missing Genetic Value in Each Subtree](https://leetcode.com/problems/smallest-missing-genetic-value-in-each-subtree/) (Hard)
-- [ ] 2006. [Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/) (Easy)
-- [ ] 2007. [Find Original Array From Doubled Array](https://leetcode.com/problems/find-original-array-from-doubled-array/) (Medium)
-- [ ] 2008. [Maximum Earnings From Taxi](https://leetcode.com/problems/maximum-earnings-from-taxi/) (Medium)
-- [ ] 2009. [Minimum Number of Operations to Make Array Continuous](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous/) (Hard)
-- [ ] 2012. [Sum of Beauty in the Array](https://leetcode.com/problems/sum-of-beauty-in-the-array/) (Medium)
-- [ ] 2013. [Detect Squares](https://leetcode.com/problems/detect-squares/) (Medium)
 - [ ] 2015. [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) (Medium, Premium)
-- [ ] 2016. [Maximum Difference Between Increasing Elements](https://leetcode.com/problems/maximum-difference-between-increasing-elements/) (Easy)
-- [ ] 2017. [Grid Game](https://leetcode.com/problems/grid-game/) (Medium)
-- [ ] 2018. [Check if Word Can Be Placed In Crossword](https://leetcode.com/problems/check-if-word-can-be-placed-in-crossword/) (Medium)
 - [ ] 2021. [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) (Medium, Premium)
-- [ ] 2022. [Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array/) (Easy)
-- [ ] 2025. [Maximum Number of Ways to Partition an Array](https://leetcode.com/problems/maximum-number-of-ways-to-partition-an-array/) (Hard)
-- [ ] 2028. [Find Missing Observations](https://leetcode.com/problems/find-missing-observations/) (Medium)
-- [ ] 2029. [Stone Game IX](https://leetcode.com/problems/stone-game-ix/) (Medium)
 - [ ] 2031. [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) (Medium, Premium)
-- [ ] 2032. [Two Out of Three](https://leetcode.com/problems/two-out-of-three/) (Easy)
-- [ ] 2033. [Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/) (Medium)
-- [ ] 2035. [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) (Hard)
 - [ ] 2036. [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) (Medium, Premium)
-- [ ] 2037. [Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/) (Easy)
-- [ ] 2039. [The Time When the Network Becomes Idle](https://leetcode.com/problems/the-time-when-the-network-becomes-idle/) (Medium)
-- [ ] 2040. [Kth Smallest Product of Two Sorted Arrays](https://leetcode.com/problems/kth-smallest-product-of-two-sorted-arrays/) (Hard)
-- [ ] 2043. [Simple Bank System](https://leetcode.com/problems/simple-bank-system/) (Medium)
-- [ ] 2044. [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) (Medium)
-- [ ] 2049. [Count Nodes With the Highest Score](https://leetcode.com/problems/count-nodes-with-the-highest-score/) (Medium)
-- [ ] 2050. [Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii/) (Hard)
-- [ ] 2054. [Two Best Non-Overlapping Events](https://leetcode.com/problems/two-best-non-overlapping-events/) (Medium)
-- [ ] 2057. [Smallest Index With Equal Value](https://leetcode.com/problems/smallest-index-with-equal-value/) (Easy)
-- [ ] 2059. [Minimum Operations to Convert Number](https://leetcode.com/problems/minimum-operations-to-convert-number/) (Medium)
 - [ ] 2061. [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) (Medium, Premium)
-- [ ] 2064. [Minimized Maximum of Products Distributed to Any Store](https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/) (Medium)
-- [ ] 2065. [Maximum Path Quality of a Graph](https://leetcode.com/problems/maximum-path-quality-of-a-graph/) (Hard)
-- [ ] 2070. [Most Beautiful Item for Each Query](https://leetcode.com/problems/most-beautiful-item-for-each-query/) (Medium)
-- [ ] 2071. [Maximum Number of Tasks You Can Assign](https://leetcode.com/problems/maximum-number-of-tasks-you-can-assign/) (Hard)
-- [ ] 2073. [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) (Easy)
-- [ ] 2078. [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) (Easy)
-- [ ] 2079. [Watering Plants](https://leetcode.com/problems/watering-plants/) (Medium)
-- [ ] 2080. [Range Frequency Queries](https://leetcode.com/problems/range-frequency-queries/) (Medium)
-- [ ] 2087. [Minimum Cost Homecoming of a Robot in a Grid](https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid/) (Medium)
-- [ ] 2088. [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) (Hard)
 - [ ] 2089. [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) (Easy)
 - [ ] 2090. [K Radius Subarray Averages](https://leetcode.com/problems/k-radius-subarray-averages/) (Medium)
 - [ ] 2091. [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array/) (Medium)

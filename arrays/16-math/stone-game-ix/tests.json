@@ -1,0 +1,8 @@
+{
+  "fn": "stone_game_i_x",
+  "cases": [
+    [[[2, 1]], true],
+    [[[2]], false],
+    [[[5, 1, 2, 4, 3]], false]
+  ]
+}
