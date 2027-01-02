@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1700**
+- Solved under `arrays/`: **1748**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **333** (48 free, 285 Premium)
+- Not solved yet: **285** (0 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1700 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1748 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -294,57 +294,9 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3991. [Sort Array Using Prefix Reversals](https://leetcode.com/problems/sort-array-using-prefix-reversals/) (Medium, Premium)
 - [ ] 4004. [Minimum Moves to Balance Circular Array II](https://leetcode.com/problems/minimum-moves-to-balance-circular-array-ii/) (Hard, Premium)
 - [ ] 4005. [Minimum Operations to Make Array Equal III](https://leetcode.com/problems/minimum-operations-to-make-array-equal-iii/) (Hard, Premium)
-- [ ] 4012. [Count of Unfinished Tasks After Each Shift](https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/) (Medium)
-- [ ] 4013. [Count Subarrays With Even Odd Ratio II](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-ii/) (Hard)
-- [ ] 4014. [Minimum Total Price After Applying Discounts](https://leetcode.com/problems/minimum-total-price-after-applying-discounts/) (Medium)
-- [ ] 4015. [Weighted Sum of a Tree](https://leetcode.com/problems/weighted-sum-of-a-tree/) (Medium)
-- [ ] 4016. [Maximum Area of Two Non-Overlapping Square Submatrices](https://leetcode.com/problems/maximum-area-of-two-non-overlapping-square-submatrices/) (Medium)
-- [ ] 4017. [Peaks in Array II](https://leetcode.com/problems/peaks-in-array-ii/) (Hard)
 - [ ] 4018. [Total Sum of Interaction Cost in Tree Groups II](https://leetcode.com/problems/total-sum-of-interaction-cost-in-tree-groups-ii/) (Hard, Premium)
-- [ ] 4020. [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i/) (Easy)
-- [ ] 4023. [Elevator Requests II](https://leetcode.com/problems/elevator-requests-ii/) (Hard)
-- [ ] 4024. [Nearest Available Drone](https://leetcode.com/problems/nearest-available-drone/) (Easy)
-- [ ] 4025. [Minimize the Maximum Waiting Time at Synchronized Traffic Lights](https://leetcode.com/problems/minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) (Medium)
-- [ ] 4027. [Elevator Requests III](https://leetcode.com/problems/elevator-requests-iii/) (Hard)
-- [ ] 4031. [Find All Numbers Disappeared in an Array II](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-ii/) (Medium)
-- [ ] 4032. [Longest Subarray With at Most K Distinct Prime Factors](https://leetcode.com/problems/longest-subarray-with-at-most-k-distinct-prime-factors/) (Medium)
-- [ ] 4033. [Valid K-Unique Subarrays I](https://leetcode.com/problems/valid-k-unique-subarrays-i/) (Hard)
-- [ ] 4034. [Minimum Bishop Moves to Reach Target](https://leetcode.com/problems/minimum-bishop-moves-to-reach-target/) (Medium)
-- [ ] 4035. [Maximum Valid Split Positions I](https://leetcode.com/problems/maximum-valid-split-positions-i/) (Medium)
-- [ ] 4037. [Maximum Valid Split Positions II](https://leetcode.com/problems/maximum-valid-split-positions-ii/) (Hard)
-- [ ] 4038. [Count Integers Appearing in a Single Block](https://leetcode.com/problems/count-integers-appearing-in-a-single-block/) (Easy)
-- [ ] 4039. [Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/) (Medium)
-- [ ] 4040. [Minimum Operations to Form Subset Sum I](https://leetcode.com/problems/minimum-operations-to-form-subset-sum-i/) (Medium)
-- [ ] 4041. [Minimum Operations to Form Subset Sum II](https://leetcode.com/problems/minimum-operations-to-form-subset-sum-ii/) (Hard)
 - [ ] 4042. [Valid K-Unique Subarrays II](https://leetcode.com/problems/valid-k-unique-subarrays-ii/) (Hard, Premium)
-- [ ] 4044. [Count Good Cyclic Rotations](https://leetcode.com/problems/count-good-cyclic-rotations/) (Medium)
-- [ ] 4045. [Count Robot Groups](https://leetcode.com/problems/count-robot-groups/) (Medium)
-- [ ] 4046. [Minimum Cost Path With At Most K Turns](https://leetcode.com/problems/minimum-cost-path-with-at-most-k-turns/) (Hard)
 - [ ] 4047. [Minimum Operations to Make XOR of All Elements Zero](https://leetcode.com/problems/minimum-operations-to-make-xor-of-all-elements-zero/) (Hard, Premium)
-- [ ] 4048. [Count Values With Equally Spaced Occurrences I](https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-i/) (Easy)
-- [ ] 4049. [Count Values With Equally Spaced Occurrences II](https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-ii/) (Medium)
-- [ ] 4051. [Count Subarrays with Distant Sums](https://leetcode.com/problems/count-subarrays-with-distant-sums/) (Hard)
-- [ ] 4052. [Cyclically Shift Rows and Columns](https://leetcode.com/problems/cyclically-shift-rows-and-columns/) (Easy)
-- [ ] 4053. [Minimum Operations to Make Every Element Palindromic](https://leetcode.com/problems/minimum-operations-to-make-every-element-palindromic/) (Medium)
-- [ ] 4054. [Count Shadow Pairs I](https://leetcode.com/problems/count-shadow-pairs-i/) (Medium)
-- [ ] 4055. [Count Shadow Pairs II](https://leetcode.com/problems/count-shadow-pairs-ii/) (Hard)
-- [ ] 4056. [Number of Intersecting Interval Pairs I](https://leetcode.com/problems/number-of-intersecting-interval-pairs-i/) (Easy)
-- [ ] 4057. [Number of Intersecting Interval Pairs II](https://leetcode.com/problems/number-of-intersecting-interval-pairs-ii/) (Medium)
-- [ ] 4058. [Maximum Pulse Value After One Subarray Rotation](https://leetcode.com/problems/maximum-pulse-value-after-one-subarray-rotation/) (Medium)
-- [ ] 4059. [Lexicographically Largest Power Array](https://leetcode.com/problems/lexicographically-largest-power-array/) (Hard)
-- [ ] 4061. [Minimum Queen Moves to Reach Target](https://leetcode.com/problems/minimum-queen-moves-to-reach-target/) (Easy)
-- [ ] 4062. [Transform Array Using Pair Operations](https://leetcode.com/problems/transform-array-using-pair-operations/) (Medium)
-- [ ] 4063. [Longest Subarray Divisible by K with At Most One Negation I](https://leetcode.com/problems/longest-subarray-divisible-by-k-with-at-most-one-negation-i/) (Medium)
-- [ ] 4064. [Longest Subarray Divisible by K with At Most One Negation II](https://leetcode.com/problems/longest-subarray-divisible-by-k-with-at-most-one-negation-ii/) (Hard)
-- [ ] 4065. [Rearrange Array by Removing Distinct Values](https://leetcode.com/problems/rearrange-array-by-removing-distinct-values/) (Easy)
-- [ ] 4066. [Maximum Equal Adjacent Pairs After at Most One Replacement](https://leetcode.com/problems/maximum-equal-adjacent-pairs-after-at-most-one-replacement/) (Medium)
-- [ ] 4067. [Longest Subarray With Restricted Pair Sums](https://leetcode.com/problems/longest-subarray-with-restricted-pair-sums/) (Medium)
-- [ ] 4068. [Maximize Meeting Earnings with Idle Gaps](https://leetcode.com/problems/maximize-meeting-earnings-with-idle-gaps/) (Hard)
 - [ ] 4069. [Best Time to Buy and Sell Stock with Cooldown II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown-ii/) (Medium, Premium)
-- [ ] 4099. [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) (Medium)
-- [ ] 4100. [Minimum Cost Path With Even XOR Parity](https://leetcode.com/problems/minimum-cost-path-with-even-xor-parity/) (Hard)
 - [ ] 4101. [Find All Numbers Disappeared in an Array III](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-iii/) (Medium, Premium)
-- [ ] 4103. [Remove Elements by Type and Color](https://leetcode.com/problems/remove-elements-by-type-and-color/) (Medium)
-- [ ] 4107. [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) (Medium)
-- [ ] 4109. [Count Valid Suffix Sorts II](https://leetcode.com/problems/count-valid-suffix-sorts-ii/) (Hard)
 - [ ] 4110. [Find the Maximum Length of Valid Subsequence III](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-iii/) (Medium, Premium)

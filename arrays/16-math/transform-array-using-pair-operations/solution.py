@@ -1,0 +1,2 @@
+def can_transform(source: list[int], target: list[int]) -> bool:
+    return sum(source) == sum(target)
