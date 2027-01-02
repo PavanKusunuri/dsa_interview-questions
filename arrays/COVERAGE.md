@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1110**
+- Solved under `arrays/`: **1155**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **923** (638 free, 285 Premium)
+- Not solved yet: **878** (593 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1110 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1155 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -197,59 +197,14 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2737. [Find the Closest Marked Node](https://leetcode.com/problems/find-the-closest-marked-node/) (Medium, Premium)
 - [ ] 2814. [Minimum Time Takes to Reach Destination Without Drowning](https://leetcode.com/problems/minimum-time-takes-to-reach-destination-without-drowning/) (Hard, Premium)
 - [ ] 2819. [Minimum Relative Loss After Buying Chocolates](https://leetcode.com/problems/minimum-relative-loss-after-buying-chocolates/) (Hard, Premium)
-- [ ] 2831. [Find the Longest Equal Subarray](https://leetcode.com/problems/find-the-longest-equal-subarray/) (Medium)
 - [ ] 2832. [Maximal Range That Each Element Is Maximum in It](https://leetcode.com/problems/maximal-range-that-each-element-is-maximum-in-it/) (Medium, Premium)
-- [ ] 2835. [Minimum Operations to Form Subsequence With Target Sum](https://leetcode.com/problems/minimum-operations-to-form-subsequence-with-target-sum/) (Hard)
-- [ ] 2836. [Maximize Value of Function in a Ball Passing Game](https://leetcode.com/problems/maximize-value-of-function-in-a-ball-passing-game/) (Hard)
 - [ ] 2838. [Maximum Coins Heroes Can Collect](https://leetcode.com/problems/maximum-coins-heroes-can-collect/) (Medium, Premium)
-- [ ] 2841. [Maximum Sum of Almost Unique Subarray](https://leetcode.com/problems/maximum-sum-of-almost-unique-subarray/) (Medium)
-- [ ] 2845. [Count of Interesting Subarrays](https://leetcode.com/problems/count-of-interesting-subarrays/) (Medium)
-- [ ] 2846. [Minimum Edge Weight Equilibrium Queries in a Tree](https://leetcode.com/problems/minimum-edge-weight-equilibrium-queries-in-a-tree/) (Hard)
-- [ ] 2848. [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) (Easy)
-- [ ] 2850. [Minimum Moves to Spread Stones Over Grid](https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid/) (Medium)
 - [ ] 2852. [Sum of Remoteness of All Cells](https://leetcode.com/problems/sum-of-remoteness-of-all-cells/) (Medium, Premium)
-- [ ] 2855. [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) (Easy)
-- [ ] 2856. [Minimum Array Length After Pair Removals](https://leetcode.com/problems/minimum-array-length-after-pair-removals/) (Medium)
-- [ ] 2857. [Count Pairs of Points With Distance k](https://leetcode.com/problems/count-pairs-of-points-with-distance-k/) (Medium)
-- [ ] 2859. [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) (Easy)
-- [ ] 2860. [Happy Students](https://leetcode.com/problems/happy-students/) (Medium)
-- [ ] 2861. [Maximum Number of Alloys](https://leetcode.com/problems/maximum-number-of-alloys/) (Medium)
-- [ ] 2862. [Maximum Element-Sum of a Complete Subset of Indices](https://leetcode.com/problems/maximum-element-sum-of-a-complete-subset-of-indices/) (Hard)
 - [ ] 2863. [Maximum Length of Semi-Decreasing Subarrays](https://leetcode.com/problems/maximum-length-of-semi-decreasing-subarrays/) (Medium, Premium)
-- [ ] 2865. [Beautiful Towers I](https://leetcode.com/problems/beautiful-towers-i/) (Medium)
-- [ ] 2866. [Beautiful Towers II](https://leetcode.com/problems/beautiful-towers-ii/) (Medium)
-- [ ] 2869. [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) (Easy)
-- [ ] 2870. [Minimum Number of Operations to Make Array Empty](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/) (Medium)
-- [ ] 2871. [Split Array Into Maximum Number of Subarrays](https://leetcode.com/problems/split-array-into-maximum-number-of-subarrays/) (Medium)
-- [ ] 2873. [Maximum Value of an Ordered Triplet I](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i/) (Easy)
-- [ ] 2874. [Maximum Value of an Ordered Triplet II](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii/) (Medium)
-- [ ] 2875. [Minimum Size Subarray in Infinite Array](https://leetcode.com/problems/minimum-size-subarray-in-infinite-array/) (Medium)
 - [ ] 2892. [Minimizing Array After Replacing Pairs With Their Product](https://leetcode.com/problems/minimizing-array-after-replacing-pairs-with-their-product/) (Medium, Premium)
-- [ ] 2895. [Minimum Processing Time](https://leetcode.com/problems/minimum-processing-time/) (Medium)
-- [ ] 2897. [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) (Hard)
 - [ ] 2898. [Maximum Linear Stock Score](https://leetcode.com/problems/maximum-linear-stock-score/) (Medium, Premium)
-- [ ] 2899. [Last Visited Integers](https://leetcode.com/problems/last-visited-integers/) (Easy)
-- [ ] 2902. [Count of Sub-Multisets With Bounded Sum](https://leetcode.com/problems/count-of-sub-multisets-with-bounded-sum/) (Hard)
-- [ ] 2903. [Find Indices With Index and Value Difference I](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/) (Easy)
-- [ ] 2905. [Find Indices With Index and Value Difference II](https://leetcode.com/problems/find-indices-with-index-and-value-difference-ii/) (Medium)
-- [ ] 2906. [Construct Product Matrix](https://leetcode.com/problems/construct-product-matrix/) (Medium)
 - [ ] 2907. [Maximum Profitable Triplets With Increasing Prices I](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-i/) (Medium, Premium)
-- [ ] 2908. [Minimum Sum of Mountain Triplets I](https://leetcode.com/problems/minimum-sum-of-mountain-triplets-i/) (Easy)
-- [ ] 2909. [Minimum Sum of Mountain Triplets II](https://leetcode.com/problems/minimum-sum-of-mountain-triplets-ii/) (Medium)
-- [ ] 2910. [Minimum Number of Groups to Create a Valid Assignment](https://leetcode.com/problems/minimum-number-of-groups-to-create-a-valid-assignment/) (Medium)
-- [ ] 2913. [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) (Easy)
-- [ ] 2915. [Length of the Longest Subsequence That Sums to Target](https://leetcode.com/problems/length-of-the-longest-subsequence-that-sums-to-target/) (Medium)
-- [ ] 2916. [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) (Hard)
-- [ ] 2917. [Find the K-or of an Array](https://leetcode.com/problems/find-the-k-or-of-an-array/) (Easy)
-- [ ] 2918. [Minimum Equal Sum of Two Arrays After Replacing Zeros](https://leetcode.com/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros/) (Medium)
-- [ ] 2919. [Minimum Increment Operations to Make Array Beautiful](https://leetcode.com/problems/minimum-increment-operations-to-make-array-beautiful/) (Medium)
-- [ ] 2920. [Maximum Points After Collecting Coins From All Nodes](https://leetcode.com/problems/maximum-points-after-collecting-coins-from-all-nodes/) (Hard)
 - [ ] 2921. [Maximum Profitable Triplets With Increasing Prices II](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-ii/) (Hard, Premium)
-- [ ] 2923. [Find Champion I](https://leetcode.com/problems/find-champion-i/) (Easy)
-- [ ] 2926. [Maximum Balanced Subsequence Sum](https://leetcode.com/problems/maximum-balanced-subsequence-sum/) (Hard)
-- [ ] 2931. [Maximum Spending After Buying Items](https://leetcode.com/problems/maximum-spending-after-buying-items/) (Hard)
-- [ ] 2932. [Maximum Strong Pair XOR I](https://leetcode.com/problems/maximum-strong-pair-xor-i/) (Easy)
-- [ ] 2934. [Minimum Operations to Maximize Last Elements in Arrays](https://leetcode.com/problems/minimum-operations-to-maximize-last-elements-in-arrays/) (Medium)
 - [ ] 2935. [Maximum Strong Pair XOR II](https://leetcode.com/problems/maximum-strong-pair-xor-ii/) (Hard)
 - [ ] 2936. [Number of Equal Numbers Blocks](https://leetcode.com/problems/number-of-equal-numbers-blocks/) (Medium, Premium)
 - [ ] 2940. [Find Building Where Alice and Bob Can Meet](https://leetcode.com/problems/find-building-where-alice-and-bob-can-meet/) (Hard)
