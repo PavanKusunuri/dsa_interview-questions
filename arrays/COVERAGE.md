@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1425**
+- Solved under `arrays/`: **1470**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **608** (323 free, 285 Premium)
+- Not solved yet: **563** (278 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1425 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1470 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -249,61 +249,16 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3450. [Maximum Students on a Single Bench](https://leetcode.com/problems/maximum-students-on-a-single-bench/) (Easy, Premium)
 - [ ] 3466. [Maximum Coin Collection ](https://leetcode.com/problems/maximum-coin-collection/) (Medium, Premium)
 - [ ] 3476. [Maximize Profit from Task Assignment](https://leetcode.com/problems/maximize-profit-from-task-assignment/) (Medium, Premium)
-- [ ] 3493. [Properties Graph](https://leetcode.com/problems/properties-graph/) (Medium)
-- [ ] 3494. [Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) (Medium)
-- [ ] 3495. [Minimum Operations to Make Array Elements Zero](https://leetcode.com/problems/minimum-operations-to-make-array-elements-zero/) (Hard)
 - [ ] 3496. [Maximize Score After Pair Deletions](https://leetcode.com/problems/maximize-score-after-pair-deletions/) (Medium, Premium)
-- [ ] 3500. [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) (Hard)
-- [ ] 3502. [Minimum Cost to Reach Every Position](https://leetcode.com/problems/minimum-cost-to-reach-every-position/) (Easy)
-- [ ] 3505. [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) (Hard)
 - [ ] 3506. [Find Time Required to Eliminate Bacterial Strains](https://leetcode.com/problems/find-time-required-to-eliminate-bacterial-strains/) (Hard, Premium)
-- [ ] 3507. [Minimum Pair Removal to Sort Array I](https://leetcode.com/problems/minimum-pair-removal-to-sort-array-i/) (Easy)
-- [ ] 3508. [Implement Router](https://leetcode.com/problems/implement-router/) (Medium)
-- [ ] 3509. [Maximum Product of Subsequences With an Alternating Sum Equal to K](https://leetcode.com/problems/maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/) (Hard)
-- [ ] 3510. [Minimum Pair Removal to Sort Array II](https://leetcode.com/problems/minimum-pair-removal-to-sort-array-ii/) (Hard)
 - [ ] 3511. [Make a Positive Array](https://leetcode.com/problems/make-a-positive-array/) (Medium, Premium)
-- [ ] 3512. [Minimum Operations to Make Array Sum Divisible by K](https://leetcode.com/problems/minimum-operations-to-make-array-sum-divisible-by-k/) (Easy)
-- [ ] 3513. [Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) (Medium)
-- [ ] 3514. [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) (Medium)
-- [ ] 3515. [Shortest Path in a Weighted Tree](https://leetcode.com/problems/shortest-path-in-a-weighted-tree/) (Hard)
 - [ ] 3520. [Minimum Threshold for Inversion Pairs Count](https://leetcode.com/problems/minimum-threshold-for-inversion-pairs-count/) (Medium, Premium)
-- [ ] 3523. [Make Array Non-decreasing](https://leetcode.com/problems/make-array-non-decreasing/) (Medium)
-- [ ] 3524. [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) (Medium)
-- [ ] 3525. [Find X Value of Array II](https://leetcode.com/problems/find-x-value-of-array-ii/) (Hard)
 - [ ] 3526. [Range XOR Queries with Subarray Reversals](https://leetcode.com/problems/range-xor-queries-with-subarray-reversals/) (Hard, Premium)
-- [ ] 3530. [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) (Hard)
-- [ ] 3531. [Count Covered Buildings](https://leetcode.com/problems/count-covered-buildings/) (Medium)
-- [ ] 3532. [Path Existence Queries in a Graph I](https://leetcode.com/problems/path-existence-queries-in-a-graph-i/) (Medium)
-- [ ] 3533. [Concatenated Divisibility](https://leetcode.com/problems/concatenated-divisibility/) (Hard)
-- [ ] 3534. [Path Existence Queries in a Graph II](https://leetcode.com/problems/path-existence-queries-in-a-graph-ii/) (Hard)
 - [ ] 3535. [Unit Conversion II](https://leetcode.com/problems/unit-conversion-ii/) (Medium, Premium)
-- [ ] 3537. [Fill a Special Grid](https://leetcode.com/problems/fill-a-special-grid/) (Medium)
-- [ ] 3538. [Merge Operations for Minimum Travel Time](https://leetcode.com/problems/merge-operations-for-minimum-travel-time/) (Hard)
-- [ ] 3539. [Find Sum of Array Product of Magical Sequences](https://leetcode.com/problems/find-sum-of-array-product-of-magical-sequences/) (Hard)
 - [ ] 3540. [Minimum Time to Visit All Houses](https://leetcode.com/problems/minimum-time-to-visit-all-houses/) (Medium, Premium)
-- [ ] 3542. [Minimum Operations to Convert All Elements to Zero](https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero/) (Medium)
-- [ ] 3544. [Subtree Inversion Sum](https://leetcode.com/problems/subtree-inversion-sum/) (Hard)
-- [ ] 3546. [Equal Sum Grid Partition I](https://leetcode.com/problems/equal-sum-grid-partition-i/) (Medium)
-- [ ] 3548. [Equal Sum Grid Partition II](https://leetcode.com/problems/equal-sum-grid-partition-ii/) (Hard)
 - [ ] 3549. [Multiply Two Polynomials](https://leetcode.com/problems/multiply-two-polynomials/) (Hard, Premium)
-- [ ] 3550. [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) (Easy)
-- [ ] 3551. [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) (Medium)
-- [ ] 3552. [Grid Teleportation Traversal](https://leetcode.com/problems/grid-teleportation-traversal/) (Medium)
-- [ ] 3553. [Minimum Weighted Subgraph With the Required Paths II](https://leetcode.com/problems/minimum-weighted-subgraph-with-the-required-paths-ii/) (Hard)
 - [ ] 3555. [Smallest Subarray to Sort in Every Sliding Window](https://leetcode.com/problems/smallest-subarray-to-sort-in-every-sliding-window/) (Medium, Premium)
-- [ ] 3559. [Number of Ways to Assign Edge Weights II](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-ii/) (Hard)
-- [ ] 3562. [Maximum Profit from Trading Stocks with Discounts](https://leetcode.com/problems/maximum-profit-from-trading-stocks-with-discounts/) (Hard)
 - [ ] 3565. [Sequential Grid Path Cover](https://leetcode.com/problems/sequential-grid-path-cover/) (Medium, Premium)
-- [ ] 3566. [Partition Array into Two Equal Product Subsets](https://leetcode.com/problems/partition-array-into-two-equal-product-subsets/) (Medium)
-- [ ] 3567. [Minimum Absolute Difference in Sliding Submatrix](https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix/) (Medium)
-- [ ] 3568. [Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) (Medium)
-- [ ] 3569. [Maximize Count of Distinct Primes After Split](https://leetcode.com/problems/maximize-count-of-distinct-primes-after-split/) (Hard)
-- [ ] 3572. [Maximize Y‑Sum by Picking a Triplet of Distinct X‑Values](https://leetcode.com/problems/maximize-ysum-by-picking-a-triplet-of-distinct-xvalues/) (Medium)
-- [ ] 3573. [Best Time to Buy and Sell Stock V](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-v/) (Medium)
-- [ ] 3574. [Maximize Subarray GCD Score](https://leetcode.com/problems/maximize-subarray-gcd-score/) (Hard)
-- [ ] 3575. [Maximum Good Subtree Score](https://leetcode.com/problems/maximum-good-subtree-score/) (Hard)
-- [ ] 3576. [Transform Array to All Equal Elements](https://leetcode.com/problems/transform-array-to-all-equal-elements/) (Medium)
-- [ ] 3577. [Count the Number of Computer Unlocking Permutations](https://leetcode.com/problems/count-the-number-of-computer-unlocking-permutations/) (Medium)
 - [ ] 3578. [Count Partitions With Max-Min Difference at Most K](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/) (Medium)
 - [ ] 3583. [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) (Medium)
 - [ ] 3584. [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) (Medium)
