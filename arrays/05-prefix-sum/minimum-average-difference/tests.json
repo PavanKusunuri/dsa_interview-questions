@@ -1,0 +1,7 @@
+{
+  "fn": "minimum_average_difference",
+  "cases": [
+    [[[2, 5, 3, 9, 5, 3]], 3],
+    [[[0]], 0]
+  ]
+}

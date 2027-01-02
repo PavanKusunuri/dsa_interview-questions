@@ -1,0 +1,2 @@
+def largest_combination(candidates: list[int]) -> int:
+    return max(sum(x >> bit & 1 for x in candidates) for bit in range(24))

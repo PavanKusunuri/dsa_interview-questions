@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **840**
+- Solved under `arrays/`: **885**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1193** (908 free, 285 Premium)
+- Not solved yet: **1148** (863 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (840 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (885 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -151,60 +151,15 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2158. [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) (Hard, Premium)
 - [ ] 2174. [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) (Medium, Premium)
 - [ ] 2184. [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) (Medium, Premium)
-- [ ] 2196. [Create Binary Tree From Descriptions](https://leetcode.com/problems/create-binary-tree-from-descriptions/) (Medium)
-- [ ] 2197. [Replace Non-Coprime Numbers in Array](https://leetcode.com/problems/replace-non-coprime-numbers-in-array/) (Hard)
 - [ ] 2198. [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) (Medium, Premium)
-- [ ] 2200. [Find All K-Distant Indices in an Array](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/) (Easy)
-- [ ] 2201. [Count Artifacts That Can Be Extracted](https://leetcode.com/problems/count-artifacts-that-can-be-extracted/) (Medium)
-- [ ] 2202. [Maximize the Topmost Element After K Moves](https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves/) (Medium)
-- [ ] 2206. [Divide Array Into Equal Pairs](https://leetcode.com/problems/divide-array-into-equal-pairs/) (Easy)
-- [ ] 2208. [Minimum Operations to Halve Array Sum](https://leetcode.com/problems/minimum-operations-to-halve-array-sum/) (Medium)
-- [ ] 2210. [Count Hills and Valleys in an Array](https://leetcode.com/problems/count-hills-and-valleys-in-an-array/) (Easy)
-- [ ] 2212. [Maximum Points in an Archery Competition](https://leetcode.com/problems/maximum-points-in-an-archery-competition/) (Medium)
 - [ ] 2214. [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) (Medium, Premium)
-- [ ] 2215. [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) (Easy)
-- [ ] 2216. [Minimum Deletions to Make Array Beautiful](https://leetcode.com/problems/minimum-deletions-to-make-array-beautiful/) (Medium)
-- [ ] 2217. [Find Palindrome With Fixed Length](https://leetcode.com/problems/find-palindrome-with-fixed-length/) (Medium)
-- [ ] 2218. [Maximum Value of K Coins From Piles](https://leetcode.com/problems/maximum-value-of-k-coins-from-piles/) (Hard)
 - [ ] 2219. [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) (Medium, Premium)
-- [ ] 2221. [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) (Medium)
-- [ ] 2225. [Find Players With Zero or One Losses](https://leetcode.com/problems/find-players-with-zero-or-one-losses/) (Medium)
-- [ ] 2226. [Maximum Candies Allocated to K Children](https://leetcode.com/problems/maximum-candies-allocated-to-k-children/) (Medium)
 - [ ] 2229. [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) (Easy, Premium)
-- [ ] 2233. [Maximum Product After K Increments](https://leetcode.com/problems/maximum-product-after-k-increments/) (Medium)
-- [ ] 2234. [Maximum Total Beauty of the Gardens](https://leetcode.com/problems/maximum-total-beauty-of-the-gardens/) (Hard)
 - [ ] 2237. [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) (Medium, Premium)
-- [ ] 2239. [Find Closest Number to Zero](https://leetcode.com/problems/find-closest-number-to-zero/) (Easy)
-- [ ] 2241. [Design an ATM Machine](https://leetcode.com/problems/design-an-atm-machine/) (Medium)
-- [ ] 2242. [Maximum Score of a Node Sequence](https://leetcode.com/problems/maximum-score-of-a-node-sequence/) (Hard)
-- [ ] 2244. [Minimum Rounds to Complete All Tasks](https://leetcode.com/problems/minimum-rounds-to-complete-all-tasks/) (Medium)
-- [ ] 2245. [Maximum Trailing Zeros in a Cornered Path](https://leetcode.com/problems/maximum-trailing-zeros-in-a-cornered-path/) (Medium)
-- [ ] 2248. [Intersection of Multiple Arrays](https://leetcode.com/problems/intersection-of-multiple-arrays/) (Easy)
-- [ ] 2249. [Count Lattice Points Inside a Circle](https://leetcode.com/problems/count-lattice-points-inside-a-circle/) (Medium)
-- [ ] 2250. [Count Number of Rectangles Containing Each Point](https://leetcode.com/problems/count-number-of-rectangles-containing-each-point/) (Medium)
-- [ ] 2251. [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) (Hard)
-- [ ] 2256. [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) (Medium)
-- [ ] 2257. [Count Unguarded Cells in the Grid](https://leetcode.com/problems/count-unguarded-cells-in-the-grid/) (Medium)
-- [ ] 2258. [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) (Hard)
-- [ ] 2260. [Minimum Consecutive Cards to Pick Up](https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/) (Medium)
-- [ ] 2261. [K Divisible Elements Subarrays](https://leetcode.com/problems/k-divisible-elements-subarrays/) (Medium)
 - [ ] 2263. [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) (Hard, Premium)
-- [ ] 2267. [ Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) (Hard)
-- [ ] 2270. [Number of Ways to Split Array](https://leetcode.com/problems/number-of-ways-to-split-array/) (Medium)
-- [ ] 2271. [Maximum White Tiles Covered by a Carpet](https://leetcode.com/problems/maximum-white-tiles-covered-by-a-carpet/) (Medium)
-- [ ] 2274. [Maximum Consecutive Floors Without Special Floors](https://leetcode.com/problems/maximum-consecutive-floors-without-special-floors/) (Medium)
-- [ ] 2275. [Largest Combination With Bitwise AND Greater Than Zero](https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/) (Medium)
 - [ ] 2277. [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) (Hard, Premium)
-- [ ] 2279. [Maximum Bags With Full Capacity of Rocks](https://leetcode.com/problems/maximum-bags-with-full-capacity-of-rocks/) (Medium)
-- [ ] 2280. [Minimum Lines to Represent a Line Chart](https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/) (Medium)
-- [ ] 2281. [Sum of Total Strength of Wizards](https://leetcode.com/problems/sum-of-total-strength-of-wizards/) (Hard)
 - [ ] 2282. [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) (Medium, Premium)
-- [ ] 2289. [Steps to Make Array Non-decreasing](https://leetcode.com/problems/steps-to-make-array-non-decreasing/) (Medium)
-- [ ] 2290. [Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/) (Hard)
 - [ ] 2291. [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) (Medium, Premium)
-- [ ] 2293. [Min Max Game](https://leetcode.com/problems/min-max-game/) (Easy)
-- [ ] 2294. [Partition Array Such That Maximum Difference Is K](https://leetcode.com/problems/partition-array-such-that-maximum-difference-is-k/) (Medium)
-- [ ] 2295. [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) (Medium)
 - [ ] 2297. [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) (Medium, Premium)
 - [ ] 2300. [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) (Medium)
 - [ ] 2302. [Count Subarrays With Score Less Than K](https://leetcode.com/problems/count-subarrays-with-score-less-than-k/) (Hard)
