@@ -1,0 +1,7 @@
+{
+  "fn": "password_strength",
+  "cases": [
+    [["aA1!"], 11],
+    [["bbB11#"], 11]
+  ]
+}

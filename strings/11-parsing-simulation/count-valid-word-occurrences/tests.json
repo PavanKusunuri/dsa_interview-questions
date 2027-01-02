@@ -1,0 +1,8 @@
+{
+  "fn": "count_word_occurrences",
+  "cases": [
+    [[["hello wor", "ld hello"], ["hello", "world", "wor"]], [2, 1, 0]],
+    [[["a-b a--b ", "a-", "b"], ["a-b", "a", "b"]], [2, 1, 1]],
+    [[["-cat dog- mouse"], ["cat", "dog", "mouse", "cat-dog"]], [1, 1, 1, 0]]
+  ]
+}
