@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **885**
+- Solved under `arrays/`: **930**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1148** (863 free, 285 Premium)
+- Not solved yet: **1103** (818 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (885 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (930 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -161,60 +161,15 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2282. [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) (Medium, Premium)
 - [ ] 2291. [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) (Medium, Premium)
 - [ ] 2297. [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) (Medium, Premium)
-- [ ] 2300. [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) (Medium)
-- [ ] 2302. [Count Subarrays With Score Less Than K](https://leetcode.com/problems/count-subarrays-with-score-less-than-k/) (Hard)
-- [ ] 2303. [Calculate Amount Paid in Taxes](https://leetcode.com/problems/calculate-amount-paid-in-taxes/) (Easy)
-- [ ] 2304. [Minimum Path Cost in a Grid](https://leetcode.com/problems/minimum-path-cost-in-a-grid/) (Medium)
-- [ ] 2305. [Fair Distribution of Cookies](https://leetcode.com/problems/fair-distribution-of-cookies/) (Medium)
-- [ ] 2312. [Selling Pieces of Wood](https://leetcode.com/problems/selling-pieces-of-wood/) (Hard)
-- [ ] 2317. [Maximum XOR After Operations ](https://leetcode.com/problems/maximum-xor-after-operations/) (Medium)
-- [ ] 2319. [Check if Matrix Is X-Matrix](https://leetcode.com/problems/check-if-matrix-is-x-matrix/) (Easy)
-- [ ] 2321. [Maximum Score Of Spliced Array](https://leetcode.com/problems/maximum-score-of-spliced-array/) (Hard)
-- [ ] 2322. [Minimum Score After Removals on a Tree](https://leetcode.com/problems/minimum-score-after-removals-on-a-tree/) (Hard)
 - [ ] 2323. [Find Minimum Time to Finish All Jobs II](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs-ii/) (Medium, Premium)
-- [ ] 2326. [Spiral Matrix IV](https://leetcode.com/problems/spiral-matrix-iv/) (Medium)
-- [ ] 2328. [Number of Increasing Paths in a Grid](https://leetcode.com/problems/number-of-increasing-paths-in-a-grid/) (Hard)
-- [ ] 2332. [The Latest Time to Catch a Bus](https://leetcode.com/problems/the-latest-time-to-catch-a-bus/) (Medium)
-- [ ] 2333. [Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) (Medium)
-- [ ] 2334. [Subarray With Elements Greater Than Varying Threshold](https://leetcode.com/problems/subarray-with-elements-greater-than-varying-threshold/) (Hard)
-- [ ] 2335. [Minimum Amount of Time to Fill Cups](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/) (Easy)
 - [ ] 2340. [Minimum Adjacent Swaps to Make a Valid Array](https://leetcode.com/problems/minimum-adjacent-swaps-to-make-a-valid-array/) (Medium, Premium)
-- [ ] 2341. [Maximum Number of Pairs in Array](https://leetcode.com/problems/maximum-number-of-pairs-in-array/) (Easy)
-- [ ] 2342. [Max Sum of a Pair With Equal Sum of Digits](https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits/) (Medium)
-- [ ] 2344. [Minimum Deletions to Make Array Divisible](https://leetcode.com/problems/minimum-deletions-to-make-array-divisible/) (Hard)
 - [ ] 2345. [Finding the Number of Visible Mountains](https://leetcode.com/problems/finding-the-number-of-visible-mountains/) (Medium, Premium)
-- [ ] 2347. [Best Poker Hand](https://leetcode.com/problems/best-poker-hand/) (Easy)
-- [ ] 2348. [Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays/) (Medium)
-- [ ] 2350. [Shortest Impossible Sequence of Rolls](https://leetcode.com/problems/shortest-impossible-sequence-of-rolls/) (Hard)
-- [ ] 2352. [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) (Medium)
-- [ ] 2354. [Number of Excellent Pairs](https://leetcode.com/problems/number-of-excellent-pairs/) (Hard)
 - [ ] 2355. [Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/) (Hard, Premium)
-- [ ] 2357. [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) (Easy)
-- [ ] 2358. [Maximum Number of Groups Entering a Competition](https://leetcode.com/problems/maximum-number-of-groups-entering-a-competition/) (Medium)
 - [ ] 2361. [Minimum Costs Using the Train Line](https://leetcode.com/problems/minimum-costs-using-the-train-line/) (Hard, Premium)
-- [ ] 2363. [Merge Similar Items](https://leetcode.com/problems/merge-similar-items/) (Easy)
-- [ ] 2364. [Count Number of Bad Pairs](https://leetcode.com/problems/count-number-of-bad-pairs/) (Medium)
-- [ ] 2365. [Task Scheduler II](https://leetcode.com/problems/task-scheduler-ii/) (Medium)
-- [ ] 2366. [Minimum Replacements to Sort the Array](https://leetcode.com/problems/minimum-replacements-to-sort-the-array/) (Hard)
-- [ ] 2367. [Number of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets/) (Easy)
-- [ ] 2368. [Reachable Nodes With Restrictions](https://leetcode.com/problems/reachable-nodes-with-restrictions/) (Medium)
-- [ ] 2369. [Check if There is a Valid Partition For The Array](https://leetcode.com/problems/check-if-there-is-a-valid-partition-for-the-array/) (Medium)
 - [ ] 2371. [Minimize Maximum Value in a Grid](https://leetcode.com/problems/minimize-maximum-value-in-a-grid/) (Hard, Premium)
-- [ ] 2373. [Largest Local Values in a Matrix](https://leetcode.com/problems/largest-local-values-in-a-matrix/) (Easy)
-- [ ] 2382. [Maximum Segment Sum After Removals](https://leetcode.com/problems/maximum-segment-sum-after-removals/) (Hard)
-- [ ] 2383. [Minimum Hours of Training to Win a Competition](https://leetcode.com/problems/minimum-hours-of-training-to-win-a-competition/) (Easy)
-- [ ] 2386. [Find the K-Sum of an Array](https://leetcode.com/problems/find-the-k-sum-of-an-array/) (Hard)
 - [ ] 2387. [Median of a Row Wise Sorted Matrix](https://leetcode.com/problems/median-of-a-row-wise-sorted-matrix/) (Medium, Premium)
-- [ ] 2389. [Longest Subsequence With Limited Sum](https://leetcode.com/problems/longest-subsequence-with-limited-sum/) (Easy)
-- [ ] 2392. [Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions/) (Hard)
 - [ ] 2393. [Count Strictly Increasing Subarrays](https://leetcode.com/problems/count-strictly-increasing-subarrays/) (Medium, Premium)
-- [ ] 2395. [Find Subarrays With Equal Sum](https://leetcode.com/problems/find-subarrays-with-equal-sum/) (Easy)
-- [ ] 2397. [Maximum Rows Covered by Columns](https://leetcode.com/problems/maximum-rows-covered-by-columns/) (Medium)
-- [ ] 2398. [Maximum Number of Robots Within Budget](https://leetcode.com/problems/maximum-number-of-robots-within-budget/) (Hard)
-- [ ] 2401. [Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray/) (Medium)
-- [ ] 2402. [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii/) (Hard)
 - [ ] 2403. [Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/) (Hard, Premium)
-- [ ] 2404. [Most Frequent Even Element](https://leetcode.com/problems/most-frequent-even-element/) (Easy)
 - [ ] 2410. [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) (Medium)
 - [ ] 2411. [Smallest Subarrays With Maximum Bitwise OR](https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or/) (Medium)
 - [ ] 2412. [Minimum Money Required Before Transactions](https://leetcode.com/problems/minimum-money-required-before-transactions/) (Hard)
