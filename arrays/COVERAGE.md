@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **975**
+- Solved under `arrays/`: **1020**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1058** (773 free, 285 Premium)
+- Not solved yet: **1013** (728 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (975 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1020 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -180,56 +180,11 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2495. [Number of Subarrays Having Even Product](https://leetcode.com/problems/number-of-subarrays-having-even-product/) (Medium, Premium)
 - [ ] 2505. [Bitwise OR of All Subsequence Sums](https://leetcode.com/problems/bitwise-or-of-all-subsequence-sums/) (Medium, Premium)
 - [ ] 2510. [Check if There is a Path With Equal Number of 0's And 1's](https://leetcode.com/problems/check-if-there-is-a-path-with-equal-number-of-0s-and-1s/) (Medium, Premium)
-- [ ] 2511. [Maximum Enemy Forts That Can Be Captured](https://leetcode.com/problems/maximum-enemy-forts-that-can-be-captured/) (Easy)
-- [ ] 2517. [Maximum Tastiness of Candy Basket](https://leetcode.com/problems/maximum-tastiness-of-candy-basket/) (Medium)
-- [ ] 2518. [Number of Great Partitions](https://leetcode.com/problems/number-of-great-partitions/) (Hard)
 - [ ] 2519. [Count the Number of K-Big Indices](https://leetcode.com/problems/count-the-number-of-k-big-indices/) (Hard, Premium)
-- [ ] 2521. [Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) (Medium)
 - [ ] 2524. [Maximum Frequency Score of a Subarray](https://leetcode.com/problems/maximum-frequency-score-of-a-subarray/) (Hard, Premium)
-- [ ] 2527. [Find Xor-Beauty of Array](https://leetcode.com/problems/find-xor-beauty-of-array/) (Medium)
-- [ ] 2528. [Maximize the Minimum Powered City](https://leetcode.com/problems/maximize-the-minimum-powered-city/) (Hard)
-- [ ] 2529. [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) (Easy)
-- [ ] 2530. [Maximal Score After Applying K Operations](https://leetcode.com/problems/maximal-score-after-applying-k-operations/) (Medium)
-- [ ] 2532. [Time to Cross a Bridge](https://leetcode.com/problems/time-to-cross-a-bridge/) (Hard)
 - [ ] 2534. [Time Taken to Cross the Door](https://leetcode.com/problems/time-taken-to-cross-the-door/) (Hard, Premium)
-- [ ] 2535. [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) (Easy)
-- [ ] 2536. [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) (Medium)
-- [ ] 2537. [Count the Number of Good Subarrays](https://leetcode.com/problems/count-the-number-of-good-subarrays/) (Medium)
-- [ ] 2538. [Difference Between Maximum and Minimum Price Sum](https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum/) (Hard)
-- [ ] 2540. [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) (Easy)
-- [ ] 2541. [Minimum Operations to Make Array Equal II](https://leetcode.com/problems/minimum-operations-to-make-array-equal-ii/) (Medium)
-- [ ] 2542. [Maximum Subsequence Score](https://leetcode.com/problems/maximum-subsequence-score/) (Medium)
-- [ ] 2545. [Sort the Students by Their Kth Score](https://leetcode.com/problems/sort-the-students-by-their-kth-score/) (Medium)
-- [ ] 2547. [Minimum Cost to Split an Array](https://leetcode.com/problems/minimum-cost-to-split-an-array/) (Hard)
 - [ ] 2548. [Maximum Price to Fill a Bag](https://leetcode.com/problems/maximum-price-to-fill-a-bag/) (Medium, Premium)
-- [ ] 2549. [Count Distinct Numbers on Board](https://leetcode.com/problems/count-distinct-numbers-on-board/) (Easy)
-- [ ] 2551. [Put Marbles in Bags](https://leetcode.com/problems/put-marbles-in-bags/) (Hard)
-- [ ] 2552. [Count Increasing Quadruplets](https://leetcode.com/problems/count-increasing-quadruplets/) (Hard)
-- [ ] 2553. [Separate the Digits in an Array](https://leetcode.com/problems/separate-the-digits-in-an-array/) (Easy)
-- [ ] 2554. [Maximum Number of Integers to Choose From a Range I](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/) (Medium)
-- [ ] 2555. [Maximize Win From Two Segments](https://leetcode.com/problems/maximize-win-from-two-segments/) (Medium)
-- [ ] 2556. [Disconnect Path in a Binary Matrix by at Most One Flip](https://leetcode.com/problems/disconnect-path-in-a-binary-matrix-by-at-most-one-flip/) (Medium)
 - [ ] 2557. [Maximum Number of Integers to Choose From a Range II](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-ii/) (Medium, Premium)
-- [ ] 2558. [Take Gifts From the Richest Pile](https://leetcode.com/problems/take-gifts-from-the-richest-pile/) (Easy)
-- [ ] 2560. [House Robber IV](https://leetcode.com/problems/house-robber-iv/) (Medium)
-- [ ] 2561. [Rearranging Fruits](https://leetcode.com/problems/rearranging-fruits/) (Hard)
-- [ ] 2562. [Find the Array Concatenation Value](https://leetcode.com/problems/find-the-array-concatenation-value/) (Easy)
-- [ ] 2563. [Count the Number of Fair Pairs](https://leetcode.com/problems/count-the-number-of-fair-pairs/) (Medium)
-- [ ] 2567. [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) (Medium)
-- [ ] 2568. [Minimum Impossible OR](https://leetcode.com/problems/minimum-impossible-or/) (Medium)
-- [ ] 2569. [Handling Sum Queries After Update](https://leetcode.com/problems/handling-sum-queries-after-update/) (Hard)
-- [ ] 2570. [Merge Two 2D Arrays by Summing Values](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values/) (Easy)
-- [ ] 2572. [Count the Number of Square-Free Subsets](https://leetcode.com/problems/count-the-number-of-square-free-subsets/) (Medium)
-- [ ] 2574. [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) (Easy)
-- [ ] 2576. [Find the Maximum Number of Marked Indices](https://leetcode.com/problems/find-the-maximum-number-of-marked-indices/) (Medium)
-- [ ] 2577. [Minimum Time to Visit a Cell In a Grid](https://leetcode.com/problems/minimum-time-to-visit-a-cell-in-a-grid/) (Hard)
-- [ ] 2580. [Count Ways to Group Overlapping Ranges](https://leetcode.com/problems/count-ways-to-group-overlapping-ranges/) (Medium)
-- [ ] 2581. [Count Number of Possible Root Nodes](https://leetcode.com/problems/count-number-of-possible-root-nodes/) (Hard)
-- [ ] 2584. [Split the Array to Make Coprime Products](https://leetcode.com/problems/split-the-array-to-make-coprime-products/) (Hard)
-- [ ] 2585. [Number of Ways to Earn Points](https://leetcode.com/problems/number-of-ways-to-earn-points/) (Hard)
-- [ ] 2587. [Rearrange Array to Maximize Prefix Score](https://leetcode.com/problems/rearrange-array-to-maximize-prefix-score/) (Medium)
-- [ ] 2588. [Count the Number of Beautiful Subarrays](https://leetcode.com/problems/count-the-number-of-beautiful-subarrays/) (Medium)
-- [ ] 2589. [Minimum Time to Complete All Tasks](https://leetcode.com/problems/minimum-time-to-complete-all-tasks/) (Hard)
 - [ ] 2592. [Maximize Greatness of an Array](https://leetcode.com/problems/maximize-greatness-of-an-array/) (Medium)
 - [ ] 2593. [Find Score of an Array After Marking All Elements](https://leetcode.com/problems/find-score-of-an-array-after-marking-all-elements/) (Medium)
 - [ ] 2594. [Minimum Time to Repair Cars](https://leetcode.com/problems/minimum-time-to-repair-cars/) (Medium)

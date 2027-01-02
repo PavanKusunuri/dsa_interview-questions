@@ -1,0 +1,7 @@
+{
+  "fn": "distinct_integers",
+  "cases": [
+    [[5], 4],
+    [[3], 2]
+  ]
+}

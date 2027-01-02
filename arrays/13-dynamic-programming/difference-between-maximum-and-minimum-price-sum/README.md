@@ -1,0 +1,27 @@
+# Difference Between Maximum and Minimum Price Sum
+
+**Difficulty:** Hard · **Source:** [LeetCode 2538](https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum/)
+
+## Problem
+
+Largest gap between the best and worst path sum from any root.
+
+## Example
+
+```text
+input:  6, [[0, 1], [1, 2], [1, 3], [3, 4], [3, 5]], [9, 8, 7, 6, 10, 5]
+output: 24
+```
+
+## Approach
+
+The answer is a path with **one end node left out**: tree DP keeping the best branch with and without its last node.
+
+## Complexity
+
+- Time: O(n)
+- Space: O(n)
+
+## Code
+
+[Python](solution.py) · [JavaScript](solution.js) · [Test cases](tests.json)
