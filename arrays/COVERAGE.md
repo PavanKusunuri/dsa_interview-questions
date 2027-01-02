@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **435**
+- Solved under `arrays/`: **480**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1598** (1313 free, 285 Premium)
+- Not solved yet: **1553** (1268 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (435 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (480 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -90,61 +90,16 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 1196. [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) (Easy, Premium)
 - [ ] 1198. [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) (Medium, Premium)
 - [ ] 1199. [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) (Hard, Premium)
-- [ ] 1207. [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) (Easy)
-- [ ] 1210. [Minimum Moves to Reach Target with Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/) (Hard)
 - [ ] 1213. [Intersection of Three Sorted Arrays](https://leetcode.com/problems/intersection-of-three-sorted-arrays/) (Easy, Premium)
-- [ ] 1217. [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) (Easy)
-- [ ] 1218. [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference/) (Medium)
-- [ ] 1219. [Path with Maximum Gold](https://leetcode.com/problems/path-with-maximum-gold/) (Medium)
-- [ ] 1222. [Queens That Can Attack the King](https://leetcode.com/problems/queens-that-can-attack-the-king/) (Medium)
-- [ ] 1223. [Dice Roll Simulation](https://leetcode.com/problems/dice-roll-simulation/) (Hard)
-- [ ] 1224. [Maximum Equal Frequency](https://leetcode.com/problems/maximum-equal-frequency/) (Hard)
 - [ ] 1228. [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) (Easy, Premium)
 - [ ] 1229. [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/) (Medium, Premium)
 - [ ] 1230. [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) (Medium, Premium)
 - [ ] 1231. [Divide Chocolate](https://leetcode.com/problems/divide-chocolate/) (Hard, Premium)
-- [ ] 1232. [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) (Easy)
 - [ ] 1243. [Array Transformation](https://leetcode.com/problems/array-transformation/) (Easy, Premium)
 - [ ] 1246. [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) (Hard, Premium)
-- [ ] 1250. [Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) (Hard)
-- [ ] 1252. [Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/) (Easy)
-- [ ] 1253. [Reconstruct a 2-Row Binary Matrix](https://leetcode.com/problems/reconstruct-a-2-row-binary-matrix/) (Medium)
-- [ ] 1260. [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) (Easy)
-- [ ] 1262. [Greatest Sum Divisible by Three](https://leetcode.com/problems/greatest-sum-divisible-by-three/) (Medium)
-- [ ] 1263. [Minimum Moves to Move a Box to Their Target Location](https://leetcode.com/problems/minimum-moves-to-move-a-box-to-their-target-location/) (Hard)
-- [ ] 1266. [Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) (Easy)
-- [ ] 1267. [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) (Medium)
 - [ ] 1272. [Remove Interval](https://leetcode.com/problems/remove-interval/) (Medium, Premium)
 - [ ] 1273. [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) (Medium, Premium)
 - [ ] 1274. [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) (Hard, Premium)
-- [ ] 1275. [Find Winner on a Tic Tac Toe Game](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/) (Easy)
-- [ ] 1277. [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/) (Medium)
-- [ ] 1282. [Group the People Given the Group Size They Belong To](https://leetcode.com/problems/group-the-people-given-the-group-size-they-belong-to/) (Medium)
-- [ ] 1283. [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) (Medium)
-- [ ] 1284. [Minimum Number of Flips to Convert Binary Matrix to Zero Matrix](https://leetcode.com/problems/minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/) (Hard)
-- [ ] 1287. [Element Appearing More Than 25% In Sorted Array](https://leetcode.com/problems/element-appearing-more-than-25-in-sorted-array/) (Easy)
-- [ ] 1289. [Minimum Falling Path Sum II](https://leetcode.com/problems/minimum-falling-path-sum-ii/) (Hard)
-- [ ] 1292. [Maximum Side Length of a Square with Sum Less than or Equal to Threshold](https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/) (Medium)
-- [ ] 1293. [Shortest Path in a Grid with Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/) (Hard)
-- [ ] 1295. [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) (Easy)
-- [ ] 1296. [Divide Array in Sets of K Consecutive Numbers](https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers/) (Medium)
-- [ ] 1298. [Maximum Candies You Can Get from Boxes](https://leetcode.com/problems/maximum-candies-you-can-get-from-boxes/) (Hard)
-- [ ] 1299. [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) (Easy)
-- [ ] 1300. [Sum of Mutated Array Closest to Target](https://leetcode.com/problems/sum-of-mutated-array-closest-to-target/) (Medium)
-- [ ] 1301. [Number of Paths with Max Score](https://leetcode.com/problems/number-of-paths-with-max-score/) (Hard)
-- [ ] 1304. [Find N Unique Integers Sum up to Zero](https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/) (Easy)
-- [ ] 1306. [Jump Game III](https://leetcode.com/problems/jump-game-iii/) (Medium)
-- [ ] 1310. [XOR Queries of a Subarray](https://leetcode.com/problems/xor-queries-of-a-subarray/) (Medium)
-- [ ] 1311. [Get Watched Videos by Your Friends](https://leetcode.com/problems/get-watched-videos-by-your-friends/) (Medium)
-- [ ] 1313. [Decompress Run-Length Encoded List](https://leetcode.com/problems/decompress-run-length-encoded-list/) (Easy)
-- [ ] 1314. [Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/) (Medium)
-- [ ] 1326. [Minimum Number of Taps to Open to Water a Garden](https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/) (Hard)
-- [ ] 1329. [Sort the Matrix Diagonally](https://leetcode.com/problems/sort-the-matrix-diagonally/) (Medium)
-- [ ] 1330. [Reverse Subarray To Maximize Array Value](https://leetcode.com/problems/reverse-subarray-to-maximize-array-value/) (Hard)
-- [ ] 1331. [Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) (Easy)
-- [ ] 1333. [Filter Restaurants by Vegan-Friendly, Price and Distance](https://leetcode.com/problems/filter-restaurants-by-vegan-friendly-price-and-distance/) (Medium)
-- [ ] 1335. [Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) (Hard)
-- [ ] 1337. [The K Weakest Rows in a Matrix](https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/) (Easy)
 - [ ] 1338. [Reduce Array Size to The Half](https://leetcode.com/problems/reduce-array-size-to-the-half/) (Medium)
 - [ ] 1340. [Jump Game V](https://leetcode.com/problems/jump-game-v/) (Hard)
 - [ ] 1343. [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) (Medium)
