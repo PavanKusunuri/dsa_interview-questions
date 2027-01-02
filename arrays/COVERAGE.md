@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **930**
+- Solved under `arrays/`: **975**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1103** (818 free, 285 Premium)
+- Not solved yet: **1058** (773 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (930 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (975 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -170,60 +170,15 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 2387. [Median of a Row Wise Sorted Matrix](https://leetcode.com/problems/median-of-a-row-wise-sorted-matrix/) (Medium, Premium)
 - [ ] 2393. [Count Strictly Increasing Subarrays](https://leetcode.com/problems/count-strictly-increasing-subarrays/) (Medium, Premium)
 - [ ] 2403. [Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/) (Hard, Premium)
-- [ ] 2410. [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) (Medium)
-- [ ] 2411. [Smallest Subarrays With Maximum Bitwise OR](https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or/) (Medium)
-- [ ] 2412. [Minimum Money Required Before Transactions](https://leetcode.com/problems/minimum-money-required-before-transactions/) (Hard)
-- [ ] 2419. [Longest Subarray With Maximum Bitwise AND](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/) (Medium)
-- [ ] 2420. [Find All Good Indices](https://leetcode.com/problems/find-all-good-indices/) (Medium)
-- [ ] 2421. [Number of Good Paths](https://leetcode.com/problems/number-of-good-paths/) (Hard)
 - [ ] 2422. [Merge Operations to Turn Array Into a Palindrome](https://leetcode.com/problems/merge-operations-to-turn-array-into-a-palindrome/) (Medium, Premium)
-- [ ] 2425. [Bitwise XOR of All Pairings](https://leetcode.com/problems/bitwise-xor-of-all-pairings/) (Medium)
-- [ ] 2426. [Number of Pairs Satisfying Inequality](https://leetcode.com/problems/number-of-pairs-satisfying-inequality/) (Hard)
-- [ ] 2428. [Maximum Sum of an Hourglass](https://leetcode.com/problems/maximum-sum-of-an-hourglass/) (Medium)
 - [ ] 2431. [Maximize Total Tastiness of Purchased Fruits](https://leetcode.com/problems/maximize-total-tastiness-of-purchased-fruits/) (Medium, Premium)
-- [ ] 2432. [The Employee That Worked on the Longest Task](https://leetcode.com/problems/the-employee-that-worked-on-the-longest-task/) (Easy)
-- [ ] 2433. [Find The Original Array of Prefix Xor](https://leetcode.com/problems/find-the-original-array-of-prefix-xor/) (Medium)
-- [ ] 2435. [Paths in Matrix Whose Sum Is Divisible by K](https://leetcode.com/problems/paths-in-matrix-whose-sum-is-divisible-by-k/) (Hard)
 - [ ] 2436. [Minimum Split Into Subarrays With GCD Greater Than One](https://leetcode.com/problems/minimum-split-into-subarrays-with-gcd-greater-than-one/) (Medium, Premium)
-- [ ] 2438. [Range Product Queries of Powers](https://leetcode.com/problems/range-product-queries-of-powers/) (Medium)
-- [ ] 2439. [Minimize Maximum of Array](https://leetcode.com/problems/minimize-maximum-of-array/) (Medium)
-- [ ] 2440. [Create Components With Same Value](https://leetcode.com/problems/create-components-with-same-value/) (Hard)
-- [ ] 2441. [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) (Easy)
-- [ ] 2442. [Count Number of Distinct Integers After Reverse Operations](https://leetcode.com/problems/count-number-of-distinct-integers-after-reverse-operations/) (Medium)
-- [ ] 2444. [Count Subarrays With Fixed Bounds](https://leetcode.com/problems/count-subarrays-with-fixed-bounds/) (Hard)
 - [ ] 2445. [Number of Nodes With Value One](https://leetcode.com/problems/number-of-nodes-with-value-one/) (Medium, Premium)
-- [ ] 2447. [Number of Subarrays With GCD Equal to K](https://leetcode.com/problems/number-of-subarrays-with-gcd-equal-to-k/) (Medium)
-- [ ] 2448. [Minimum Cost to Make Array Equal](https://leetcode.com/problems/minimum-cost-to-make-array-equal/) (Hard)
-- [ ] 2449. [Minimum Number of Operations to Make Arrays Similar](https://leetcode.com/problems/minimum-number-of-operations-to-make-arrays-similar/) (Hard)
-- [ ] 2453. [Destroy Sequential Targets](https://leetcode.com/problems/destroy-sequential-targets/) (Medium)
-- [ ] 2454. [Next Greater Element IV](https://leetcode.com/problems/next-greater-element-iv/) (Hard)
-- [ ] 2455. [Average Value of Even Numbers That Are Divisible by Three](https://leetcode.com/problems/average-value-of-even-numbers-that-are-divisible-by-three/) (Easy)
-- [ ] 2458. [Height of Binary Tree After Subtree Removal Queries](https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/) (Hard)
 - [ ] 2459. [Sort Array by Moving Items to Empty Space](https://leetcode.com/problems/sort-array-by-moving-items-to-empty-space/) (Hard, Premium)
-- [ ] 2460. [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array/) (Easy)
-- [ ] 2461. [Maximum Sum of Distinct Subarrays With Length K](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/) (Medium)
-- [ ] 2462. [Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) (Medium)
-- [ ] 2463. [Minimum Total Distance Traveled](https://leetcode.com/problems/minimum-total-distance-traveled/) (Hard)
 - [ ] 2464. [Minimum Subarrays in a Valid Split](https://leetcode.com/problems/minimum-subarrays-in-a-valid-split/) (Medium, Premium)
-- [ ] 2465. [Number of Distinct Averages](https://leetcode.com/problems/number-of-distinct-averages/) (Easy)
-- [ ] 2467. [Most Profitable Path in a Tree](https://leetcode.com/problems/most-profitable-path-in-a-tree/) (Medium)
-- [ ] 2470. [Number of Subarrays With LCM Equal to K](https://leetcode.com/problems/number-of-subarrays-with-lcm-equal-to-k/) (Medium)
 - [ ] 2473. [Minimum Cost to Buy Apples](https://leetcode.com/problems/minimum-cost-to-buy-apples/) (Medium, Premium)
-- [ ] 2475. [Number of Unequal Triplets in Array](https://leetcode.com/problems/number-of-unequal-triplets-in-array/) (Easy)
-- [ ] 2476. [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/) (Medium)
-- [ ] 2482. [Difference Between Ones and Zeros in Row and Column](https://leetcode.com/problems/difference-between-ones-and-zeros-in-row-and-column/) (Medium)
-- [ ] 2488. [Count Subarrays With Median K](https://leetcode.com/problems/count-subarrays-with-median-k/) (Hard)
-- [ ] 2491. [Divide Players Into Teams of Equal Skill](https://leetcode.com/problems/divide-players-into-teams-of-equal-skill/) (Medium)
 - [ ] 2495. [Number of Subarrays Having Even Product](https://leetcode.com/problems/number-of-subarrays-having-even-product/) (Medium, Premium)
-- [ ] 2497. [Maximum Star Sum of a Graph](https://leetcode.com/problems/maximum-star-sum-of-a-graph/) (Medium)
-- [ ] 2498. [Frog Jump II](https://leetcode.com/problems/frog-jump-ii/) (Medium)
-- [ ] 2499. [Minimum Total Cost to Make Arrays Unequal](https://leetcode.com/problems/minimum-total-cost-to-make-arrays-unequal/) (Hard)
-- [ ] 2500. [Delete Greatest Value in Each Row](https://leetcode.com/problems/delete-greatest-value-in-each-row/) (Easy)
-- [ ] 2501. [Longest Square Streak in an Array](https://leetcode.com/problems/longest-square-streak-in-an-array/) (Medium)
-- [ ] 2502. [Design Memory Allocator](https://leetcode.com/problems/design-memory-allocator/) (Medium)
-- [ ] 2503. [Maximum Number of Points From Grid Queries](https://leetcode.com/problems/maximum-number-of-points-from-grid-queries/) (Hard)
 - [ ] 2505. [Bitwise OR of All Subsequence Sums](https://leetcode.com/problems/bitwise-or-of-all-subsequence-sums/) (Medium, Premium)
-- [ ] 2509. [Cycle Length Queries in a Tree](https://leetcode.com/problems/cycle-length-queries-in-a-tree/) (Hard)
 - [ ] 2510. [Check if There is a Path With Equal Number of 0's And 1's](https://leetcode.com/problems/check-if-there-is-a-path-with-equal-number-of-0s-and-1s/) (Medium, Premium)
 - [ ] 2511. [Maximum Enemy Forts That Can Be Captured](https://leetcode.com/problems/maximum-enemy-forts-that-can-be-captured/) (Easy)
 - [ ] 2517. [Maximum Tastiness of Candy Basket](https://leetcode.com/problems/maximum-tastiness-of-candy-basket/) (Medium)
