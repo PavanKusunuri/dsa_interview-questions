@@ -1,0 +1,8 @@
+{
+  "fn": "get_maximum_generated",
+  "cases": [
+    [[7], 3],
+    [[2], 1],
+    [[3], 2]
+  ]
+}

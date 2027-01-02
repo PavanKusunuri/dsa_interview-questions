@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["FrontMiddleBackQueue", "push_front", "push_back", "push_middle", "push_middle", "pop_front", "pop_middle", "pop_middle", "pop_back", "pop_front"], [[], [1], [2], [3], [4], [], [], [], [], []]], [null, null, null, null, null, 1, 3, 4, 2, -1]]
+  ]
+}

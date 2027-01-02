@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **570**
+- Solved under `arrays/`: **615**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1463** (1178 free, 285 Premium)
+- Not solved yet: **1418** (1133 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (570 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (615 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -106,54 +106,9 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 1533. [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) (Medium, Premium)
 - [ ] 1538. [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) (Medium, Premium)
 - [ ] 1564. [Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/) (Medium, Premium)
-- [ ] 1569. [Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) (Hard)
 - [ ] 1570. [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) (Medium, Premium)
-- [ ] 1572. [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) (Easy)
-- [ ] 1574. [Shortest Subarray to be Removed to Make Array Sorted](https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted/) (Medium)
-- [ ] 1575. [Count All Possible Routes](https://leetcode.com/problems/count-all-possible-routes/) (Hard)
-- [ ] 1577. [Number of Ways Where Square of Number Is Equal to Product of Two Numbers](https://leetcode.com/problems/number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/) (Medium)
 - [ ] 1580. [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) (Medium, Premium)
-- [ ] 1582. [Special Positions in a Binary Matrix](https://leetcode.com/problems/special-positions-in-a-binary-matrix/) (Easy)
-- [ ] 1583. [Count Unhappy Friends](https://leetcode.com/problems/count-unhappy-friends/) (Medium)
-- [ ] 1588. [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) (Easy)
-- [ ] 1589. [Maximum Sum Obtained of Any Permutation](https://leetcode.com/problems/maximum-sum-obtained-of-any-permutation/) (Medium)
-- [ ] 1590. [Make Sum Divisible by P](https://leetcode.com/problems/make-sum-divisible-by-p/) (Medium)
-- [ ] 1591. [Strange Printer II](https://leetcode.com/problems/strange-printer-ii/) (Hard)
-- [ ] 1594. [Maximum Non Negative Product in a Matrix](https://leetcode.com/problems/maximum-non-negative-product-in-a-matrix/) (Medium)
-- [ ] 1595. [Minimum Cost to Connect Two Groups of Points](https://leetcode.com/problems/minimum-cost-to-connect-two-groups-of-points/) (Hard)
-- [ ] 1599. [Maximum Profit of Operating a Centennial Wheel](https://leetcode.com/problems/maximum-profit-of-operating-a-centennial-wheel/) (Medium)
-- [ ] 1601. [Maximum Number of Achievable Transfer Requests](https://leetcode.com/problems/maximum-number-of-achievable-transfer-requests/) (Hard)
-- [ ] 1605. [Find Valid Matrix Given Row and Column Sums](https://leetcode.com/problems/find-valid-matrix-given-row-and-column-sums/) (Medium)
-- [ ] 1606. [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) (Hard)
-- [ ] 1608. [Special Array With X Elements Greater Than or Equal X](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) (Easy)
-- [ ] 1610. [Maximum Number of Visible Points](https://leetcode.com/problems/maximum-number-of-visible-points/) (Hard)
-- [ ] 1619. [Mean of Array After Removing Some Elements](https://leetcode.com/problems/mean-of-array-after-removing-some-elements/) (Easy)
-- [ ] 1620. [Coordinate With Maximum Network Quality](https://leetcode.com/problems/coordinate-with-maximum-network-quality/) (Medium)
-- [ ] 1626. [Best Team With No Conflicts](https://leetcode.com/problems/best-team-with-no-conflicts/) (Medium)
-- [ ] 1627. [Graph Connectivity With Threshold](https://leetcode.com/problems/graph-connectivity-with-threshold/) (Hard)
 - [ ] 1628. [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) (Medium, Premium)
-- [ ] 1630. [Arithmetic Subarrays](https://leetcode.com/problems/arithmetic-subarrays/) (Medium)
-- [ ] 1632. [Rank Transform of a Matrix](https://leetcode.com/problems/rank-transform-of-a-matrix/) (Hard)
-- [ ] 1637. [Widest Vertical Area Between Two Points Containing No Points](https://leetcode.com/problems/widest-vertical-area-between-two-points-containing-no-points/) (Easy)
-- [ ] 1640. [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) (Easy)
-- [ ] 1643. [Kth Smallest Instructions](https://leetcode.com/problems/kth-smallest-instructions/) (Hard)
-- [ ] 1646. [Get Maximum in Generated Array](https://leetcode.com/problems/get-maximum-in-generated-array/) (Easy)
-- [ ] 1648. [Sell Diminishing-Valued Colored Balls](https://leetcode.com/problems/sell-diminishing-valued-colored-balls/) (Medium)
-- [ ] 1652. [Defuse the Bomb](https://leetcode.com/problems/defuse-the-bomb/) (Easy)
-- [ ] 1654. [Minimum Jumps to Reach Home](https://leetcode.com/problems/minimum-jumps-to-reach-home/) (Medium)
-- [ ] 1655. [Distribute Repeating Integers](https://leetcode.com/problems/distribute-repeating-integers/) (Hard)
-- [ ] 1656. [Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/) (Easy)
-- [ ] 1658. [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) (Medium)
-- [ ] 1664. [Ways to Make a Fair Array](https://leetcode.com/problems/ways-to-make-a-fair-array/) (Medium)
-- [ ] 1665. [Minimum Initial Energy to Finish Tasks](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/) (Hard)
-- [ ] 1670. [Design Front Middle Back Queue](https://leetcode.com/problems/design-front-middle-back-queue/) (Medium)
-- [ ] 1671. [Minimum Number of Removals to Make Mountain Array](https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/) (Hard)
-- [ ] 1672. [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) (Easy)
-- [ ] 1673. [Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence/) (Medium)
-- [ ] 1674. [Minimum Moves to Make Array Complementary](https://leetcode.com/problems/minimum-moves-to-make-array-complementary/) (Medium)
-- [ ] 1675. [Minimize Deviation in Array](https://leetcode.com/problems/minimize-deviation-in-array/) (Hard)
-- [ ] 1679. [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) (Medium)
-- [ ] 1681. [Minimum Incompatibility](https://leetcode.com/problems/minimum-incompatibility/) (Hard)
 - [ ] 1685. [Sum of Absolute Differences in a Sorted Array](https://leetcode.com/problems/sum-of-absolute-differences-in-a-sorted-array/) (Medium)
 - [ ] 1686. [Stone Game VI](https://leetcode.com/problems/stone-game-vi/) (Medium)
 - [ ] 1687. [Delivering Boxes from Storage to Ports](https://leetcode.com/problems/delivering-boxes-from-storage-to-ports/) (Hard)
