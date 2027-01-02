@@ -1,0 +1,7 @@
+{
+  "fn": "maximize_expression_of_three",
+  "cases": [
+    [[[1, 4, 2, 5]], 8],
+    [[[-2, 0, 5, -2, 4]], 11]
+  ]
+}

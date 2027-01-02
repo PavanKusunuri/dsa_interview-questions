@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1560**
+- Solved under `arrays/`: **1605**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **473** (188 free, 285 Premium)
+- Not solved yet: **428** (143 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1560 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1605 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -276,52 +276,7 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3711. [Maximum Transactions Without Negative Balance](https://leetcode.com/problems/maximum-transactions-without-negative-balance/) (Medium, Premium)
 - [ ] 3717. [Minimum Operations to Make the Array Beautiful](https://leetcode.com/problems/minimum-operations-to-make-the-array-beautiful/) (Medium, Premium)
 - [ ] 3730. [Maximum Calories Burnt from Jumps](https://leetcode.com/problems/maximum-calories-burnt-from-jumps/) (Medium, Premium)
-- [ ] 3741. [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/) (Medium)
-- [ ] 3742. [Maximum Path Score in a Grid](https://leetcode.com/problems/maximum-path-score-in-a-grid/) (Medium)
-- [ ] 3743. [Maximize Cyclic Partition Score](https://leetcode.com/problems/maximize-cyclic-partition-score/) (Hard)
-- [ ] 3745. [Maximize Expression of Three Elements](https://leetcode.com/problems/maximize-expression-of-three-elements/) (Easy)
-- [ ] 3748. [Count Stable Subarrays](https://leetcode.com/problems/count-stable-subarrays/) (Hard)
-- [ ] 3752. [Lexicographically Smallest Negated Permutation that Sums to Target](https://leetcode.com/problems/lexicographically-smallest-negated-permutation-that-sums-to-target/) (Medium)
-- [ ] 3755. [Find Maximum Balanced XOR Subarray Length](https://leetcode.com/problems/find-maximum-balanced-xor-subarray-length/) (Medium)
-- [ ] 3757. [Number of Effective Subsequences](https://leetcode.com/problems/number-of-effective-subsequences/) (Hard)
-- [ ] 3759. [Count Elements With at Least K Greater Values](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/) (Medium)
-- [ ] 3761. [Minimum Absolute Distance Between Mirror Pairs](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/) (Medium)
-- [ ] 3762. [Minimum Operations to Equalize Subarrays](https://leetcode.com/problems/minimum-operations-to-equalize-subarrays/) (Hard)
 - [ ] 3763. [Maximum Total Sum with Threshold Constraints](https://leetcode.com/problems/maximum-total-sum-with-threshold-constraints/) (Medium, Premium)
-- [ ] 3766. [Minimum Operations to Make Binary Palindrome](https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/) (Medium)
-- [ ] 3767. [Maximize Points After Choosing K Tasks](https://leetcode.com/problems/maximize-points-after-choosing-k-tasks/) (Medium)
-- [ ] 3768. [Minimum Inversion Count in Subarrays of Fixed Length](https://leetcode.com/problems/minimum-inversion-count-in-subarrays-of-fixed-length/) (Hard)
-- [ ] 3769. [Sort Integers by Binary Reflection](https://leetcode.com/problems/sort-integers-by-binary-reflection/) (Easy)
-- [ ] 3770. [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) (Medium)
-- [ ] 3771. [Total Score of Dungeon Runs](https://leetcode.com/problems/total-score-of-dungeon-runs/) (Medium)
-- [ ] 3772. [Maximum Subgraph Score in a Tree](https://leetcode.com/problems/maximum-subgraph-score-in-a-tree/) (Hard)
-- [ ] 3774. [Absolute Difference Between Maximum and Minimum K Elements](https://leetcode.com/problems/absolute-difference-between-maximum-and-minimum-k-elements/) (Easy)
-- [ ] 3776. [Minimum Moves to Balance Circular Array](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/) (Medium)
-- [ ] 3779. [Minimum Number of Operations to Have Distinct Elements](https://leetcode.com/problems/minimum-number-of-operations-to-have-distinct-elements/) (Medium)
-- [ ] 3780. [Maximum Sum of Three Numbers Divisible by Three](https://leetcode.com/problems/maximum-sum-of-three-numbers-divisible-by-three/) (Medium)
-- [ ] 3785. [Minimum Swaps to Avoid Forbidden Values](https://leetcode.com/problems/minimum-swaps-to-avoid-forbidden-values/) (Hard)
-- [ ] 3786. [Total Sum of Interaction Cost in Tree Groups](https://leetcode.com/problems/total-sum-of-interaction-cost-in-tree-groups/) (Hard)
-- [ ] 3788. [Maximum Score of a Split](https://leetcode.com/problems/maximum-score-of-a-split/) (Medium)
-- [ ] 3795. [Minimum Subarray Length With Distinct Sum At Least K](https://leetcode.com/problems/minimum-subarray-length-with-distinct-sum-at-least-k/) (Medium)
-- [ ] 3796. [Find Maximum Value in a Constrained Sequence](https://leetcode.com/problems/find-maximum-value-in-a-constrained-sequence/) (Medium)
-- [ ] 3797. [Count Routes to Climb a Rectangular Grid](https://leetcode.com/problems/count-routes-to-climb-a-rectangular-grid/) (Hard)
-- [ ] 3801. [Minimum Cost to Merge Sorted Lists](https://leetcode.com/problems/minimum-cost-to-merge-sorted-lists/) (Hard)
-- [ ] 3804. [Number of Centered Subarrays](https://leetcode.com/problems/number-of-centered-subarrays/) (Medium)
-- [ ] 3806. [Maximum Bitwise AND After Increment Operations](https://leetcode.com/problems/maximum-bitwise-and-after-increment-operations/) (Hard)
-- [ ] 3809. [Best Reachable Tower](https://leetcode.com/problems/best-reachable-tower/) (Medium)
-- [ ] 3810. [Minimum Operations to Reach Target Array](https://leetcode.com/problems/minimum-operations-to-reach-target-array/) (Medium)
-- [ ] 3811. [Number of Alternating XOR Partitions](https://leetcode.com/problems/number-of-alternating-xor-partitions/) (Medium)
-- [ ] 3814. [Maximum Capacity Within Budget](https://leetcode.com/problems/maximum-capacity-within-budget/) (Medium)
-- [ ] 3818. [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) (Medium)
-- [ ] 3819. [Rotate Non Negative Elements](https://leetcode.com/problems/rotate-non-negative-elements/) (Medium)
-- [ ] 3824. [Minimum K to Reduce Array Within Limit](https://leetcode.com/problems/minimum-k-to-reduce-array-within-limit/) (Medium)
-- [ ] 3825. [Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND](https://leetcode.com/problems/longest-strictly-increasing-subsequence-with-non-zero-bitwise-and/) (Medium)
-- [ ] 3826. [Minimum Partition Score](https://leetcode.com/problems/minimum-partition-score/) (Hard)
-- [ ] 3828. [Final Element After Subarray Deletions](https://leetcode.com/problems/final-element-after-subarray-deletions/) (Medium)
-- [ ] 3830. [Longest Alternating Subarray After Removing At Most One Element](https://leetcode.com/problems/longest-alternating-subarray-after-removing-at-most-one-element/) (Hard)
-- [ ] 3833. [Count Dominant Indices](https://leetcode.com/problems/count-dominant-indices/) (Easy)
-- [ ] 3834. [Merge Adjacent Equal Elements](https://leetcode.com/problems/merge-adjacent-equal-elements/) (Medium)
-- [ ] 3835. [Count Subarrays With Cost Less Than or Equal to K](https://leetcode.com/problems/count-subarrays-with-cost-less-than-or-equal-to-k/) (Medium)
 - [ ] 3836. [Maximum Score Using Exactly K Pairs](https://leetcode.com/problems/maximum-score-using-exactly-k-pairs/) (Hard)
 - [ ] 3837. [Delayed Count of Equal Elements](https://leetcode.com/problems/delayed-count-of-equal-elements/) (Medium, Premium)
 - [ ] 3840. [House Robber V](https://leetcode.com/problems/house-robber-v/) (Medium)
