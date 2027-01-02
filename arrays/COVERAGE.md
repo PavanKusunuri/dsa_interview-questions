@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1290**
+- Solved under `arrays/`: **1335**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **743** (458 free, 285 Premium)
+- Not solved yet: **698** (413 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1290 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1335 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -225,61 +225,16 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3189. [Minimum Moves to Get a Peaceful Board](https://leetcode.com/problems/minimum-moves-to-get-a-peaceful-board/) (Medium, Premium)
 - [ ] 3199. [Count Triplets with Even XOR Set Bits I](https://leetcode.com/problems/count-triplets-with-even-xor-set-bits-i/) (Easy, Premium)
 - [ ] 3205. [Maximum Array Hopping Score I](https://leetcode.com/problems/maximum-array-hopping-score-i/) (Medium, Premium)
-- [ ] 3212. [Count Submatrices With Equal Frequency of X and Y](https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/) (Medium)
 - [ ] 3215. [Count Triplets with Even XOR Set Bits II](https://leetcode.com/problems/count-triplets-with-even-xor-set-bits-ii/) (Medium, Premium)
-- [ ] 3217. [Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) (Medium)
-- [ ] 3218. [Minimum Cost for Cutting Cake I](https://leetcode.com/problems/minimum-cost-for-cutting-cake-i/) (Medium)
-- [ ] 3219. [Minimum Cost for Cutting Cake II](https://leetcode.com/problems/minimum-cost-for-cutting-cake-ii/) (Hard)
 - [ ] 3221. [Maximum Array Hopping Score II](https://leetcode.com/problems/maximum-array-hopping-score-ii/) (Medium, Premium)
-- [ ] 3224. [Minimum Array Changes to Make Differences Equal](https://leetcode.com/problems/minimum-array-changes-to-make-differences-equal/) (Medium)
-- [ ] 3225. [Maximum Score From Grid Operations](https://leetcode.com/problems/maximum-score-from-grid-operations/) (Hard)
-- [ ] 3229. [Minimum Operations to Make Array Equal to Target](https://leetcode.com/problems/minimum-operations-to-make-array-equal-to-target/) (Hard)
 - [ ] 3231. [Minimum Number of Increasing Subsequence to Be Removed](https://leetcode.com/problems/minimum-number-of-increasing-subsequence-to-be-removed/) (Hard, Premium)
-- [ ] 3232. [Find if Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won/) (Easy)
-- [ ] 3233. [Find the Count of Numbers Which Are Not Special](https://leetcode.com/problems/find-the-count-of-numbers-which-are-not-special/) (Medium)
-- [ ] 3235. [Check if the Rectangle Corner Is Reachable](https://leetcode.com/problems/check-if-the-rectangle-corner-is-reachable/) (Hard)
 - [ ] 3237. [Alt and Tab Simulation](https://leetcode.com/problems/alt-and-tab-simulation/) (Medium, Premium)
-- [ ] 3238. [Find the Number of Winning Players](https://leetcode.com/problems/find-the-number-of-winning-players/) (Easy)
-- [ ] 3239. [Minimum Number of Flips to Make Binary Grid Palindromic I](https://leetcode.com/problems/minimum-number-of-flips-to-make-binary-grid-palindromic-i/) (Medium)
-- [ ] 3240. [Minimum Number of Flips to Make Binary Grid Palindromic II](https://leetcode.com/problems/minimum-number-of-flips-to-make-binary-grid-palindromic-ii/) (Medium)
-- [ ] 3242. [Design Neighbor Sum Service](https://leetcode.com/problems/design-neighbor-sum-service/) (Easy)
-- [ ] 3243. [Shortest Distance After Road Addition Queries I](https://leetcode.com/problems/shortest-distance-after-road-addition-queries-i/) (Medium)
-- [ ] 3244. [Shortest Distance After Road Addition Queries II](https://leetcode.com/problems/shortest-distance-after-road-addition-queries-ii/) (Hard)
-- [ ] 3245. [Alternating Groups III](https://leetcode.com/problems/alternating-groups-iii/) (Hard)
 - [ ] 3247. [Number of Subsequences with Odd Sum](https://leetcode.com/problems/number-of-subsequences-with-odd-sum/) (Medium, Premium)
-- [ ] 3250. [Find the Count of Monotonic Pairs I](https://leetcode.com/problems/find-the-count-of-monotonic-pairs-i/) (Hard)
-- [ ] 3251. [Find the Count of Monotonic Pairs II](https://leetcode.com/problems/find-the-count-of-monotonic-pairs-ii/) (Hard)
-- [ ] 3254. [Find the Power of K-Size Subarrays I](https://leetcode.com/problems/find-the-power-of-k-size-subarrays-i/) (Medium)
-- [ ] 3255. [Find the Power of K-Size Subarrays II](https://leetcode.com/problems/find-the-power-of-k-size-subarrays-ii/) (Medium)
-- [ ] 3256. [Maximum Value Sum by Placing Three Rooks I](https://leetcode.com/problems/maximum-value-sum-by-placing-three-rooks-i/) (Hard)
-- [ ] 3257. [Maximum Value Sum by Placing Three Rooks II](https://leetcode.com/problems/maximum-value-sum-by-placing-three-rooks-ii/) (Hard)
-- [ ] 3259. [Maximum Energy Boost From Two Drinks](https://leetcode.com/problems/maximum-energy-boost-from-two-drinks/) (Medium)
 - [ ] 3263. [Convert Doubly Linked List to Array I](https://leetcode.com/problems/convert-doubly-linked-list-to-array-i/) (Easy, Premium)
-- [ ] 3264. [Final Array State After K Multiplication Operations I](https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/) (Easy)
-- [ ] 3265. [Count Almost Equal Pairs I](https://leetcode.com/problems/count-almost-equal-pairs-i/) (Medium)
-- [ ] 3266. [Final Array State After K Multiplication Operations II](https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-ii/) (Hard)
-- [ ] 3267. [Count Almost Equal Pairs II](https://leetcode.com/problems/count-almost-equal-pairs-ii/) (Hard)
 - [ ] 3269. [Constructing Two Increasing Arrays](https://leetcode.com/problems/constructing-two-increasing-arrays/) (Hard, Premium)
-- [ ] 3273. [Minimum Amount of Damage Dealt to Bob](https://leetcode.com/problems/minimum-amount-of-damage-dealt-to-bob/) (Hard)
-- [ ] 3275. [K-th Nearest Obstacle Queries](https://leetcode.com/problems/k-th-nearest-obstacle-queries/) (Medium)
-- [ ] 3276. [Select Cells in Grid With Maximum Score](https://leetcode.com/problems/select-cells-in-grid-with-maximum-score/) (Hard)
-- [ ] 3277. [Maximum XOR Score Subarray Queries](https://leetcode.com/problems/maximum-xor-score-subarray-queries/) (Hard)
-- [ ] 3281. [Maximize Score of Numbers in Ranges](https://leetcode.com/problems/maximize-score-of-numbers-in-ranges/) (Medium)
-- [ ] 3282. [Reach End of Array With Max Score](https://leetcode.com/problems/reach-end-of-array-with-max-score/) (Medium)
-- [ ] 3283. [Maximum Number of Moves to Kill All Pawns](https://leetcode.com/problems/maximum-number-of-moves-to-kill-all-pawns/) (Hard)
 - [ ] 3284. [Sum of Consecutive Subarrays](https://leetcode.com/problems/sum-of-consecutive-subarrays/) (Medium, Premium)
-- [ ] 3285. [Find Indices of Stable Mountains](https://leetcode.com/problems/find-indices-of-stable-mountains/) (Easy)
-- [ ] 3286. [Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/) (Medium)
-- [ ] 3287. [Find the Maximum Sequence Value of Array](https://leetcode.com/problems/find-the-maximum-sequence-value-of-array/) (Hard)
-- [ ] 3288. [Length of the Longest Increasing Path](https://leetcode.com/problems/length-of-the-longest-increasing-path/) (Hard)
-- [ ] 3289. [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) (Easy)
-- [ ] 3290. [Maximum Multiplication Score](https://leetcode.com/problems/maximum-multiplication-score/) (Medium)
 - [ ] 3294. [Convert Doubly Linked List to Array II](https://leetcode.com/problems/convert-doubly-linked-list-to-array-ii/) (Medium, Premium)
-- [ ] 3296. [Minimum Number of Seconds to Make Mountain Height Zero](https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/) (Medium)
 - [ ] 3299. [Sum of Consecutive Subsequences](https://leetcode.com/problems/sum-of-consecutive-subsequences/) (Hard, Premium)
-- [ ] 3300. [Minimum Element After Replacement With Digit Sum](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) (Easy)
-- [ ] 3301. [Maximize the Total Height of Unique Towers](https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/) (Medium)
-- [ ] 3309. [Maximum Possible Number by Binary Concatenation](https://leetcode.com/problems/maximum-possible-number-by-binary-concatenation/) (Medium)
 - [ ] 3311. [Construct 2D Grid Matching Graph Layout](https://leetcode.com/problems/construct-2d-grid-matching-graph-layout/) (Hard)
 - [ ] 3312. [Sorted GCD Pair Queries](https://leetcode.com/problems/sorted-gcd-pair-queries/) (Hard)
 - [ ] 3314. [Construct the Minimum Bitwise Array I](https://leetcode.com/problems/construct-the-minimum-bitwise-array-i/) (Easy)
