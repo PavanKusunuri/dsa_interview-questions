@@ -1,5 +1,5 @@
 def num_rook_captures(board: list[list[str]]) -> int:
-    r, c = next((r, c) for r in range(8) for c in range(8) if board[r][c] == "R")
+    r, c = next((r, c) for r, row in enumerate(board) for c, v in enumerate(row) if v == "R")
     total = 0
     for dr, dc in ((1, 0), (-1, 0), (0, 1), (0, -1)):
         i, j = r + dr, c + dc
