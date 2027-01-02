@@ -1,0 +1,7 @@
+{
+  "fn": "sum_of_good_subsequences",
+  "cases": [
+    [[[1, 2, 1]], 14],
+    [[[3, 4, 5]], 40]
+  ]
+}

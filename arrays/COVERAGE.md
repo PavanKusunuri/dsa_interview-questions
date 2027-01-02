@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **1335**
+- Solved under `arrays/`: **1380**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **698** (413 free, 285 Premium)
+- Not solved yet: **653** (368 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (1335 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (1380 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -235,58 +235,13 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 3284. [Sum of Consecutive Subarrays](https://leetcode.com/problems/sum-of-consecutive-subarrays/) (Medium, Premium)
 - [ ] 3294. [Convert Doubly Linked List to Array II](https://leetcode.com/problems/convert-doubly-linked-list-to-array-ii/) (Medium, Premium)
 - [ ] 3299. [Sum of Consecutive Subsequences](https://leetcode.com/problems/sum-of-consecutive-subsequences/) (Hard, Premium)
-- [ ] 3311. [Construct 2D Grid Matching Graph Layout](https://leetcode.com/problems/construct-2d-grid-matching-graph-layout/) (Hard)
-- [ ] 3312. [Sorted GCD Pair Queries](https://leetcode.com/problems/sorted-gcd-pair-queries/) (Hard)
-- [ ] 3314. [Construct the Minimum Bitwise Array I](https://leetcode.com/problems/construct-the-minimum-bitwise-array-i/) (Easy)
-- [ ] 3315. [Construct the Minimum Bitwise Array II](https://leetcode.com/problems/construct-the-minimum-bitwise-array-ii/) (Medium)
-- [ ] 3318. [Find X-Sum of All K-Long Subarrays I](https://leetcode.com/problems/find-x-sum-of-all-k-long-subarrays-i/) (Easy)
-- [ ] 3321. [Find X-Sum of All K-Long Subarrays II](https://leetcode.com/problems/find-x-sum-of-all-k-long-subarrays-ii/) (Hard)
 - [ ] 3323. [Minimize Connected Groups by Inserting Interval](https://leetcode.com/problems/minimize-connected-groups-by-inserting-interval/) (Medium, Premium)
-- [ ] 3326. [Minimum Division Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-division-operations-to-make-array-non-decreasing/) (Medium)
-- [ ] 3332. [Maximum Points Tourist Can Earn](https://leetcode.com/problems/maximum-points-tourist-can-earn/) (Medium)
-- [ ] 3334. [Find the Maximum Factor Score of Array](https://leetcode.com/problems/find-the-maximum-factor-score-of-array/) (Medium)
-- [ ] 3336. [Find the Number of Subsequences With Equal GCD](https://leetcode.com/problems/find-the-number-of-subsequences-with-equal-gcd/) (Hard)
-- [ ] 3341. [Find Minimum Time to Reach Last Room I](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-i/) (Medium)
-- [ ] 3342. [Find Minimum Time to Reach Last Room II](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii/) (Medium)
-- [ ] 3346. [Maximum Frequency of an Element After Performing Operations I](https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i/) (Medium)
-- [ ] 3347. [Maximum Frequency of an Element After Performing Operations II](https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-ii/) (Hard)
-- [ ] 3349. [Adjacent Increasing Subarrays Detection I](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-i/) (Easy)
-- [ ] 3350. [Adjacent Increasing Subarrays Detection II](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii/) (Medium)
-- [ ] 3351. [Sum of Good Subsequences](https://leetcode.com/problems/sum-of-good-subsequences/) (Hard)
 - [ ] 3353. [Minimum Total Operations](https://leetcode.com/problems/minimum-total-operations/) (Easy, Premium)
-- [ ] 3354. [Make Array Elements Equal to Zero](https://leetcode.com/problems/make-array-elements-equal-to-zero/) (Easy)
-- [ ] 3355. [Zero Array Transformation I](https://leetcode.com/problems/zero-array-transformation-i/) (Medium)
-- [ ] 3356. [Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii/) (Medium)
-- [ ] 3357. [Minimize the Maximum Adjacent Element Difference](https://leetcode.com/problems/minimize-the-maximum-adjacent-element-difference/) (Hard)
 - [ ] 3359. [Find Sorted Submatrices With Maximum Element at Most K](https://leetcode.com/problems/find-sorted-submatrices-with-maximum-element-at-most-k/) (Hard, Premium)
-- [ ] 3362. [Zero Array Transformation III](https://leetcode.com/problems/zero-array-transformation-iii/) (Medium)
-- [ ] 3363. [Find the Maximum Number of Fruits Collected](https://leetcode.com/problems/find-the-maximum-number-of-fruits-collected/) (Hard)
-- [ ] 3364. [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) (Easy)
-- [ ] 3366. [Minimum Array Sum](https://leetcode.com/problems/minimum-array-sum/) (Medium)
-- [ ] 3371. [Identify the Largest Outlier in an Array](https://leetcode.com/problems/identify-the-largest-outlier-in-an-array/) (Medium)
-- [ ] 3375. [Minimum Operations to Make Array Values Equal to K](https://leetcode.com/problems/minimum-operations-to-make-array-values-equal-to-k/) (Easy)
-- [ ] 3376. [Minimum Time to Break Locks I](https://leetcode.com/problems/minimum-time-to-break-locks-i/) (Medium)
-- [ ] 3378. [Count Connected Components in LCM Graph](https://leetcode.com/problems/count-connected-components-in-lcm-graph/) (Hard)
-- [ ] 3379. [Transformed Array](https://leetcode.com/problems/transformed-array/) (Easy)
-- [ ] 3380. [Maximum Area Rectangle With Point Constraints I](https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-i/) (Medium)
-- [ ] 3381. [Maximum Subarray Sum With Length Divisible by K](https://leetcode.com/problems/maximum-subarray-sum-with-length-divisible-by-k/) (Medium)
-- [ ] 3382. [Maximum Area Rectangle With Point Constraints II](https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-ii/) (Hard)
 - [ ] 3383. [Minimum Runes to Add to Cast Spell](https://leetcode.com/problems/minimum-runes-to-add-to-cast-spell/) (Hard, Premium)
 - [ ] 3385. [Minimum Time to Break Locks II](https://leetcode.com/problems/minimum-time-to-break-locks-ii/) (Hard, Premium)
-- [ ] 3386. [Button with Longest Push Time](https://leetcode.com/problems/button-with-longest-push-time/) (Easy)
-- [ ] 3388. [Count Beautiful Splits in an Array](https://leetcode.com/problems/count-beautiful-splits-in-an-array/) (Medium)
 - [ ] 3391. [Design a 3D Binary Matrix with Efficient Layer Tracking](https://leetcode.com/problems/design-a-3d-binary-matrix-with-efficient-layer-tracking/) (Medium, Premium)
-- [ ] 3392. [Count Subarrays of Length Three With a Condition](https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition/) (Easy)
-- [ ] 3393. [Count Paths With the Given XOR Value](https://leetcode.com/problems/count-paths-with-the-given-xor-value/) (Medium)
-- [ ] 3394. [Check if Grid can be Cut into Sections](https://leetcode.com/problems/check-if-grid-can-be-cut-into-sections/) (Medium)
-- [ ] 3395. [Subsequences with a Unique Middle Mode I](https://leetcode.com/problems/subsequences-with-a-unique-middle-mode-i/) (Hard)
-- [ ] 3396. [Minimum Number of Operations to Make Elements in Array Distinct](https://leetcode.com/problems/minimum-number-of-operations-to-make-elements-in-array-distinct/) (Easy)
-- [ ] 3397. [Maximum Number of Distinct Elements After Operations](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/) (Medium)
-- [ ] 3398. [Smallest Substring With Identical Characters I](https://leetcode.com/problems/smallest-substring-with-identical-characters-i/) (Hard)
 - [ ] 3400. [Maximum Number of Matching Indices After Right Shifts](https://leetcode.com/problems/maximum-number-of-matching-indices-after-right-shifts/) (Medium, Premium)
-- [ ] 3402. [Minimum Operations to Make Columns Strictly Increasing](https://leetcode.com/problems/minimum-operations-to-make-columns-strictly-increasing/) (Easy)
-- [ ] 3404. [Count Special Subsequences](https://leetcode.com/problems/count-special-subsequences/) (Medium)
-- [ ] 3409. [Longest Subsequence With Decreasing Adjacent Difference](https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference/) (Medium)
 - [ ] 3410. [Maximize Subarray Sum After Removing All Occurrences of One Element](https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element/) (Hard)
 - [ ] 3411. [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) (Easy)
 - [ ] 3413. [Maximum Coins From K Consecutive Bags](https://leetcode.com/problems/maximum-coins-from-k-consecutive-bags/) (Medium)
