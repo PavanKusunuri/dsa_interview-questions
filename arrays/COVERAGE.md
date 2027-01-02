@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **615**
+- Solved under `arrays/`: **660**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1418** (1133 free, 285 Premium)
+- Not solved yet: **1373** (1088 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (615 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (660 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -109,57 +109,12 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 1570. [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) (Medium, Premium)
 - [ ] 1580. [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) (Medium, Premium)
 - [ ] 1628. [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) (Medium, Premium)
-- [ ] 1685. [Sum of Absolute Differences in a Sorted Array](https://leetcode.com/problems/sum-of-absolute-differences-in-a-sorted-array/) (Medium)
-- [ ] 1686. [Stone Game VI](https://leetcode.com/problems/stone-game-vi/) (Medium)
-- [ ] 1687. [Delivering Boxes from Storage to Ports](https://leetcode.com/problems/delivering-boxes-from-storage-to-ports/) (Hard)
-- [ ] 1690. [Stone Game VII](https://leetcode.com/problems/stone-game-vii/) (Medium)
-- [ ] 1691. [Maximum Height by Stacking Cuboids ](https://leetcode.com/problems/maximum-height-by-stacking-cuboids/) (Hard)
-- [ ] 1695. [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) (Medium)
-- [ ] 1696. [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) (Medium)
-- [ ] 1697. [Checking Existence of Edge Length Limited Paths](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths/) (Hard)
-- [ ] 1700. [Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/) (Easy)
-- [ ] 1701. [Average Waiting Time](https://leetcode.com/problems/average-waiting-time/) (Medium)
-- [ ] 1703. [Minimum Adjacent Swaps for K Consecutive Ones](https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/) (Hard)
-- [ ] 1705. [Maximum Number of Eaten Apples](https://leetcode.com/problems/maximum-number-of-eaten-apples/) (Medium)
-- [ ] 1706. [Where Will the Ball Fall](https://leetcode.com/problems/where-will-the-ball-fall/) (Medium)
-- [ ] 1707. [Maximum XOR With an Element From Array](https://leetcode.com/problems/maximum-xor-with-an-element-from-array/) (Hard)
 - [ ] 1708. [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) (Easy, Premium)
-- [ ] 1710. [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) (Easy)
-- [ ] 1711. [Count Good Meals](https://leetcode.com/problems/count-good-meals/) (Medium)
-- [ ] 1712. [Ways to Split Array Into Three Subarrays](https://leetcode.com/problems/ways-to-split-array-into-three-subarrays/) (Medium)
-- [ ] 1713. [Minimum Operations to Make a Subsequence](https://leetcode.com/problems/minimum-operations-to-make-a-subsequence/) (Hard)
 - [ ] 1714. [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) (Hard, Premium)
-- [ ] 1718. [Construct the Lexicographically Largest Valid Sequence](https://leetcode.com/problems/construct-the-lexicographically-largest-valid-sequence/) (Medium)
-- [ ] 1719. [Number Of Ways To Reconstruct A Tree](https://leetcode.com/problems/number-of-ways-to-reconstruct-a-tree/) (Hard)
-- [ ] 1720. [Decode XORed Array](https://leetcode.com/problems/decode-xored-array/) (Easy)
-- [ ] 1722. [Minimize Hamming Distance After Swap Operations](https://leetcode.com/problems/minimize-hamming-distance-after-swap-operations/) (Medium)
-- [ ] 1723. [Find Minimum Time to Finish All Jobs](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs/) (Hard)
-- [ ] 1725. [Number Of Rectangles That Can Form The Largest Square](https://leetcode.com/problems/number-of-rectangles-that-can-form-the-largest-square/) (Easy)
-- [ ] 1726. [Tuple with Same Product](https://leetcode.com/problems/tuple-with-same-product/) (Medium)
-- [ ] 1727. [Largest Submatrix With Rearrangements](https://leetcode.com/problems/largest-submatrix-with-rearrangements/) (Medium)
-- [ ] 1728. [Cat and Mouse II](https://leetcode.com/problems/cat-and-mouse-ii/) (Hard)
 - [ ] 1730. [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) (Medium, Premium)
-- [ ] 1733. [Minimum Number of People to Teach](https://leetcode.com/problems/minimum-number-of-people-to-teach/) (Medium)
-- [ ] 1734. [Decode XORed Permutation](https://leetcode.com/problems/decode-xored-permutation/) (Medium)
-- [ ] 1735. [Count Ways to Make Array With Product](https://leetcode.com/problems/count-ways-to-make-array-with-product/) (Hard)
-- [ ] 1738. [Find Kth Largest XOR Coordinate Value](https://leetcode.com/problems/find-kth-largest-xor-coordinate-value/) (Medium)
-- [ ] 1743. [Restore the Array From Adjacent Pairs](https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/) (Medium)
-- [ ] 1744. [Can You Eat Your Favorite Candy on Your Favorite Day?](https://leetcode.com/problems/can-you-eat-your-favorite-candy-on-your-favorite-day/) (Medium)
 - [ ] 1746. [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) (Medium, Premium)
-- [ ] 1748. [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) (Easy)
-- [ ] 1749. [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) (Medium)
-- [ ] 1751. [Maximum Number of Events That Can Be Attended II](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii/) (Hard)
-- [ ] 1752. [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) (Easy)
-- [ ] 1755. [Closest Subsequence Sum](https://leetcode.com/problems/closest-subsequence-sum/) (Hard)
 - [ ] 1756. [Design Most Recently Used Queue](https://leetcode.com/problems/design-most-recently-used-queue/) (Medium, Premium)
-- [ ] 1760. [Minimum Limit of Balls in a Bag](https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag/) (Medium)
 - [ ] 1762. [Buildings With an Ocean View](https://leetcode.com/problems/buildings-with-an-ocean-view/) (Medium, Premium)
-- [ ] 1764. [Form Array by Concatenating Subarrays of Another Array](https://leetcode.com/problems/form-array-by-concatenating-subarrays-of-another-array/) (Medium)
-- [ ] 1765. [Map of Highest Peak](https://leetcode.com/problems/map-of-highest-peak/) (Medium)
-- [ ] 1766. [Tree of Coprimes](https://leetcode.com/problems/tree-of-coprimes/) (Hard)
-- [ ] 1770. [Maximum Score from Performing Multiplication Operations](https://leetcode.com/problems/maximum-score-from-performing-multiplication-operations/) (Hard)
-- [ ] 1774. [Closest Dessert Cost](https://leetcode.com/problems/closest-dessert-cost/) (Medium)
-- [ ] 1775. [Equal Sum Arrays With Minimum Number of Operations](https://leetcode.com/problems/equal-sum-arrays-with-minimum-number-of-operations/) (Medium)
 - [ ] 1776. [Car Fleet II](https://leetcode.com/problems/car-fleet-ii/) (Hard)
 - [ ] 1778. [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) (Medium, Premium)
 - [ ] 1779. [Find Nearest Point That Has the Same X or Y Coordinate](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/) (Easy)
