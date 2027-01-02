@@ -1,0 +1,8 @@
+{
+  "fn": "maximum_element_after_decrementing_and_rearranging",
+  "cases": [
+    [[[2, 2, 1, 2, 1]], 2],
+    [[[100, 1, 1000]], 3],
+    [[[1, 2, 3, 4, 5]], 5]
+  ]
+}

@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **660**
+- Solved under `arrays/`: **705**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1373** (1088 free, 285 Premium)
+- Not solved yet: **1328** (1043 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (660 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (705 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -115,59 +115,14 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 1746. [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) (Medium, Premium)
 - [ ] 1756. [Design Most Recently Used Queue](https://leetcode.com/problems/design-most-recently-used-queue/) (Medium, Premium)
 - [ ] 1762. [Buildings With an Ocean View](https://leetcode.com/problems/buildings-with-an-ocean-view/) (Medium, Premium)
-- [ ] 1776. [Car Fleet II](https://leetcode.com/problems/car-fleet-ii/) (Hard)
 - [ ] 1778. [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) (Medium, Premium)
-- [ ] 1779. [Find Nearest Point That Has the Same X or Y Coordinate](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/) (Easy)
-- [ ] 1782. [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) (Hard)
-- [ ] 1785. [Minimum Elements to Add to Form a Given Sum](https://leetcode.com/problems/minimum-elements-to-add-to-form-a-given-sum/) (Medium)
-- [ ] 1787. [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) (Hard)
 - [ ] 1788. [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) (Hard, Premium)
-- [ ] 1792. [Maximum Average Pass Ratio](https://leetcode.com/problems/maximum-average-pass-ratio/) (Medium)
-- [ ] 1793. [Maximum Score of a Good Subarray](https://leetcode.com/problems/maximum-score-of-a-good-subarray/) (Hard)
-- [ ] 1798. [Maximum Number of Consecutive Values You Can Make](https://leetcode.com/problems/maximum-number-of-consecutive-values-you-can-make/) (Medium)
-- [ ] 1799. [Maximize Score After N Operations](https://leetcode.com/problems/maximize-score-after-n-operations/) (Hard)
-- [ ] 1800. [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) (Easy)
-- [ ] 1801. [Number of Orders in the Backlog](https://leetcode.com/problems/number-of-orders-in-the-backlog/) (Medium)
-- [ ] 1803. [Count Pairs With XOR in a Range](https://leetcode.com/problems/count-pairs-with-xor-in-a-range/) (Hard)
-- [ ] 1806. [Minimum Number of Operations to Reinitialize a Permutation](https://leetcode.com/problems/minimum-number-of-operations-to-reinitialize-a-permutation/) (Medium)
 - [ ] 1810. [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) (Medium, Premium)
-- [ ] 1814. [Count Nice Pairs in an Array](https://leetcode.com/problems/count-nice-pairs-in-an-array/) (Medium)
-- [ ] 1815. [Maximum Number of Groups Getting Fresh Donuts](https://leetcode.com/problems/maximum-number-of-groups-getting-fresh-donuts/) (Hard)
-- [ ] 1817. [Finding the Users Active Minutes](https://leetcode.com/problems/finding-the-users-active-minutes/) (Medium)
-- [ ] 1818. [Minimum Absolute Sum Difference](https://leetcode.com/problems/minimum-absolute-sum-difference/) (Medium)
-- [ ] 1819. [Number of Different Subsequences GCDs](https://leetcode.com/problems/number-of-different-subsequences-gcds/) (Hard)
 - [ ] 1820. [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) (Medium, Premium)
-- [ ] 1822. [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) (Easy)
-- [ ] 1823. [Find the Winner of the Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game/) (Medium)
-- [ ] 1824. [Minimum Sideway Jumps](https://leetcode.com/problems/minimum-sideway-jumps/) (Medium)
 - [ ] 1826. [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) (Easy, Premium)
-- [ ] 1827. [Minimum Operations to Make the Array Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/) (Easy)
-- [ ] 1828. [Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) (Medium)
-- [ ] 1829. [Maximum XOR for Each Query](https://leetcode.com/problems/maximum-xor-for-each-query/) (Medium)
-- [ ] 1833. [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/) (Medium)
-- [ ] 1835. [Find XOR Sum of All Pairs Bitwise AND](https://leetcode.com/problems/find-xor-sum-of-all-pairs-bitwise-and/) (Hard)
-- [ ] 1838. [Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) (Medium)
-- [ ] 1840. [Maximum Building Height](https://leetcode.com/problems/maximum-building-height/) (Hard)
-- [ ] 1846. [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) (Medium)
-- [ ] 1847. [Closest Room](https://leetcode.com/problems/closest-room/) (Hard)
-- [ ] 1848. [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) (Easy)
 - [ ] 1852. [Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/) (Medium, Premium)
-- [ ] 1854. [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/) (Easy)
-- [ ] 1855. [Maximum Distance Between a Pair of Values](https://leetcode.com/problems/maximum-distance-between-a-pair-of-values/) (Medium)
-- [ ] 1856. [Maximum Subarray Min-Product](https://leetcode.com/problems/maximum-subarray-min-product/) (Medium)
-- [ ] 1861. [Rotating the Box](https://leetcode.com/problems/rotating-the-box/) (Medium)
-- [ ] 1862. [Sum of Floored Pairs](https://leetcode.com/problems/sum-of-floored-pairs/) (Hard)
-- [ ] 1863. [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) (Easy)
-- [ ] 1865. [Finding Pairs With a Certain Sum](https://leetcode.com/problems/finding-pairs-with-a-certain-sum/) (Medium)
 - [ ] 1868. [Product of Two Run-Length Encoded Arrays](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) (Medium, Premium)
-- [ ] 1870. [Minimum Speed to Arrive on Time](https://leetcode.com/problems/minimum-speed-to-arrive-on-time/) (Medium)
-- [ ] 1872. [Stone Game VIII](https://leetcode.com/problems/stone-game-viii/) (Hard)
 - [ ] 1874. [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) (Medium, Premium)
-- [ ] 1877. [Minimize Maximum Pair Sum in Array](https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/) (Medium)
-- [ ] 1878. [Get Biggest Three Rhombus Sums in a Grid](https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/) (Medium)
-- [ ] 1879. [Minimum XOR Sum of Two Arrays](https://leetcode.com/problems/minimum-xor-sum-of-two-arrays/) (Hard)
-- [ ] 1882. [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) (Medium)
-- [ ] 1883. [Minimum Skips to Arrive at Meeting On Time](https://leetcode.com/problems/minimum-skips-to-arrive-at-meeting-on-time/) (Hard)
 - [ ] 1885. [Count Pairs in Two Arrays](https://leetcode.com/problems/count-pairs-in-two-arrays/) (Medium, Premium)
 - [ ] 1886. [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) (Easy)
 - [ ] 1887. [Reduction Operations to Make the Array Elements Equal](https://leetcode.com/problems/reduction-operations-to-make-the-array-elements-equal/) (Medium)
