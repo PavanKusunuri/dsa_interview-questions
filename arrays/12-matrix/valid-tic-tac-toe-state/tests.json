@@ -1,0 +1,8 @@
+{
+  "fn": "valid_tic_tac_toe",
+  "cases": [
+    [[["O  ", "   ", "   "]], false],
+    [[["XOX", " X ", "   "]], false],
+    [[["XOX", "O O", "XOX"]], true]
+  ]
+}

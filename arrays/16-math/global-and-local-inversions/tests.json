@@ -1,0 +1,7 @@
+{
+  "fn": "is_ideal_permutation",
+  "cases": [
+    [[[1, 0, 2]], true],
+    [[[1, 2, 0]], false]
+  ]
+}

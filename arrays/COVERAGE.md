@@ -3,13 +3,13 @@
 Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 2027-01-02. Problems added to LeetCode after that date are not here.
 
 - Tagged `Array`: **2280**
-- Solved under `arrays/`: **300**
+- Solved under `arrays/`: **345**
 - Solved under `strings/`: **247** ([list](ALSO-IN-STRINGS.md))
-- Not solved yet: **1733** (1448 free, 285 Premium)
+- Not solved yet: **1688** (1403 free, 285 Premium)
 
 ## How far the solutions were checked
 
-- **Free problems (300 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
+- **Free problems (345 here):** Python and JavaScript both pass the examples published with the statement. Where a problem accepts several answers, the output is checked against its rules.
 - **Premium problems (0 here):** written from knowledge of each problem, because the statements are visible to subscribers only. Each is marked in its README.
 - Nothing was submitted to LeetCode, so hidden test cases and time limits are **not** verified.
 
@@ -69,52 +69,7 @@ Checklist source: LeetCode's own list of problems tagged `Array`, fetched on 202
 - [ ] 755. [Pour Water](https://leetcode.com/problems/pour-water/) (Medium, Premium)
 - [ ] 759. [Employee Free Time](https://leetcode.com/problems/employee-free-time/) (Hard, Premium)
 - [ ] 760. [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) (Easy, Premium)
-- [ ] 769. [Max Chunks To Make Sorted](https://leetcode.com/problems/max-chunks-to-make-sorted/) (Medium)
-- [ ] 773. [Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/) (Hard)
 - [ ] 774. [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) (Hard, Premium)
-- [ ] 775. [Global and Local Inversions](https://leetcode.com/problems/global-and-local-inversions/) (Medium)
-- [ ] 781. [Rabbits in Forest](https://leetcode.com/problems/rabbits-in-forest/) (Medium)
-- [ ] 782. [Transform to Chessboard](https://leetcode.com/problems/transform-to-chessboard/) (Hard)
-- [ ] 786. [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) (Medium)
-- [ ] 789. [Escape The Ghosts](https://leetcode.com/problems/escape-the-ghosts/) (Medium)
-- [ ] 794. [Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/) (Medium)
-- [ ] 795. [Number of Subarrays with Bounded Maximum](https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/) (Medium)
-- [ ] 798. [Smallest Rotation with Highest Score](https://leetcode.com/problems/smallest-rotation-with-highest-score/) (Hard)
-- [ ] 801. [Minimum Swaps To Make Sequences Increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/) (Hard)
-- [ ] 803. [Bricks Falling When Hit](https://leetcode.com/problems/bricks-falling-when-hit/) (Hard)
-- [ ] 805. [Split Array With Same Average](https://leetcode.com/problems/split-array-with-same-average/) (Hard)
-- [ ] 807. [Max Increase to Keep City Skyline](https://leetcode.com/problems/max-increase-to-keep-city-skyline/) (Medium)
-- [ ] 810. [Chalkboard XOR Game](https://leetcode.com/problems/chalkboard-xor-game/) (Hard)
-- [ ] 812. [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) (Easy)
-- [ ] 813. [Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/) (Medium)
-- [ ] 817. [Linked List Components](https://leetcode.com/problems/linked-list-components/) (Medium)
-- [ ] 822. [Card Flipping Game](https://leetcode.com/problems/card-flipping-game/) (Medium)
-- [ ] 823. [Binary Trees With Factors](https://leetcode.com/problems/binary-trees-with-factors/) (Medium)
-- [ ] 825. [Friends Of Appropriate Ages](https://leetcode.com/problems/friends-of-appropriate-ages/) (Medium)
-- [ ] 826. [Most Profit Assigning Work](https://leetcode.com/problems/most-profit-assigning-work/) (Medium)
-- [ ] 827. [Making A Large Island](https://leetcode.com/problems/making-a-large-island/) (Hard)
-- [ ] 832. [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) (Easy)
-- [ ] 835. [Image Overlap](https://leetcode.com/problems/image-overlap/) (Medium)
-- [ ] 840. [Magic Squares In Grid](https://leetcode.com/problems/magic-squares-in-grid/) (Medium)
-- [ ] 845. [Longest Mountain in Array](https://leetcode.com/problems/longest-mountain-in-array/) (Medium)
-- [ ] 849. [Maximize Distance to Closest Person](https://leetcode.com/problems/maximize-distance-to-closest-person/) (Medium)
-- [ ] 851. [Loud and Rich](https://leetcode.com/problems/loud-and-rich/) (Medium)
-- [ ] 860. [Lemonade Change](https://leetcode.com/problems/lemonade-change/) (Easy)
-- [ ] 861. [Score After Flipping Matrix](https://leetcode.com/problems/score-after-flipping-matrix/) (Medium)
-- [ ] 862. [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) (Hard)
-- [ ] 864. [Shortest Path to Get All Keys](https://leetcode.com/problems/shortest-path-to-get-all-keys/) (Hard)
-- [ ] 867. [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) (Easy)
-- [ ] 870. [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/) (Medium)
-- [ ] 873. [Length of Longest Fibonacci Subsequence](https://leetcode.com/problems/length-of-longest-fibonacci-subsequence/) (Medium)
-- [ ] 874. [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) (Medium)
-- [ ] 877. [Stone Game](https://leetcode.com/problems/stone-game/) (Medium)
-- [ ] 879. [Profitable Schemes](https://leetcode.com/problems/profitable-schemes/) (Hard)
-- [ ] 883. [Projection Area of 3D Shapes](https://leetcode.com/problems/projection-area-of-3d-shapes/) (Easy)
-- [ ] 885. [Spiral Matrix III](https://leetcode.com/problems/spiral-matrix-iii/) (Medium)
-- [ ] 888. [Fair Candy Swap](https://leetcode.com/problems/fair-candy-swap/) (Easy)
-- [ ] 889. [Construct Binary Tree from Preorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/) (Medium)
-- [ ] 891. [Sum of Subsequence Widths](https://leetcode.com/problems/sum-of-subsequence-widths/) (Hard)
-- [ ] 892. [Surface Area of 3D Shapes](https://leetcode.com/problems/surface-area-of-3d-shapes/) (Easy)
 - [ ] 896. [Monotonic Array](https://leetcode.com/problems/monotonic-array/) (Easy)
 - [ ] 898. [Bitwise ORs of Subarrays](https://leetcode.com/problems/bitwise-ors-of-subarrays/) (Medium)
 - [ ] 900. [RLE Iterator](https://leetcode.com/problems/rle-iterator/) (Medium)

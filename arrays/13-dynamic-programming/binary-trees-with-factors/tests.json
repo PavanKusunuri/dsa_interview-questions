@@ -1,0 +1,7 @@
+{
+  "fn": "num_factored_binary_trees",
+  "cases": [
+    [[[2, 4]], 3],
+    [[[2, 4, 5, 10]], 7]
+  ]
+}
