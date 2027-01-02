@@ -4,6 +4,7 @@
 Usage:
     python3 scripts/run_tests.py            # all problems
     python3 scripts/run_tests.py anagram    # only folders whose path contains "anagram"
+    python3 scripts/run_tests.py arrays/    # one topic
 """
 import copy
 import importlib.util
@@ -12,7 +13,8 @@ import pathlib
 import sys
 
 sys.dont_write_bytecode = True
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "strings"
+REPO = pathlib.Path(__file__).resolve().parent.parent
+TOPICS = ("strings", "arrays")
 
 
 def load(path):
@@ -38,8 +40,19 @@ def deep_sort(value):
     return value
 
 
+def close(a, b):
+    """Equal, allowing rounding error in floating-point numbers."""
+    if isinstance(a, float) or isinstance(b, float):
+        return abs(a - b) <= 1e-4 * max(1, abs(b))
+    if isinstance(a, list) and isinstance(b, list):
+        return len(a) == len(b) and all(map(close, a, b))
+    return a == b
+
+
 def matches(actual, expected, mode):
     actual = canon(actual)
+    if mode == "float":
+        return close(actual, expected)
     if mode == "unordered":
         return sorted(actual, key=sort_key) == sorted(expected, key=sort_key)
     if mode == "deep_unordered":
@@ -69,9 +82,9 @@ def main():
     problems = cases = 0
     failures = []
 
-    for tests_file in sorted(ROOT.glob("*/*/tests.json")):
+    for tests_file in sorted(path for topic in TOPICS for path in (REPO / topic).glob("*/*/tests.json")):
         folder = tests_file.parent
-        label = str(folder.relative_to(ROOT))
+        label = str(folder.relative_to(REPO))
         if needle not in label:
             continue
         spec = json.loads(tests_file.read_text())

@@ -1,0 +1,6 @@
+{
+  "design": true,
+  "cases": [
+    [[["RandomizedSet", "insert", "remove", "insert", "remove", "insert", "get_random"], [[], [1], [2], [2], [1], [2], []]], [null, true, false, true, true, false, 2]]
+  ]
+}

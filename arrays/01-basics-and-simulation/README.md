@@ -1,0 +1,11 @@
+# Basics and simulation
+
+Walk the array, follow the rules, edit in place.
+
+Sorted from easy to hard.
+
+| # | Problem | Difficulty | LeetCode | Code |
+|---|---------|------------|----------|------|
+| 1 | [Majority Element](majority-element/README.md) | Easy | [169](https://leetcode.com/problems/majority-element/) | [py](majority-element/solution.py) · [js](majority-element/solution.js) |
+| 2 | [Summary Ranges](summary-ranges/README.md) | Easy | [228](https://leetcode.com/problems/summary-ranges/) | [py](summary-ranges/solution.py) · [js](summary-ranges/solution.js) |
+| 3 | [Majority Element II](majority-element-ii/README.md) | Medium | [229](https://leetcode.com/problems/majority-element-ii/) | [py](majority-element-ii/solution.py) · [js](majority-element-ii/solution.js) |

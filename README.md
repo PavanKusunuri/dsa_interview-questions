@@ -1,5 +1,17 @@
 # DSA interview questions
 
+## Arrays
+
+45 array problems solved here in **Python** and **JavaScript**, and 247 more that are both array and string problems are in the strings folder.
+
+| Start here | What it is |
+|---|---|
+| [Array index](arrays/README.md) | Problems grouped by pattern and sorted from easy to hard |
+| [Also in strings](arrays/ALSO-IN-STRINGS.md) | Array problems whose single copy lives under `strings/` |
+| [Array coverage](arrays/COVERAGE.md) | What is solved and what is still missing from LeetCode's `Array` tag |
+
+Array folders have the same layout as string folders.
+
 ## Strings
 
 970 string interview problems, each solved in **Python** and **JavaScript**, with a short explanation, complexity and test cases.
@@ -13,7 +25,7 @@
 Each problem has its own folder:
 
 ```text
-strings/<pattern>/<problem>/
+strings/<pattern>/<problem>/     (arrays/ is laid out the same way)
   README.md      problem, example, approach, complexity
   solution.py
   solution.js
