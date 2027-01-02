@@ -27,4 +27,4 @@ Grouped by pattern.
 
 Another 247 problems tagged both Array and String are [in the strings folder](ALSO-IN-STRINGS.md).
 
-Also here: [coverage of every array-tagged problem](COVERAGE.md)
+Also here: [coverage of every array-tagged problem](COVERAGE.md) · [pattern cheat sheet](CHEATSHEET.md)

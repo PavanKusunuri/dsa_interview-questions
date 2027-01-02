@@ -7,6 +7,7 @@
 | Start here | What it is |
 |---|---|
 | [Array index](arrays/README.md) | Problems grouped by pattern and sorted from easy to hard |
+| [Array cheat sheet](arrays/CHEATSHEET.md) | How to spot each pattern, templates in both languages, and 40 problems to do if time is short |
 | [Also in strings](arrays/ALSO-IN-STRINGS.md) | Array problems whose single copy lives under `strings/` |
 | [Array coverage](arrays/COVERAGE.md) | What is solved and what is still missing from LeetCode's `Array` tag |
 
@@ -42,20 +43,27 @@ No packages to install. Developed with Python 3.13 and Node 22.
 python3 scripts/run_tests.py             # every Python solution
 node scripts/run_tests.js                # every JavaScript solution
 python3 scripts/run_tests.py anagram     # only paths containing "anagram"
+python3 scripts/run_tests.py arrays/     # only the array problems
 node scripts/run_tests.js 05-stack       # one pattern
 ```
 
 ## Suggested order
 
-1. Read the [cheat sheet](strings/CHEATSHEET.md).
+For arrays or strings:
+
+1. Read the cheat sheet ([arrays](arrays/CHEATSHEET.md), [strings](strings/CHEATSHEET.md)).
 2. Do its list of 40.
-3. Then go pattern by pattern, in the order of the [index](strings/README.md).
+3. Then go pattern by pattern, in the order of the index ([arrays](arrays/README.md), [strings](strings/README.md)).
 
 For each problem: try it for 20 to 30 minutes, read only the **Approach** section if stuck, then write the code yourself.
 
 ## How the list was put together
 
-There is no official list of interview questions, so no collection can promise to have all of them. This one draws on:
+There is no official list of interview questions, so no collection can promise to have all of them.
+
+The array checklist is LeetCode's own list of problems tagged `Array`. The [array coverage page](arrays/COVERAGE.md) shows what is missing and how the solutions were checked.
+
+The string set draws on:
 
 - [Tech Interview Handbook: strings](https://www.techinterviewhandbook.org/algorithms/string/)
 - [Striver's A2Z sheet](https://dsa.shootingspeed.com/striver-a2z)
